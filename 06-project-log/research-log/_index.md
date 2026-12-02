@@ -1,0 +1,71 @@
+# Research log by phase
+
+*One page per split phase file: provenance table (where each block went) and any cross-cutting blocks kept here.*
+
+- [phase2-contact-quarantine-fission-jot-notes.md](phase2-contact-quarantine-fission-jot-notes.md)
+- [phase2-dayone-governance-jot-notes.md](phase2-dayone-governance-jot-notes.md)
+- [phase2-life-support-jot-notes.md](phase2-life-support-jot-notes.md)
+- [phase2-medical-mh-jot-notes.md](phase2-medical-mh-jot-notes.md)
+- [phase2-population-training-labor-jot-notes.md](phase2-population-training-labor-jot-notes.md)
+- [phase2-remainder-jot-notes.md](phase2-remainder-jot-notes.md)
+- [phase2-security-force-jot-notes.md](phase2-security-force-jot-notes.md)
+- [phase3-deepen-training-drills.md](phase3-deepen-training-drills.md)
+- [phase3-ethics-scenarios.md](phase3-ethics-scenarios.md)
+- [phase3-flag-resolutions.md](phase3-flag-resolutions.md)
+- [phase3-gapfill-aging-seals-ink-microfilm.md](phase3-gapfill-aging-seals-ink-microfilm.md)
+- [phase3-gapfill-arts-play-dose.md](phase3-gapfill-arts-play-dose.md)
+- [phase3-gapfill-bio2-oxygen.md](phase3-gapfill-bio2-oxygen.md)
+- [phase3-gapfill-child-outcomes-isolation.md](phase3-gapfill-child-outcomes-isolation.md)
+- [phase3-gapfill-children-play-confinement.md](phase3-gapfill-children-play-confinement.md)
+- [phase3-gapfill-custody-training-rebuild.md](phase3-gapfill-custody-training-rebuild.md)
+- [phase3-gapfill-disability-ice-gaps.md](phase3-gapfill-disability-ice-gaps.md)
+- [phase3-gapfill-faith-composting-addendum.md](phase3-gapfill-faith-composting-addendum.md)
+- [phase3-gapfill-genetics-policy.md](phase3-gapfill-genetics-policy.md)
+- [phase3-gapfill-governance-veto.md](phase3-gapfill-governance-veto.md)
+- [phase3-gapfill-intoxicants-pharmacology.md](phase3-gapfill-intoxicants-pharmacology.md)
+- [phase3-gapfill-media-longevity.md](phase3-gapfill-media-longevity.md)
+- [phase3-gapfill-media-radiation-caches.md](phase3-gapfill-media-radiation-caches.md)
+- [phase3-gapfill-partial-g.md](phase3-gapfill-partial-g.md)
+- [phase3-gapfill-pathogen-quarantine-ethics.md](phase3-gapfill-pathogen-quarantine-ethics.md)
+- [phase3-gapfill-remains-faith-pass3.md](phase3-gapfill-remains-faith-pass3.md)
+- [phase3-gapfill-remains-intl-faith.md](phase3-gapfill-remains-intl-faith.md)
+- [phase3-gapfill-remains-law-global.md](phase3-gapfill-remains-law-global.md)
+- [phase3-gapfill-remains-nutrient-ethics.md](phase3-gapfill-remains-nutrient-ethics.md)
+- [phase3-gapfill-small-band-review.md](phase3-gapfill-small-band-review.md)
+- [phase3-gapfill-stockpile-mtbf.md](phase3-gapfill-stockpile-mtbf.md)
+- [phase3-research-appendix-starter.md](phase3-research-appendix-starter.md)
+- [phase4-gapfill-thin-chapters.md](phase4-gapfill-thin-chapters.md)
+- [phase5-evidence-rebase.md](phase5-evidence-rebase.md)
+- [phase5-gap-outcomes.md](phase5-gap-outcomes.md)
+- [phase5-near-ready-push.md](phase5-near-ready-push.md)
+- [phase6-new-chapters-jots.md](phase6-new-chapters-jots.md)
+- [cleanup-2026-10-09-user-decisions.md](cleanup-2026-10-09-user-decisions.md) — user decisions P0-29..P0-29g, disclosure evidence, tiebreak re-check
+- [daily-living-sections-2026-10-09.md](daily-living-sections-2026-10-09.md) — P0-30 daily-living sections: Prep 35 + 23 sections in 17 chapters; outcome sources DL-14..DL-83
+- [life-support-power-2026-10-09.md](life-support-power-2026-10-09.md) — P0-31 power build / fix: load budget, generation, storage, fault trees FT-1..FT-6, degraded ladder; LP-01..LP-54
+- [life-support-water-air-waste-2026-10-09.md](life-support-water-air-waste-2026-10-09.md) — P0-31 water / air / waste index: bibliography rows LW / LA / LX, placement, blocked sources
+- [life-support-water-air-waste-2026-10-09-water.md](life-support-water-air-waste-2026-10-09-water.md) — P0-31 water build / fix (Prep 8; Crisis 3, 6)
+- [life-support-water-air-waste-2026-10-09-air.md](life-support-water-air-waste-2026-10-09-air.md) — P0-31 air build / fix (Prep 7; Crisis 2, 3, 30)
+- [life-support-water-air-waste-2026-10-09-waste.md](life-support-water-air-waste-2026-10-09-waste.md) — P0-31 body-waste build / fix (Prep 10, 30; Crisis 3, 6)
+- [life-support-food-medicine-2026-10-09-food.md](life-support-food-medicine-2026-10-09-food.md) — P0-31 food build / fix (Prep 9, 17, 18, 23, 30; Crisis 7, 27, 29); LF-01..LF-39
+- [life-support-food-medicine-2026-10-09-medicine.md](life-support-food-medicine-2026-10-09-medicine.md) — P0-31 medicine production (Prep 12, 19, 32; Crisis 5, 6, 31); LM-01..LM-34
+- [emergencies-A-physical-2026-10-09-breach.md](emergencies-A-physical-2026-10-09-breach.md) — P0-32 Track A breach: leak response, TRes, refuge sizing, leak hunt (Crisis 30; Prep 4)
+- [emergencies-A-physical-2026-10-09-fire.md](emergencies-A-physical-2026-10-09-fire.md) — P0-32 Track A fire: detection, suppression, battery runaway (Prep 4, 6, 7; Crisis 2)
+- [emergencies-A-physical-2026-10-09-toxic-atmos.md](emergencies-A-physical-2026-10-09-toxic-atmos.md) — P0-32 Track A toxic atmosphere: CO, inert gas, O₂ / CO₂, refuge reserve (Prep 7; Crisis 2, 3)
+- [emergencies-A-physical-2026-10-09-water-thermal-power.md](emergencies-A-physical-2026-10-09-water-thermal-power.md) — P0-32 Track A flooding, overheat, freeze, total blackout cascade (Crisis 3, 29; Prep 4, 8, 11)
+- [emergencies-A-physical-2026-10-09.md](emergencies-A-physical-2026-10-09.md) — P0-32 Track A physical emergencies index: hazard table, bibliography EA-01..EA-64, quote check, gaps
+- [emergencies-B-appendectomy-2026-10-09.md](emergencies-B-appendectomy-2026-10-09.md) — P0-32k prophylactic appendectomy: evidence, deaths-per-1,000 arithmetic, verdict; EB2-85..EB2-99
+- [emergencies-B-biomedical-2026-10-09-part1-infection.md](emergencies-B-biomedical-2026-10-09-part1-infection.md) — P0-32 Track B Part 1: airborne, water, food outbreaks; PPE (Crisis 6; Prep 8, 9, 23)
+- [emergencies-B-biomedical-2026-10-09-part2-mci-medical.md](emergencies-B-biomedical-2026-10-09-part2-mci-medical.md) — P0-32 Track B Part 2: mass casualty, bleeding, burns, sepsis, appendicitis (Crisis 5; Prep 12, 22)
+- [emergencies-B-biomedical-2026-10-09-part3-poison-psych-medic.md](emergencies-B-biomedical-2026-10-09-part3-poison-psych-medic.md) — P0-32 Track B Part 3: poisoning, CO, suicide and mental-health crisis, medic loss (Crisis 2, 5, 10; Prep 3)
+- [emergencies-B-biomedical-2026-10-09-part4-mould-pest.md](emergencies-B-biomedical-2026-10-09-part4-mould-pest.md) — P0-32 Track B Part 4: mould and pests (Prep 10; Crisis 6)
+- [emergencies-B-biomedical-2026-10-09.md](emergencies-B-biomedical-2026-10-09.md) — P0-32 Track B biomedical index: hazard scores, defaults B1..B9, bibliography EB2-01..EB2-84, gaps
+- [emergencies-C-framework-human-2026-10-09-human-cases.md](emergencies-C-framework-human-2026-10-09-human-cases.md) — P0-32 Track C Part 2: human-caused emergencies, succession, information, design (Crisis 1, 8, 9, 10, 14, 26)
+- [emergencies-C-framework-human-2026-10-09-sources.md](emergencies-C-framework-human-2026-10-09-sources.md) — P0-32 Track C Part 3: bibliography EC-01..EC-65, tiebreaks, placement, gaps
+- [emergencies-C-framework-human-2026-10-09.md](emergencies-C-framework-human-2026-10-09.md) — P0-32 Track C Part 1: hazard analysis, cascades, priority order, universal card (Crisis 0, 22; Prep 28)
+- [wave0-inventory-2026-10-29.md](wave0-inventory-2026-10-29.md) — Wave 0 recount: 50 READY / 18 THIN / 0 GAP; tiebreak collapse; blocked texts vs true absences. No new evidence.
+- [wave7-closeout-2026-10-29.md](wave7-closeout-2026-10-29.md) — Wave 7 close-out: Q1–Q167 status, readiness 55 / 13 / 0, quote spot-check, rule-change copies.
+- [wave7-governance-stability-2026-10-29.md](wave7-governance-stability-2026-10-29.md) — Ordinary-government pass (P0-34): GS-01…GS-07, failed searches, shipped defaults. Not the Q1–Q167 close-out.
+- [envelope-regimes-2026-10-29.md](envelope-regimes-2026-10-29.md) — P0-33 envelope regimes: heat, exits, outside water, outside work, early fallout, particles; EV-01…EV-13. Items still open are listed in that file.
+- [sole-source-phase-a-2026-10-30.md](sole-source-phase-a-2026-10-30.md) — Quote capture for the first sole-source cards. SS-01…SS-06. Blocked items listed at the end.
+
+Whole files: [phase4 consistency audit](../audits/phase4-consistency-audit.md) · [phase6 long-term coverage gaps](../analyses/phase6-long-term-coverage-gaps.md) · archived indexes in [_archive](../../_archive/_index.md).
