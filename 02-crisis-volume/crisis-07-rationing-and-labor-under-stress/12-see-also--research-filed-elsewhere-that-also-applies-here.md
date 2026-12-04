@@ -1,0 +1,21 @@
+# See also — research filed elsewhere that also applies here
+
+- [phase2-dayone-governance-jot-notes.md L363: Recommended next Phase 2 jot batches (parent chooses / continues)](../../06-project-log/research-log/phase2-dayone-governance-jot-notes.md#src-phase2-dayone-governance-jot-notes-l363)
+- [phase2-population-training-labor-jot-notes.md L1: Phase 2 — Population / Training / Labor RESEARCH JOT NOTES](../../06-project-log/research-log/phase2-population-training-labor-jot-notes.md#src-phase2-population-training-labor-jot-notes-l1)
+- [phase2-population-training-labor-jot-notes.md L750: Pack-level Phase 0 bake-in checklist](../../06-project-log/research-log/phase2-population-training-labor-jot-notes.md#src-phase2-population-training-labor-jot-notes-l750)
+- [phase4-gapfill-thin-chapters.md L1: Phase 4 Gap-fill — THIN / GAP chapters (jot notes)](../../06-project-log/research-log/phase4-gapfill-thin-chapters.md#src-phase4-gapfill-thin-chapters-l1)
+- [phase4-gapfill-thin-chapters.md L207: 7. Labour and rationing — kibbutz, Hutterite and time-bank studies (Prep 15, Crisis 7)](../../01-prep-volume/prep-15-labor-credits-and-competence-economy.md#src-phase4-gapfill-thin-chapters-l207)
+- [phase4-gapfill-thin-chapters.md L209: 7.1 Evidence (quoted)](../../01-prep-volume/prep-15-labor-credits-and-competence-economy.md#src-phase4-gapfill-thin-chapters-l209)
+- [phase4-gapfill-thin-chapters.md L222: 7.2 Not found / not used](../../01-prep-volume/prep-15-labor-credits-and-competence-economy.md#src-phase4-gapfill-thin-chapters-l222)
+- [phase4-gapfill-thin-chapters.md L227: 7.3 MUST / SHOULD / MAY (Prep 15, Crisis 7)](../../01-prep-volume/prep-15-labor-credits-and-competence-economy.md#src-phase4-gapfill-thin-chapters-l227)
+- [phase4-gapfill-thin-chapters.md L277: 10. Register changes made (evidence-based revisions, 2026-10-09)](../../06-project-log/research-log/phase4-gapfill-thin-chapters.md#src-phase4-gapfill-thin-chapters-l277)
+- [phase5-evidence-rebase.md L294: 8. Readiness counting change](../../06-project-log/research-log/phase5-evidence-rebase.md#src-phase5-evidence-rebase-l294)
+- [phase5-gap-outcomes.md L123: 4. Readiness (`/tmp/audit/ready3.py`, law-only = SPECULATIVE precedent)](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l123)
+- [phase5-near-ready-push.md L1: Phase 5c — Metric fix + outcome push for near-READY chapters (2026-10-09)](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l1)
+- [phase5-near-ready-push.md L44: 2.4 Watch length, breaks, relief (Crisis 1, Crisis 7, Crisis 8) — replaces the relief-timing tiebreak in part](../crisis-01-command-watches-and-earth-24-h.md#src-phase5-near-ready-push-l44)
+- [phase5-near-ready-push.md L117: 4. Tiebreaks: replaced or kept](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l117)
+- [phase5-near-ready-push.md L139: 5. Readiness after this push](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l139)
+- [phase5-near-ready-push.md L176: 6. Blocked or unusable sources (this pass)](../../01-prep-volume/prep-16-security-and-force-organization-training-roe.md#src-phase5-near-ready-push-l176)
+- [phase6-new-chapters-jots.md L1: Phase 6b — New chapters and sections: outcome jot notes (2026-10-09)](../../06-project-log/research-log/phase6-new-chapters-jots.md#src-phase6-new-chapters-jots-l1)
+- [phase6-new-chapters-jots.md L13: 0. Numbering and placement (outline changes)](../../06-project-log/research-log/phase6-new-chapters-jots.md#src-phase6-new-chapters-jots-l13)
+

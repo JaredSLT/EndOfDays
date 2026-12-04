@@ -1,0 +1,23 @@
+# See also — research filed elsewhere that also applies here
+
+- [phase2-dayone-governance-jot-notes.md L363: Recommended next Phase 2 jot batches (parent chooses / continues)](../../06-project-log/research-log/phase2-dayone-governance-jot-notes.md#src-phase2-dayone-governance-jot-notes-l363)
+- [phase2-security-force-jot-notes.md L1: Phase 2 — Security / Force RESEARCH JOT NOTES](../../06-project-log/research-log/phase2-security-force-jot-notes.md#src-phase2-security-force-jot-notes-l1)
+- [phase2-security-force-jot-notes.md L372: Intoxicants on watch — fitness cross-link](../../06-project-log/research-log/phase2-security-force-jot-notes.md#src-phase2-security-force-jot-notes-l372)
+- [phase2-security-force-jot-notes.md L383: Pack-level cross-cut summary](../../06-project-log/research-log/phase2-security-force-jot-notes.md#src-phase2-security-force-jot-notes-l383)
+- [phase2-security-force-jot-notes.md L420: Phase 0 bake-in map](../../01-prep-volume/prep-16-security-and-force-organization-training-roe.md#src-phase2-security-force-jot-notes-l420)
+- [phase3-ethics-scenarios.md L34: 1.1 Use of force: evidence — *chapters (2026-10-09):* Prep 16, Crisis 8](../../01-prep-volume/prep-16-security-and-force-organization-training-roe.md#src-phase3-ethics-scenarios-l34)
+- [phase3-ethics-scenarios.md L95: 1.4 What remains uncertain — *chapters (2026-10-09):* Crisis 8, Crisis 9](../crisis-09-conflict-detention-sexual-violence-response.md#src-phase3-ethics-scenarios-l95)
+- [phase5-evidence-rebase.md L40: E3. Force: de-escalation (P0-5a; Prep 16, Crisis 8, Crisis 20)](../../01-prep-volume/prep-16-security-and-force-organization-training-roe.md#src-phase5-evidence-rebase-l40)
+- [phase5-evidence-rebase.md L44: E4. Food and water deprivation physiology (P0-5a "no ration/water cuts", P0-5b "full rations")](../../01-prep-volume/prep-16-security-and-force-organization-training-roe.md#src-phase5-evidence-rebase-l44)
+- [phase5-evidence-rebase.md L294: 8. Readiness counting change](../../06-project-log/research-log/phase5-evidence-rebase.md#src-phase5-evidence-rebase-l294)
+- [phase5-gap-outcomes.md L1: Phase 5b — Outcome evidence for the GAP chapters (2026-10-09)](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l1)
+- [phase5-gap-outcomes.md L36: 1.3 Force, custody, security operations (Prep 16, Crisis 8, Crisis 9)](../../01-prep-volume/prep-16-security-and-force-organization-training-roe.md#src-phase5-gap-outcomes-l36)
+- [phase5-gap-outcomes.md L87: 2. Defaults changed (register ERs dated 2026-10-09; prior text kept)](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l87)
+- [phase5-gap-outcomes.md L123: 4. Readiness (`/tmp/audit/ready3.py`, law-only = SPECULATIVE precedent)](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l123)
+- [phase5-near-ready-push.md L1: Phase 5c — Metric fix + outcome push for near-READY chapters (2026-10-09)](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l1)
+- [phase5-near-ready-push.md L38: 2.3 Security process (Prep 16, Crisis 8) — storage and team process only](../../01-prep-volume/prep-16-security-and-force-organization-training-roe.md#src-phase5-near-ready-push-l38)
+- [phase5-near-ready-push.md L44: 2.4 Watch length, breaks, relief (Crisis 1, Crisis 7, Crisis 8) — replaces the relief-timing tiebreak in part](../crisis-01-command-watches-and-earth-24-h.md#src-phase5-near-ready-push-l44)
+- [phase5-near-ready-push.md L100: 3. Defaults changed (detail in register rows; no labels here — labels sit in §2)](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l100)
+- [phase5-near-ready-push.md L117: 4. Tiebreaks: replaced or kept](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l117)
+- [phase5-near-ready-push.md L139: 5. Readiness after this push](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l139)
+

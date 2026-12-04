@@ -1,0 +1,22 @@
+# See also — research filed elsewhere that also applies here
+
+- [phase2-dayone-governance-jot-notes.md L363: Recommended next Phase 2 jot batches (parent chooses / continues)](../../06-project-log/research-log/phase2-dayone-governance-jot-notes.md#src-phase2-dayone-governance-jot-notes-l363)
+- [phase2-medical-mh-jot-notes.md L1: Phase 2 — Medical + Mental Health RESEARCH JOT NOTES](../../06-project-log/research-log/phase2-medical-mh-jot-notes.md#src-phase2-medical-mh-jot-notes-l1)
+- [phase2-medical-mh-jot-notes.md L462: Pack-level cross-cut summary](../../06-project-log/research-log/phase2-medical-mh-jot-notes.md#src-phase2-medical-mh-jot-notes-l462)
+- [phase3-ethics-scenarios.md L176: 4. Ritual vs resource: freedom of religion or belief (FoRB) [E/T/S] — *chapters (2026-10-09):* Prep 24, Crisis 11](../../01-prep-volume/prep-24-governance-charters-and-revision-authority.md#src-phase3-ethics-scenarios-l176)
+- [phase3-ethics-scenarios.md L180: 4.1 Evidence](../../01-prep-volume/prep-24-governance-charters-and-revision-authority.md#src-phase3-ethics-scenarios-l180)
+- [phase3-ethics-scenarios.md L193: 4.2 Defaults (P0-6a, ER 2026-10-07; refines P0-6 "safety overrides ritual")](../../01-prep-volume/prep-24-governance-charters-and-revision-authority.md#src-phase3-ethics-scenarios-l193)
+- [phase3-ethics-scenarios.md L209: 4.3 What remains uncertain](../../01-prep-volume/prep-24-governance-charters-and-revision-authority.md#src-phase3-ethics-scenarios-l209)
+- [phase5-evidence-rebase.md L117: E12. Remains: pathogen risk (P0-15, P0-15a; Crisis 11; Prep 8)](../../01-prep-volume/prep-08-closed-water-systems.md#src-phase5-evidence-rebase-l117)
+- [phase5-evidence-rebase.md L130: E13. Energy need (P0-25a "2,100 kcal" Sphere floor)](../../01-prep-volume/prep-08-closed-water-systems.md#src-phase5-evidence-rebase-l130)
+- [phase5-evidence-rebase.md L138: E14. Water quantity for hygiene (P0-25a "15 L" Sphere floor)](../../01-prep-volume/prep-08-closed-water-systems.md#src-phase5-evidence-rebase-l138)
+- [phase5-evidence-rebase.md L294: 8. Readiness counting change](../../06-project-log/research-log/phase5-evidence-rebase.md#src-phase5-evidence-rebase-l294)
+- [phase5-gap-outcomes.md L1: Phase 5b — Outcome evidence for the GAP chapters (2026-10-09)](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l1)
+- [phase5-gap-outcomes.md L63: 1.5 Death, remains, grief (Crisis 11, Crisis 10)](../crisis-10-mental-health-crisis-and-critical-incident.md#src-phase5-gap-outcomes-l63)
+- [phase5-gap-outcomes.md L87: 2. Defaults changed (register ERs dated 2026-10-09; prior text kept)](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l87)
+- [phase5-gap-outcomes.md L104: 3. Basis changes without a new default](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l104)
+- [phase5-gap-outcomes.md L123: 4. Readiness (`/tmp/audit/ready3.py`, law-only = SPECULATIVE precedent)](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l123)
+- [phase5-near-ready-push.md L1: Phase 5c — Metric fix + outcome push for near-READY chapters (2026-10-09)](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l1)
+- [phase5-near-ready-push.md L75: 2.11 Death and remains (Crisis 11, Crisis 10)](../crisis-10-mental-health-crisis-and-critical-incident.md#src-phase5-near-ready-push-l75)
+- [phase5-near-ready-push.md L139: 5. Readiness after this push](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l139)
+
