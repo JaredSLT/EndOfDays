@@ -39,7 +39,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 13 |
-| Readiness (latest audit, §11 2026-10-09) | **READY** — evidence items 14 (STRONG 6 / PARTIAL 6 / SPECULATIVE 2; spec 14%); key rules: outcome 1, uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 21 (STRONG 9 / PARTIAL 10 / SPECULATIVE 2; spec 10%); key rules: outcome 1, uncited 3 |
 | Matching chapter(s) | [Crisis 10](../02-crisis-volume/crisis-10-mental-health-crisis-and-critical-incident.md) · [Crisis 15](../02-crisis-volume/crisis-15-arts-sport-play-as-maintained-infrastructure.md) |
 
 ## Purpose

@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 28 |
-| Readiness (latest audit, §10 2026-10-09) | **READY TO DRAFT** — evidence items 9 (STRONG 4 / PARTIAL 4 / SPECULATIVE 1; spec 11%); key rules: outcome 4 |
+| Readiness (`readiness.py`) | **READY TO DRAFT** — evidence items 13 (STRONG 5 / PARTIAL 7 / SPECULATIVE 1; spec 8%); key rules: outcome 3 |
 | Matching chapter(s) | [Prep 12](../01-prep-volume/prep-12-medical-prep-kits-pharmacy-sterile-capacity.md) |
 
 ## Purpose

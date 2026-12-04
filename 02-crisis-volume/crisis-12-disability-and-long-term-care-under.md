@@ -92,7 +92,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 12 |
-| Readiness (latest audit, §11 2026-10-09) | **READY** — evidence items 47 (STRONG 22 / PARTIAL 19 / SPECULATIVE 6; spec 13%); key rules: outcome 7, uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 58 (STRONG 28 / PARTIAL 23 / SPECULATIVE 7; spec 12%); key rules: outcome 7, uncited 5 |
 | Matching chapter(s) | [Prep 34](../01-prep-volume/prep-34-population-age-structure.md) |
 
 ## Purpose

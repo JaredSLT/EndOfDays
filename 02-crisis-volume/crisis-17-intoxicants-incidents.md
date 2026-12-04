@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 17 |
-| Readiness (latest audit, §10 2026-10-09) | **THIN** — evidence items 12 (STRONG 3 / PARTIAL 4 / SPECULATIVE 5; spec 42%); key rules: uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 13 (STRONG 3 / PARTIAL 5 / SPECULATIVE 5; spec 38%); key rules: none |
 | Matching chapter(s) | [Prep 19](../01-prep-volume/prep-19-intoxicants-inventory-storage-policy-templates.md) |
 
 ## Purpose

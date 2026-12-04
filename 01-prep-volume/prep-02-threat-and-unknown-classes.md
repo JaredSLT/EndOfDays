@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 2 |
-| Readiness (latest audit, §10 2026-10-09) | **READY TO DRAFT** — evidence items 9 (STRONG 3 / PARTIAL 4 / SPECULATIVE 2; spec 22%); key rules: uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 9 (STRONG 3 / PARTIAL 4 / SPECULATIVE 2; spec 22%); key rules: uncited 4 |
 | Matching chapter(s) | [Crisis 2](../02-crisis-volume/crisis-02-immediate-life-threats.md) |
 
 ## Purpose

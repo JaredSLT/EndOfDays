@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 0 |
-| Readiness (latest audit, §10 2026-10-09) | **READY TO DRAFT** — evidence items 3 (STRONG 1 / PARTIAL 2 / SPECULATIVE 0; spec 0%); key rules: uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 3 (STRONG 1 / PARTIAL 2 / SPECULATIVE 0; spec 0%); key rules: uncited 3 |
 | Matching chapter(s) | [Crisis 0](../02-crisis-volume/crisis-00-day-one-page-and-first-24.md) |
 
 ## Purpose

@@ -37,7 +37,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 27 |
-| Readiness (latest audit, §12 2026-10-09) | **THIN** — evidence items 15 (STRONG 2 / PARTIAL 9 / SPECULATIVE 4; spec 27%); key rules: outcome 7, tiebreak 1 |
+| Readiness (`readiness.py`) | **READY TO DRAFT** — evidence items 16 (STRONG 2 / PARTIAL 10 / SPECULATIVE 4; spec 25%); key rules: outcome 7, tiebreak 1 |
 | Matching chapter(s) | [Prep 29](../01-prep-volume/prep-29-plant-health-and-crop-biosecurity.md) |
 
 ## Purpose

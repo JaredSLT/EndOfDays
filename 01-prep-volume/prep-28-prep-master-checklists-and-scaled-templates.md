@@ -39,7 +39,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 28 |
-| Readiness (`readiness.py` 2026-10-29) | **READY TO DRAFT** — evidence items 27 (STRONG 1 / PARTIAL 24 / SPECULATIVE 2; spec 7%); key rules: outcome 3, uncited 4. Prior audit §10 2026-10-09 said THIN (E 5, spec 0%). |
+| Readiness (`readiness.py`) | **THIN** — evidence items 27 (STRONG 1 / PARTIAL 24 / SPECULATIVE 2; spec 7%); key rules: outcome 3, uncited 4 |
 | Matching chapter(s) | [Crisis 25](../02-crisis-volume/crisis-25-standing-orders-library.md) |
 
 ## Purpose

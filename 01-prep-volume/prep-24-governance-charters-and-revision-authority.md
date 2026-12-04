@@ -80,7 +80,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 24 |
-| Readiness (`readiness.py` 2026-10-29) | **READY TO DRAFT** — evidence items 77 (STRONG 17 / PARTIAL 44 / SPECULATIVE 16; spec 21%); key rules: outcome 13, precedent-only 1, tiebreak 1, uncited 6. Prior audit §10 2026-10-09 said THIN. |
+| Readiness (`readiness.py`) | **THIN** — evidence items 76 (STRONG 16 / PARTIAL 44 / SPECULATIVE 16; spec 21%); key rules: outcome 13, precedent-only 1, tiebreak 1, uncited 6 |
 | Matching chapter(s) | [Crisis 1](../02-crisis-volume/crisis-01-command-watches-and-earth-24-h.md) · [Crisis 23](../02-crisis-volume/crisis-23-post-cut-off-revision-of-rules.md) |
 
 ## Purpose

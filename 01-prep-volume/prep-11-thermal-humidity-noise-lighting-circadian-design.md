@@ -51,7 +51,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 11 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 34 (STRONG 13 / PARTIAL 20 / SPECULATIVE 1; spec 3%); key rules: outcome 6, uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 78 (STRONG 27 / PARTIAL 46 / SPECULATIVE 5; spec 6%); key rules: outcome 7, uncited 5 |
 | Matching chapter(s) | [Crisis 16](../02-crisis-volume/crisis-16-circadian-and-quiet-hours-enforcement-when.md) |
 
 ## Purpose

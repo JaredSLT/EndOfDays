@@ -98,7 +98,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 12 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 155 (STRONG 42 / PARTIAL 82 / SPECULATIVE 31; spec 20%); key rules: outcome 12, uncited 5 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 243 (STRONG 64 / PARTIAL 134 / SPECULATIVE 45; spec 18%); key rules: outcome 16, tiebreak 1, uncited 5 |
 | Matching chapter(s) | [Crisis 5](../02-crisis-volume/crisis-05-medical-crisis-operations.md) · [Crisis 28](../02-crisis-volume/crisis-28-obstetric-and-newborn-emergency.md) |
 
 ## Purpose

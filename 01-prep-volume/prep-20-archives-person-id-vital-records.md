@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 20 |
-| Readiness (latest audit, §11 2026-10-09) | **READY** — evidence items 24 (STRONG 16 / PARTIAL 6 / SPECULATIVE 2; spec 8%); key rules: outcome 1, tiebreak 2, uncited 5 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 26 (STRONG 15 / PARTIAL 9 / SPECULATIVE 2; spec 8%); key rules: outcome 1, tiebreak 2, uncited 5 |
 | Matching chapter(s) | [Crisis 4](../02-crisis-volume/crisis-04-accounting-for-people-search-missing.md) · [Crisis 11](../02-crisis-volume/crisis-11-death-identification-remains.md) · [Crisis 14](../02-crisis-volume/crisis-14-privacy-monitoring-information-discipline.md) · [Crisis 26](../02-crisis-volume/crisis-26-crisis-logs-and-mandatory-archives.md) |
 
 ## Purpose

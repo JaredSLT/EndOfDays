@@ -92,7 +92,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 17 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 125 (STRONG 58 / PARTIAL 36 / SPECULATIVE 31; spec 25%); key rules: outcome 3, uncited 5 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 132 (STRONG 57 / PARTIAL 42 / SPECULATIVE 33; spec 25%); key rules: outcome 3, uncited 5 |
 | Matching chapter(s) | [Crisis 21](../02-crisis-volume/crisis-21-habitat-fission-under-pressure.md) |
 
 ## Purpose

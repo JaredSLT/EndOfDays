@@ -51,7 +51,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 14 |
-| Readiness (latest audit, §11 2026-10-09) | **READY** — evidence items 35 (STRONG 7 / PARTIAL 24 / SPECULATIVE 4; spec 11%); key rules: outcome 4, uncited 3 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 37 (STRONG 7 / PARTIAL 27 / SPECULATIVE 3; spec 8%); key rules: outcome 4, uncited 3 |
 | Matching chapter(s) | [Crisis 13](../02-crisis-volume/crisis-13-children-duty-ages-protection.md) |
 
 ## Purpose

@@ -93,7 +93,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 22 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 110 (STRONG 45 / PARTIAL 40 / SPECULATIVE 25; spec 23%); key rules: outcome 7, uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 154 (STRONG 55 / PARTIAL 65 / SPECULATIVE 34; spec 22%); key rules: outcome 8, uncited 4 |
 | Matching chapter(s) | [Crisis 22](../02-crisis-volume/crisis-22-drill-and-after-action-while-in.md) |
 
 ## Purpose

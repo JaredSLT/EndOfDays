@@ -59,7 +59,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 19 |
-| Readiness (`readiness.py` 2026-10-29) | **READY TO DRAFT** — evidence items 52 (STRONG 18 / PARTIAL 21 / SPECULATIVE 13; spec 25%); key rules: outcome 2, uncited 3. Prior audit §12 2026-10-09 said THIN (E 50, spec 26%). |
+| Readiness (`readiness.py`) | **THIN** — evidence items 53 (STRONG 16 / PARTIAL 23 / SPECULATIVE 14; spec 26%); key rules: outcome 2, uncited 4 |
 | Matching chapter(s) | [Crisis 17](../02-crisis-volume/crisis-17-intoxicants-incidents.md) |
 
 ## Purpose

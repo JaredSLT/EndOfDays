@@ -77,7 +77,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 23 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 49 (STRONG 9 / PARTIAL 32 / SPECULATIVE 8; spec 16%); key rules: outcome 1, uncited 5 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 77 (STRONG 12 / PARTIAL 47 / SPECULATIVE 18; spec 23%); key rules: outcome 1, uncited 4 |
 | Matching chapter(s) | [Crisis 7](../02-crisis-volume/crisis-07-rationing-and-labor-under-stress.md) |
 
 ## Purpose

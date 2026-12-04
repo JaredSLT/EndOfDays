@@ -74,7 +74,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 21 |
-| Readiness (latest audit, §10 2026-10-09) | **READY TO DRAFT** — evidence items 98 (STRONG 54 / PARTIAL 37 / SPECULATIVE 7; spec 7%); key rules: outcome 2, uncited 3 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 101 (STRONG 55 / PARTIAL 39 / SPECULATIVE 7; spec 7%); key rules: outcome 2, uncited 2 |
 | Matching chapter(s) | [Crisis 26](../02-crisis-volume/crisis-26-crisis-logs-and-mandatory-archives.md) |
 
 ## Purpose

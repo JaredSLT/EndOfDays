@@ -84,7 +84,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 6 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 172 (STRONG 43 / PARTIAL 99 / SPECULATIVE 30; spec 17%); key rules: outcome 10, uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 250 (STRONG 72 / PARTIAL 139 / SPECULATIVE 39; spec 16%); key rules: outcome 13, tiebreak 1, uncited 4 |
 | Matching chapter(s) | [Crisis 3](../02-crisis-volume/crisis-03-life-support-casualty-procedures.md) · [Crisis 29](../02-crisis-volume/crisis-29-power-degradation-generation-loss.md) |
 
 ## Purpose
