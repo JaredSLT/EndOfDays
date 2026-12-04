@@ -1,0 +1,9 @@
+# From [`wave5a-security-governance-2026-10-29.md`](../../06-project-log/research-log/wave5a-security-governance-2026-10-29.md)
+
+<!-- src: wave5a-security-governance-2026-10-29.md L198 | applies: Prep 16; Crisis 8 | skip: 0 -->
+<a id="src-wave5a-security-governance-2026-10-29-l198"></a>
+- **SG-05** Farrington DP, Welsh BC 2002, *Effects of improved street lighting on crime: a systematic review*, Home Office Research Study 251, PDF opened. "The overall reduction in crime after improved lighting was 20 per cent in experimental areas compared with control areas." "a theory of street lighting focussing on its role in increasing community pride and informal social control may be more plausible than a theory focussing on increased surveillance and increased deterrence." — PARTIAL. Transfer: public-place lighting evaluations found fewer recorded crimes; the same reviews do not justify a surveillance or hardening scheme.
+- **SG-06** Welsh BC, Farrington DP 2022, *Criminology & Public Policy*, Wiley abstract page retrieved. "street lighting interventions are associated with a significant desirable effect on total crime (14% reduction in treatment areas compared with comparable control areas)"; "a significant reduction in property crimes, but not in violent crimes." — PARTIAL. Transfer: the updated pool is smaller than the 2002 headline and is not a violent-crime result.
+- **SG-07** PubMed 31292784, abstract via E-utilities, "Does the Gendered Approach of Bystander Programs Matter in the Prevention of Sexual Assault Among Adolescents and College Students?" "bystander programs have a significant, desirable effect on bystander intervention, but no significant effect on sexual assault perpetration." — PARTIAL. Transfer: intervention behavior moved; perpetration did not, in this pool. No programme content is carried forward.
+<!-- /src -->
+

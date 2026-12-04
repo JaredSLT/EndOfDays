@@ -1,0 +1,20 @@
+# See also — research filed elsewhere that also applies here
+
+- [phase2-contact-quarantine-fission-jot-notes.md L768: Crisis remainder candidates](../../06-project-log/research-log/phase2-contact-quarantine-fission-jot-notes.md#src-phase2-contact-quarantine-fission-jot-notes-l768)
+- [phase2-contact-quarantine-fission-jot-notes.md L785: Recommended next](../../06-project-log/research-log/phase2-contact-quarantine-fission-jot-notes.md#src-phase2-contact-quarantine-fission-jot-notes-l785)
+- [phase2-remainder-jot-notes.md L1: Phase 2 — Remainder Pack RESEARCH JOT NOTES (Queue #7)](../../06-project-log/research-log/phase2-remainder-jot-notes.md#src-phase2-remainder-jot-notes-l1)
+- [phase2-remainder-jot-notes.md L1129: Honest remaining research holes (uncertainty register — still open)](../../06-project-log/research-log/phase2-remainder-jot-notes.md#src-phase2-remainder-jot-notes-l1129)
+- [phase2-remainder-jot-notes.md L1152: Pack #7 completion checklist](../../06-project-log/research-log/phase2-remainder-jot-notes.md#src-phase2-remainder-jot-notes-l1152)
+- [phase4-gapfill-thin-chapters.md L1: Phase 4 Gap-fill — THIN / GAP chapters (jot notes)](../../06-project-log/research-log/phase4-gapfill-thin-chapters.md#src-phase4-gapfill-thin-chapters-l1)
+- [phase4-gapfill-thin-chapters.md L14: 1. G1 — Incident command doctrine for the day-one order (Crisis 0, Crisis 4, Crisis 25; register P0-12)](../crisis-00-day-one-page-and-first-24.md#src-phase4-gapfill-thin-chapters-l14)
+- [phase4-gapfill-thin-chapters.md L16: 1.1 Evidence (quoted)](../crisis-00-day-one-page-and-first-24.md#src-phase4-gapfill-thin-chapters-l16)
+- [phase4-gapfill-thin-chapters.md L34: 1.2 What it settles, and what it does not](../crisis-00-day-one-page-and-first-24.md#src-phase4-gapfill-thin-chapters-l34)
+- [phase4-gapfill-thin-chapters.md L39: 1.3 MUST / SHOULD / MAY (Crisis 0, Crisis 4, Crisis 25)](../crisis-00-day-one-page-and-first-24.md#src-phase4-gapfill-thin-chapters-l39)
+- [phase4-gapfill-thin-chapters.md L277: 10. Register changes made (evidence-based revisions, 2026-10-09)](../../06-project-log/research-log/phase4-gapfill-thin-chapters.md#src-phase4-gapfill-thin-chapters-l277)
+- [phase5-evidence-rebase.md L92: E9. Incident command (P0-12a; Crisis 0, 1, 4, 25)](../crisis-00-day-one-page-and-first-24.md#src-phase5-evidence-rebase-l92)
+- [phase5-near-ready-push.md L10: 1. Metric change (documented; scratch `/tmp/audit/ready4.py` + `/tmp/audit/dec.py` + `/tmp/audit/ready5.py`)](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l10)
+- [phase5-near-ready-push.md L139: 5. Readiness after this push](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l139)
+- [emergencies-A-physical-2026-10-09-fire.md — fire action card](../../06-project-log/research-log/emergencies-A-physical-2026-10-09-fire.md#src-ea-fire-actions) (P0-32)
+- [emergencies-A-physical-2026-10-09-toxic-atmos.md — generic toxic-release card](../../06-project-log/research-log/emergencies-A-physical-2026-10-09-toxic-atmos.md#src-ea-toxic-generic) (P0-32)
+- [Universal emergency card (template)](../../05-tools-templates/universal-emergency-card.md) (P0-32)
+

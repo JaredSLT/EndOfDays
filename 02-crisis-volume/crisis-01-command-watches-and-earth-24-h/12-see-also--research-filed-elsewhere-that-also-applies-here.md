@@ -1,0 +1,20 @@
+# See also — research filed elsewhere that also applies here
+
+- [phase2-dayone-governance-jot-notes.md L1: Phase 2 — Day-One + Governance RESEARCH JOT NOTES](../../06-project-log/research-log/phase2-dayone-governance-jot-notes.md#src-phase2-dayone-governance-jot-notes-l1)
+- [phase2-dayone-governance-jot-notes.md L349: Pack-level Phase 0 bake-in checklist](../../06-project-log/research-log/phase2-dayone-governance-jot-notes.md#src-phase2-dayone-governance-jot-notes-l349)
+- [phase3-gapfill-governance-veto.md L77: 5. Emergency-power stubs (Crisis 1 / Prep 24)](../../01-prep-volume/prep-24-governance-charters-and-revision-authority.md#src-phase3-gapfill-governance-veto-l77)
+- [phase4-gapfill-thin-chapters.md L1: Phase 4 Gap-fill — THIN / GAP chapters (jot notes)](../../06-project-log/research-log/phase4-gapfill-thin-chapters.md#src-phase4-gapfill-thin-chapters-l1)
+- [phase4-gapfill-thin-chapters.md L235: 8. G3 — Governance switch point for 13–29 people (Prep 24, Crisis 1; register P0-8)](../../01-prep-volume/prep-24-governance-charters-and-revision-authority.md#src-phase4-gapfill-thin-chapters-l235)
+- [phase4-gapfill-thin-chapters.md L237: 8.1 Evidence (quoted)](../../01-prep-volume/prep-24-governance-charters-and-revision-authority.md#src-phase4-gapfill-thin-chapters-l237)
+- [phase4-gapfill-thin-chapters.md L247: 8.2 Result](../../01-prep-volume/prep-24-governance-charters-and-revision-authority.md#src-phase4-gapfill-thin-chapters-l247)
+- [phase4-gapfill-thin-chapters.md L256: 8.3 MUST / SHOULD / MAY (Prep 24, Crisis 1)](../../01-prep-volume/prep-24-governance-charters-and-revision-authority.md#src-phase4-gapfill-thin-chapters-l256)
+- [phase4-gapfill-thin-chapters.md L277: 10. Register changes made (evidence-based revisions, 2026-10-09)](../../06-project-log/research-log/phase4-gapfill-thin-chapters.md#src-phase4-gapfill-thin-chapters-l277)
+- [phase5-evidence-rebase.md L92: E9. Incident command (P0-12a; Crisis 0, 1, 4, 25)](../crisis-00-day-one-page-and-first-24.md#src-phase5-evidence-rebase-l92)
+- [phase5-evidence-rebase.md L294: 8. Readiness counting change](../../06-project-log/research-log/phase5-evidence-rebase.md#src-phase5-evidence-rebase-l294)
+- [phase5-gap-outcomes.md L1: Phase 5b — Outcome evidence for the GAP chapters (2026-10-09)](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l1)
+- [phase5-gap-outcomes.md L12: 1.1 Command, handover, day-one checklists, accountability, search (Crisis 0, Crisis 1, Crisis 4)](../crisis-00-day-one-page-and-first-24.md#src-phase5-gap-outcomes-l12)
+- [phase5-gap-outcomes.md L104: 3. Basis changes without a new default](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l104)
+- [phase5-gap-outcomes.md L123: 4. Readiness (`/tmp/audit/ready3.py`, law-only = SPECULATIVE precedent)](../../06-project-log/research-log/phase5-gap-outcomes.md#src-phase5-gap-outcomes-l123)
+- [phase5-near-ready-push.md L100: 3. Defaults changed (detail in register rows; no labels here — labels sit in §2)](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l100)
+- [phase5-near-ready-push.md L117: 4. Tiebreaks: replaced or kept](../../06-project-log/research-log/phase5-near-ready-push.md#src-phase5-near-ready-push-l117)
+
