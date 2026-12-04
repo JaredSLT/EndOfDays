@@ -2,7 +2,6 @@
 
 *P0-32 (2026-10-09). Copied word for word from Track C §4 ([source](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09.md#src-ec-4)). Primary chapter: [Crisis 0](../02-crisis-volume/crisis-00-day-one-page-and-first-24.md) (front of the Crisis volume); standing-orders copy: [Crisis 25](../02-crisis-volume/crisis-25-standing-orders-library.md). Priority order behind step 6: [how to read §1.7](../00-front-matter/how-to-read.md); hazard ranking and drill tiers: [hazard register](../04-decisions/hazard-register.md). Post at every refuge, compartment exit and control point; teach memory items 1–3 to everyone from school age.*
 
-<!-- src: emergencies-C-framework-human-2026-10-09.md L344 | applies: Crisis 0; Crisis 25 | skip: 0 -->
 <a id="src-ec-4"></a>
 
 ##### 4. Universal emergency card (jot form; one page; for Crisis 25 tear-out and Crisis 0 margin)
@@ -60,6 +59,5 @@ READ-DO (one person reads aloud, others answer "done")
 | C-UC-3 | **MUST** time the card in the monthly drill; target: memory items 1–3 complete for the whole population within the posted refuge time | EC-30 | MISSION TIEBREAK |
 
 *(Defaults roll-up, placement, bibliography, gaps and quote check: [Part 3](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09-sources.md).)*
-<!-- /src -->
 
 Back to [Tools & templates](_index.md) · [Home](../Home.md).
