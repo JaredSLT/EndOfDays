@@ -40,6 +40,32 @@
 - MUST have workable procedures if animals are absent or lost.
   - ↳ *register:* none cited · *strength:* not labelled in outline
 
+
+<!-- src: phase2-remainder-jot-notes.md L883 | applies: Crisis 18 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l883"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L887 | applies: Crisis 18 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l887"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L896 | applies: Crisis 18 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l896"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L904 | applies: Crisis 18 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l904"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L909 | applies: Crisis 18 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l909"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L915 | applies: Crisis 18 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l915"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L919 | applies: Crisis 18 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l919"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L923 | applies: Crisis 18 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l923"></a>
+<!-- /src -->
+
 ## Outline notes
 
 **Analog strength:** PARTIAL (Bio2; Antarctic introduction bans; sled-dog morale). *2026-10-09:* TH-04, TH-05, TH-07 cited (G2 closed).
@@ -48,92 +74,30 @@
 **Research Appendix hooks:** Contested cull ethics; morale vs ecology.
 **Uncertainty:** Emotional vs ecology cost local (Uncertainty #4).
 
-## Research jot notes
+## Source logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
-
-### From [`phase2-remainder-jot-notes.md`](../06-project-log/research-log/phase2-remainder-jot-notes.md)
-
-<!-- src: phase2-remainder-jot-notes.md L883 | applies: Crisis 18 | skip: 0 -->
+<a id="research-jot-notes"></a>
+<a id="from-phase2-remainder-jot-notesmd06-project-logresearch-logphase2-remainder-jot-notesmd"></a>
 <a id="src-phase2-remainder-jot-notes-l883"></a>
-
-#### Crisis 18 — Animals in crisis (production & companion)
-
-**Purpose one-liner.** Keep production animals within human-priority ecology; re-validate companion gates under stress; run without-animals branch.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L887 | applies: Crisis 18 | skip: 0 -->
+<a id="crisis-18--animals-in-crisis-production--companion"></a>
 <a id="src-phase2-remainder-jot-notes-l887"></a>
-
-###### Bullet jot notes
-
-- **18.1 Production animal emergency care [T]** — vet competence; isolation if zoonosis; do not divert human critical meds without charter ethics record.
-- **18.2 Feed triage [T/S]** — humans first within charter ethics; production animals that support human nutrition prioritized over pure companions.
-- **18.3 Companion gate re-validation [T]** — when ecology budget tightens, **MUST** re-run Prep 18 five gates; companions may be reclassified / relocated / humanely culled per charter — contested ethics → Appendix III.3 (no sensational drafting).
-- **18.4 Zoonosis under Crisis [T/S]** — interface Crisis 6 quarantine; PPE scarcity stewardship.
-- **18.5 Without-animals branch [E/T]** — procedures if animals absent or lost; pest/mold still apply (Prep 10 / LS pack).
-- Hard-topic care: cull ethics contested (Uncertainty #4) — procedures + archive, not ideology.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L896 | applies: Crisis 18 | skip: 0 -->
+<a id="bullet-jot-notes"></a>
 <a id="src-phase2-remainder-jot-notes-l896"></a>
-
-###### MUST / SHOULD / MAY stubs
-
-- **MUST** re-validate companion gates when ecology budget tightens.
-- **MUST** run zoonosis plan if animals present.
-- **MUST** have workable procedures if animals are absent or lost.
-- **SHOULD** prioritize production animals that support human nutrition.
-- **MAY** operate indefinitely without animals.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L904 | applies: Crisis 18 | skip: 0 -->
+<a id="must--should--may-stubs"></a>
 <a id="src-phase2-remainder-jot-notes-l904"></a>
-
-###### Analog strength + source families
-
-- **PARTIAL** — Bio2; Antarctic introduction bans; sled-dog morale.
-- Sources: Prep 18 gates; Biosphere 2 animal lessons.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L909 | applies: Crisis 18 | skip: 0 -->
+<a id="analog-strength--source-families"></a>
 <a id="src-phase2-remainder-jot-notes-l909"></a>
-
-###### Diagram TODOs
-
-- [ ] Feed triage board
-- [ ] Companion re-validation checklist
-- [ ] Zoonosis isolation sketch
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L915 | applies: Crisis 18 | skip: 0 -->
+<a id="diagram-todos"></a>
 <a id="src-phase2-remainder-jot-notes-l915"></a>
-
-###### Research Appendix hooks
-
-- III.3 contested cull ethics; morale vs ecology (both sides).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L919 | applies: Crisis 18 | skip: 0 -->
+<a id="research-appendix-hooks"></a>
 <a id="src-phase2-remainder-jot-notes-l919"></a>
-
-###### Uncertainty / flags
-
-- Emotional vs ecology cost local (Uncertainty #4).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L923 | applies: Crisis 18 | skip: 0 -->
+<a id="uncertainty--flags"></a>
 <a id="src-phase2-remainder-jot-notes-l923"></a>
+<a id="phase-1--phase-2-cross-links"></a>
 
-###### Phase 1 / Phase 2 cross-links
+Copied blocks are not repeated in this chapter. Read the log each block came from. This chapter keeps one key-rules list.
 
-- Prep 18 (this pack)
-- Quarantine: [`phase2-contact-quarantine-fission-jot-notes.md`](../06-project-log/research-log/phase2-contact-quarantine-fission-jot-notes.md) Crisis 6
-- Food/waste: [`phase2-life-support-jot-notes.md`](../06-project-log/research-log/phase2-life-support-jot-notes.md) Prep 9–10
-- MH morale interface: [`phase2-medical-mh-jot-notes.md`](../06-project-log/research-log/phase2-medical-mh-jot-notes.md) Crisis 10 (non-spectacle)
-
----
-<!-- /src -->
+- [phase2-remainder-jot-notes.md](../06-project-log/research-log/phase2-remainder-jot-notes.md)
 
 ## See also — research filed elsewhere that also applies here
 

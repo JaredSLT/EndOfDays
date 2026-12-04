@@ -34,6 +34,35 @@
 - Novel-agent effects stay speculative. This card has no production steps.
   - ↳ *register:* none cited · *strength:* SPECULATIVE
 
+
+<!-- src: phase2-remainder-jot-notes.md L833 | applies: Crisis 17 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l833"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L837 | applies: Crisis 17 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l837"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L841 | applies: Crisis 17 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l841"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L850 | applies: Crisis 17 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l850"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L857 | applies: Crisis 17 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l857"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L862 | applies: Crisis 17 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l862"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L866 | applies: Crisis 17 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l866"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L870 | applies: Crisis 17 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l870"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L874 | applies: Crisis 17 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l874"></a>
+<!-- /src -->
+
 ## Outline notes
 
 **Analog strength:** PARTIAL (USAP/Navy fitness-for-duty analogs).
@@ -42,97 +71,32 @@
 **Research Appendix hooks:** Analog policy comparison tables.
 **Uncertainty:** Invented substance pharmacology SPECULATIVE.
 
-## Research jot notes
+## Source logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
-
-### From [`phase2-remainder-jot-notes.md`](../06-project-log/research-log/phase2-remainder-jot-notes.md)
-
-<!-- src: phase2-remainder-jot-notes.md L833 | applies: Crisis 17 | skip: 0 -->
+<a id="research-jot-notes"></a>
+<a id="from-phase2-remainder-jot-notesmd06-project-logresearch-logphase2-remainder-jot-notesmd"></a>
 <a id="src-phase2-remainder-jot-notes-l833"></a>
-
-#### Crisis 17 — Intoxicants incidents
-
-**Purpose one-liner.** Manage invented-substance incidents: fitness-for-duty, treatment, security interface.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L837 | applies: Crisis 17 | skip: 0 -->
+<a id="crisis-17--intoxicants-incidents"></a>
 <a id="src-phase2-remainder-jot-notes-l837"></a>
-
-###### POINTER — execute Phase 1 template; do not fork policy
-
-**Policy body:** [`phase1-intoxicants-policy-template.md`](../05-tools-templates/intoxicants-policy-template.md). This chapter = **incident execution** jots only.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L841 | applies: Crisis 17 | skip: 0 -->
+<a id="pointer--execute-phase-1-template-do-not-fork-policy"></a>
 <a id="src-phase2-remainder-jot-notes-l841"></a>
-
-###### Bullet jot notes
-
-- **17.1 Detection & immediate safety [E/T]** — stop hazardous duty; protect airway/trauma as medical first if indicated.
-- **17.2 Fitness-for-duty removal [T]** — **MUST** remove unfit from LS / security / medical watches; document.
-- **17.3 Treatment / MH interface [T]** — misuse = MH + discipline hybrid per charter — not spectacle (Crisis 10).
-- **17.4 Storage breach response [T/S]** — re-seal; two-person integrity if used; inventory delta to Crisis 26.
-- **17.5 Policy deviation records [S]** — communal access changes **MAY** only via Revision Board (Crisis 23).
-- Minors / coercion / sexual-violence interfaces → security Crisis 9; child protection Prep/Crisis child chapters — no minor force roles (P0-21).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L850 | applies: Crisis 17 | skip: 0 -->
+<a id="bullet-jot-notes"></a>
 <a id="src-phase2-remainder-jot-notes-l850"></a>
-
-###### MUST / SHOULD / MAY stubs
-
-- **MUST** remove unfit persons from hazardous duty.
-- **MUST** secure storage after breach with two-person integrity if used.
-- **SHOULD** treat misuse as MH + discipline hybrid per charter — not spectacle.
-- **MAY** adjust communal access only via Revision Board.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L857 | applies: Crisis 17 | skip: 0 -->
+<a id="must--should--may-stubs"></a>
 <a id="src-phase2-remainder-jot-notes-l857"></a>
-
-###### Analog strength + source families
-
-- **PARTIAL** — USAP/Navy fitness-for-duty analogs (principles only).
-- Invented pharmacology **SPECULATIVE**.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L862 | applies: Crisis 17 | skip: 0 -->
+<a id="analog-strength--source-families"></a>
 <a id="src-phase2-remainder-jot-notes-l862"></a>
-
-###### Diagram TODOs
-
-- Phase 1 cards → Crisis 25 library (incident ladder; removal card; re-seal checklist).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L866 | applies: Crisis 17 | skip: 0 -->
+<a id="diagram-todos"></a>
 <a id="src-phase2-remainder-jot-notes-l866"></a>
-
-###### Research Appendix hooks
-
-- III.1 analog policy comparison tables (principles).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L870 | applies: Crisis 17 | skip: 0 -->
+<a id="research-appendix-hooks"></a>
 <a id="src-phase2-remainder-jot-notes-l870"></a>
-
-###### Uncertainty / flags
-
-- Invented substance pharmacology **SPECULATIVE**.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L874 | applies: Crisis 17 | skip: 0 -->
+<a id="uncertainty--flags"></a>
 <a id="src-phase2-remainder-jot-notes-l874"></a>
+<a id="phase-1--phase-2-cross-links"></a>
 
-###### Phase 1 / Phase 2 cross-links
+Copied blocks are not repeated in this chapter. Read the log each block came from. This chapter keeps one key-rules list.
 
-- **Primary:** [`phase1-intoxicants-policy-template.md`](../05-tools-templates/intoxicants-policy-template.md)
-- MH: [`phase2-medical-mh-jot-notes.md`](../06-project-log/research-log/phase2-medical-mh-jot-notes.md) Crisis 10
-- Security: [`phase2-security-force-jot-notes.md`](../06-project-log/research-log/phase2-security-force-jot-notes.md) Crisis 8–9
-- Prep 19 pointer (this pack)
-
----
-<!-- /src -->
+- [phase2-remainder-jot-notes.md](../06-project-log/research-log/phase2-remainder-jot-notes.md)
 
 ## See also — research filed elsewhere that also applies here
 

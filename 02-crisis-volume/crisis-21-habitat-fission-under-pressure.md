@@ -37,6 +37,50 @@
 - SHOULD decide who moves by lot between two pre-formed groups, or by volunteers, after the daughter site is proven (P0-27a; TH-08 — PARTIAL) (**ER 2026-10-09**, [`research/phase4-gapfill-thin-chapters.md`](../06-project-log/research-log/phase4-gapfill-thin-chapters.md) §3).
   - ↳ *register:* [P0-27a](../04-decisions/register.md#p0-27a) · *strength:* PARTIAL
 
+
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L545 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l545"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L551 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l551"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L553 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l553"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L560 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l560"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L566 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l566"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L572 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l572"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L578 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l578"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L583 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l583"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L589 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l589"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L598 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l598"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L603 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l603"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L609 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l609"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L613 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l613"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L619 | applies: Crisis 21 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l619"></a>
+<!-- /src -->
+
 ## Outline notes
 
 **Analog strength:** PARTIAL–SPECULATIVE (Hutterite fission; intentional community splits). *MUST basis (phase4 audit 2026-10-09):* same as Prep 26 — P0-27, P0-1, P0-25; SR-08 verified; MUSTs kept.
@@ -45,148 +89,42 @@
 **Research Appendix hooks:** Demography analogs; failure cases.
 **Uncertainty:** High (**PARTIAL**–**SPECULATIVE**).
 
-## Research jot notes
+## Source logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
-
-### From [`phase2-contact-quarantine-fission-jot-notes.md`](../06-project-log/research-log/phase2-contact-quarantine-fission-jot-notes.md)
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L545 | applies: Crisis 21 | skip: 0 -->
+<a id="research-jot-notes"></a>
+<a id="from-phase2-contact-quarantine-fission-jot-notesmd06-project-logresearch-logphase2-contact-quarantine-fission-jot-notesmd"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l545"></a>
-
-#### Crisis 21 — Habitat fission under pressure
-
-**Purpose one-liner.** Execute fission checklist when overshoot or irreconcilable split threatens life-support.
-
-**Execute:** [`phase1-fission-charter-template.md`](../05-tools-templates/fission-charter-template.md) Annex A under Crisis conditions — jot notes below = pressure-context reminders, not a second template.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L551 | applies: Crisis 21 | skip: 0 -->
+<a id="crisis-21--habitat-fission-under-pressure"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l551"></a>
-
-###### Bullet jot notes
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L553 | applies: Crisis 21 | skip: 0 -->
+<a id="bullet-jot-notes"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l553"></a>
-
-###### 21.1 Confirm trigger **[T/S]**
-
-- Record trigger class + evidence; **verify measured** carrying capacity / buffers (not rumor).
-- Attempt mediation if factional unless imminent LS harm (SHOULD).
-- Activate Pattern A if irreversible LS harm imminent (MUST).
-- If overshoot — show Crisis 7 diet-cut alternative considered; document why fission chosen.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L560 | applies: Crisis 21 | skip: 0 -->
+<a id="211-confirm-trigger-ts"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l560"></a>
-
-###### 21.2 Activate daughter charter **[S]**
-
-- Complete Phase 1 one-pager; ratify per Revision Board / supermajority rules.
-- Issue charter ID + version; freeze mission continuity items.
-- **STOP** if critical redundancy attestation fails either side.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L566 | applies: Crisis 21 | skip: 0 -->
+<a id="212-activate-daughter-charter-s"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l566"></a>
-
-###### 21.3 Execute skill/seed/tool/medical split **[S]**
-
-- People split with matrices updated both sides; BOM fairness for seeds/tools/medical/archives.
-- Security leads both sides adult-qualified; no minor force roles.
-- Record gaps + mitigation; do not strand either habitat without air/water/power/med/food depth.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L572 | applies: Crisis 21 | skip: 0 -->
+<a id="213-execute-skillseedtoolmedical-split-s"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l572"></a>
-
-###### 21.4 Prove-out quarantine **[T/S]**
-
-- Seal free movement; independent LS path on daughter; local SOP duration dates (**SPECULATIVE** if magic-number temptation).
-- Decontaminate transfers; named clearance authority; extreme caution external intake both sides.
-- Infection event during prove-out → Crisis 6 deepen procedures.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L578 | applies: Crisis 21 | skip: 0 -->
+<a id="214-prove-out-quarantine-ts"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l578"></a>
-
-###### 21.5 Post-fission contact rules **[T]**
-
-- Activate Prep 26.5 / Prep 25 protocols; treat as Crisis 20 other-group until clear.
-- Joint LS gate as pre-agreed; archive all inter-habitat contacts.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L583 | applies: Crisis 21 | skip: 0 -->
+<a id="215-post-fission-contact-rules-t"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l583"></a>
-
-###### 21.6 Mandatory archive **[E]**
-
-- **MUST** archive fission both sides + any joint cache; public factual notice.
-- Hotwash ≤7 Earth days; expire field orders unless ratified.
-- Update population matrices / carrying-capacity headers after split (Prep 3).
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L589 | applies: Crisis 21 | skip: 0 -->
+<a id="216-mandatory-archive-e"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l589"></a>
-
-###### MUST / SHOULD / MAY stubs (Crisis 21)
-
-- **MUST** retain critical skill redundancy on both sides.
-- **MUST** split by BOM fairness, not politics alone.
-- **MUST** prove independent LS before free movement.
-- **MUST** archive the fission.
-- **SHOULD** mediate factional triggers when safe; hotwash in 7 days.
-- **MAY** abort fission and return to diet-cut / mediation if redundancy fails mid-execution.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L598 | applies: Crisis 21 | skip: 0 -->
+<a id="must--should--may-stubs-crisis-21"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l598"></a>
-
-###### Analog strength + durable sources
-
-- **PARTIAL–SPECULATIVE** — Hutterite fission; intentional-community splits.
-- Phase 0 §26; Prep 26; Phase 1 fission charter template.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L603 | applies: Crisis 21 | skip: 0 -->
+<a id="analog-strength--durable-sources"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l603"></a>
-
-###### Diagram TODOs
-
-- [ ] Execution checklist (Annex A pointer + Crisis pressure annotations).
-- [ ] Split matrix (Phase 1 worksheet pointer).
-- [ ] Prove-out timeline with abort reseal.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L609 | applies: Crisis 21 | skip: 0 -->
+<a id="diagram-todos"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l609"></a>
-
-###### Research Appendix hooks
-
-- Demography analogs; failure cases (both sides degraded).
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L613 | applies: Crisis 21 | skip: 0 -->
+<a id="research-appendix-hooks"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l613"></a>
-
-###### Uncertainty / flags
-
-- High — **PARTIAL–SPECULATIVE**.
-- Prove-out duration — **SPECULATIVE**.
-- Measured capacity — Uncertainty #1.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L619 | applies: Crisis 21 | skip: 0 -->
+<a id="uncertainty--flags"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l619"></a>
+<a id="phase-1--phase-2-cross-links"></a>
 
-###### Phase 1 / Phase 2 cross-links
+Copied blocks are not repeated in this chapter. Read the log each block came from. This chapter keeps one key-rules list.
 
-- **[`phase1-fission-charter-template.md`](../05-tools-templates/fission-charter-template.md)** (primary).
-- Prep 26; Prep 3 / Crisis 7; Prep 25 / Crisis 20; Crisis 6 / 19; Prep 24 / Crisis 23.
-
----
-<!-- /src -->
+- [phase2-contact-quarantine-fission-jot-notes.md](../06-project-log/research-log/phase2-contact-quarantine-fission-jot-notes.md)
 
 ## See also — research filed elsewhere that also applies here
 
