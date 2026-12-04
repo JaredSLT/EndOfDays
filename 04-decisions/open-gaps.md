@@ -268,3 +268,80 @@ The eight logs are [wave1](../06-project-log/research-log/wave1-blocked-sources-
 **Wave 1 marks still failed:** TH-18 and TH-19 IOM; GAMEO; DL-ATUS; LX-11 tables; Thresher USNI; NCBI Bookshelf; MMWR, NIOSH HHE, CFC-113, HFC-134a, NFPA, news, Miami, and Navy fire reviews; LA-19 LLIS 1143; LP-ICES-OGA; LP-44 Sandia NEPO; Jordan 2017 and Preger 2020; Princess Elisabeth; OUP BIOS-3 PDF; Kratky CTAHR; Wainwright PMIDs; Heatley 1944 and Moyer 1946; NX-19 Prater; Staffell and Hamilton; EB-21 Siegel; Rolls 1981 and Kramer 2001; EB2-54 Rogozov; EB2-83 Armstrong; Antarctic reviews; Sandy ICU; Peel body text; five unnamed NTRS ECLSS abstracts; Cohen and Tilman 1996; Black 1966; fallout-shelter trials; premortem thesis; Kursk, Salyut 7, Soyuz 11, and Comandante Ferraz.
 
 Later logs, not a rewrite of the wave 1 table: wave 3a quotes a 12 Nov 2016 Wayback capture of LLIS 1143; wave 3b says the Preger manuscript and Jordan findings were opened, and quotes Prater as opened; wave 2 says an archive.org OCR of shelter report AD0635501 was opened; wave 4 says a Rogozov BMJ section PDF and a Black 1966 publisher abstract were opened, and an Armstrong letter only as a Google Scholar extract; wave 5a says the Siegel manuscript was opened from `https://osf.io/r6nhe`. The close-out re-fetch of that OSF URL did not return the quoted sentences (see [wave7 close-out](../06-project-log/research-log/wave7-closeout-2026-10-29.md)).
+
+# 12. Unsourced questions — split
+
+The 66 not-found questions in the Q1–Q167 catalogue had no split between questions that block a rule and background questions. A question is under `blocks a MUST` only when a current rule needs that answer before it can state a number or a step. Every other unsourced question is background. No sources are added. Sections 1–11 are unchanged.
+
+## blocks a MUST
+
+None. No current MUST is waiting on one of these answers before it can state a number or a step. Where a number or a step is already printed, it is already printed (often as a mission tiebreak). Where it is not printed, the current rule already declines to state it.
+
+## background
+
+- Q1. Edible dry mass and kcal per kWh of modern LED light for a complete diet
+- Q2. Keep-alive power per person excluding food light
+- Q7. Element loss fractions per year (N, P, K, I, Se, Zn, Cu, Fe)
+- Q9. Failure rates and repair hours for a 90-day and 12-month spare bridge
+- Q18. Multi-year trace-gas accumulation
+- Q19. Algae or plant O₂ per square metre under electric light
+- Q20. Ozone from UV lamps and ionisers
+- Q22. Residual-current devices: trip current, time, failure rate
+- Q23. Stored-water chemistry over years
+- Q27. Outcome basis for potability limits
+- Q28. Heat-drying energy per kilogram of faeces
+- Q30. Lunar Palace 365 against a primary page
+- Q31. Kratky: yield and failure, not a recipe
+- Q34. Rolls 1981 and Kramer 2001
+- Q35. Menu rotation in Antarctic stations, submarines, or Biosphere 2
+- Q36. Pythium between connected hydroponic loops
+- Q37. Separate crop compartments and harvest loss
+- Q39. Frozen-seed viability by species, and regeneration size versus drift
+- Q40. Small livestock: feed conversion, water, waste, zoonosis, breeding size
+- Q44. Biosphere 2 soil carbon versus oxygen liability
+- Q45. Diesel and biodiesel storage life
+- Q50. Sodium-ion field failures
+- Q54. Princess Elisabeth turbine losses
+- Q63. Leak-rate trending beyond LG-09
+- Q65. Structural early warning beyond Sampoong
+- Q67. Miami, Cullen, Soyuz 11, Salyut 7
+- Q68. Hydrogen release
+- Q69. Inspection interval after a leak
+- Q71. Large sealed buildings, as bounds only
+- Q77. Machine tools remote stations actually used
+- Q88. Prophylactic appendectomy and obstruction without an operation
+- Q92. Air changes, CO2, and transmission in recirculated air
+- Q95. Spectacle-lens stock and hearing-aid batteries
+- Q97. Non-specialist dementia care time
+- Q98. Class-level substitution when a stock is out
+- Q99. Moisture at which mould grows back after drying
+- Q107. Injury rates of light work by age
+- Q110. Childcare ratios and injury
+- Q113. Lid, fire blanket, and extinguisher on cooking-oil fires
+- Q115. Personal storage and possessions — outcomes, not only descriptions
+- Q118. Textile life, laundry water and energy, surface disinfection with an infection endpoint, shared razors
+- Q119. Household registration and inheritance of personal items
+- Q123. Multi-year rationing and social outcomes
+- Q129. Bounds on contact between separate groups
+- Q130. What must move with a daughter group
+- Q131. How many renewals of a short emergency order precede review
+- Q132. Age and comprehension of civic information
+- Q133. Cultural or mission drift
+- Q134. Checklist length, CRM, NIMS
+- Q136. Early dispute and grievance outcomes in confined groups
+- Q142. Custody observation interval and self-harm or death
+- Q144. CERT insider-threat guide
+- Q146. Guard role expanded inside an isolated unit
+- Q147. Including versus excluding disabled people from isolated teams
+- Q150. Class bounds: ethanol, cannabis, sedatives, opioids, stimulants
+- Q152. Companion-animal feed mass, waste, and zoonosis
+- Q154. Who declares a disposal emergency, and for how long
+- Q155. Ageing curves for paper, film, and digital media
+- Q156. Biometric false-reject rates across ageing and injury
+- Q160. Pre-mortem outcome data beyond a magazine summary
+- Q161. Comparison of FMEA, HAZOP, bow-tie, fault tree, and pre-mortem
+- Q162. Over-drilling, fatigue, or complacency, including nulls
+- Q163. How many emergency steps people recall under stress
+- Q164. Two-person rules, succession timers, return-to-normal
+- Q165. Negotiator and decider
+- Q167. Human partial-g outcomes
