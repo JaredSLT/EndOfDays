@@ -31,6 +31,31 @@
 - MAY add local threat annexes without rewriting core taxonomy.
   - ↳ *register:* none cited · *strength:* not labelled in outline
 
+
+<!-- src: phase2-remainder-jot-notes.md L158 | applies: Prep 2 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l158"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L162 | applies: Prep 2 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l162"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L170 | applies: Prep 2 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l170"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L177 | applies: Prep 2 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l177"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L183 | applies: Prep 2 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l183"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L189 | applies: Prep 2 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l189"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L194 | applies: Prep 2 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l194"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L199 | applies: Prep 2 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l199"></a>
+<!-- /src -->
 ## Outline notes
 
 **Analog strength:** STRONG for emergency preparedness exercise design (CMS/hospital EP; vessel drills); PARTIAL for closed-ecology threat content.
@@ -39,93 +64,25 @@
 **Research Appendix hooks:** Analog incident catalogs; Bio2 O₂ crash as cautionary case.
 **Uncertainty:** Exact hazard order shifts with habitat-specific physics (**PARTIAL**).
 
-## Research jot notes
+<a id="research-jot-notes"></a>
+<a id="from-phase2-remainder-jot-notesmd06-project-logresearch-logphase2-remainder-jot-notesmd"></a>
+<a id="prep-2--threat--unknown-classes"></a>
+<a id="bullet-jot-notes"></a>
+<a id="must--should--may-stubs"></a>
+<a id="analog-strength--source-families"></a>
+<a id="diagram-todos"></a>
+<a id="research-appendix-hooks"></a>
+<a id="uncertainty--flags"></a>
+<a id="phase-1--phase-2-cross-links"></a>
+## Research logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
+The copied research sections are not the procedure. The logs keep the evidence:
 
-### From [`phase2-remainder-jot-notes.md`](../06-project-log/research-log/phase2-remainder-jot-notes.md)
-
-<!-- src: phase2-remainder-jot-notes.md L158 | applies: Prep 2 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l158"></a>
-
-#### Prep 2 — Threat & unknown classes
-
-**Purpose one-liner.** Catalog unknowns so Crisis is not surprised: stockpile-only, unfinished, animals ±, outside contact, skill gaps, other groups.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L162 | applies: Prep 2 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l162"></a>
-
-###### Bullet jot notes
-
-- **2.1 Threat taxonomy [E/T]** — fire · atmosphere · pressure · toxics · structural · biological · social (conflict, rumor, MH cascade) · external (contact, trade, conflict, reopen temptation).
-- **2.2 Unknown-classes checklist [E/T]** — stockpile-only vs looped habitat · finished vs unfinished · animals present/absent · outside contact possible/impossible · skill-depth gaps · other groups present/absent. **MUST** plan all combinations (design rule 7).
-- **2.3 Scenario library [T/S]** — feeds Prep 22 dual-track drills; map each scenario to unknown class + Crisis chapter ID (2/3/4/6/8/19–21/24…).
-- **2.4 Abort / shelter-in-place criteria [T/S]** — pre-write; habitat-specific physics fills blanks; pattern **STRONG**, content local (**PARTIAL**).
-- Link Uncertainty register #1 (population math), #6 (outside biosphere), #4 (animals), Bio2 O₂ crash as cautionary ecology case (Appendix).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L170 | applies: Prep 2 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l170"></a>
-
-###### MUST / SHOULD / MAY stubs
-
-- **MUST** plan for finished **or** unfinished habitats.
-- **MUST** plan with **or** without animals.
-- **SHOULD** maintain scenario library covering all unknown classes before closure certification.
-- **MAY** add local threat annexes without rewriting core taxonomy.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L177 | applies: Prep 2 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l177"></a>
-
-###### Analog strength + source families
-
-- **STRONG** for EP exercise design (CMS/hospital; vessel drills).
-- **PARTIAL** for closed-ecology threat content.
-- Sources: 42 CFR 482.15; 46 CFR 109.213; NSF OPP team-building analogs; Bio2 caution.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L183 | applies: Prep 2 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l183"></a>
-
-###### Diagram TODOs
-
-- [ ] Threat taxonomy tree
-- [ ] Unknown-class coverage matrix (rows = classes × columns = drill IDs)
-- [ ] Abort decision tree (generic blanks)
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L189 | applies: Prep 2 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l189"></a>
-
-###### Research Appendix hooks
-
-- III.1 analog incident catalogs; Bio2 O₂ crash case.
-- III.2 scenario ↔ chapter crosswalk worksheet.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L194 | applies: Prep 2 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l194"></a>
-
-###### Uncertainty / flags
-
-- Exact hazard order shifts with habitat physics (**PARTIAL**).
-- Outside pathogen environment **SPECULATIVE** (Uncertainty #6).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L199 | applies: Prep 2 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l199"></a>
-
-###### Phase 1 / Phase 2 cross-links
-
-- Drills: [`phase2-population-training-labor-jot-notes.md`](../06-project-log/research-log/phase2-population-training-labor-jot-notes.md) Prep 22 / Crisis 22.
-- Day-one order shifts: [`phase2-dayone-governance-jot-notes.md`](../06-project-log/research-log/phase2-dayone-governance-jot-notes.md) Crisis 0.
-- LS threats: [`phase2-life-support-jot-notes.md`](../06-project-log/research-log/phase2-life-support-jot-notes.md) Crisis 2–3.
-- Contact/fission/reopen: [`phase2-contact-quarantine-fission-jot-notes.md`](../06-project-log/research-log/phase2-contact-quarantine-fission-jot-notes.md).
-
----
-<!-- /src -->
+- [phase2-remainder-jot-notes.md](../06-project-log/research-log/phase2-remainder-jot-notes.md)
+- [phase2-population-training-labor-jot-notes.md](../06-project-log/research-log/phase2-population-training-labor-jot-notes.md)
+- [phase2-dayone-governance-jot-notes.md](../06-project-log/research-log/phase2-dayone-governance-jot-notes.md)
+- [phase2-life-support-jot-notes.md](../06-project-log/research-log/phase2-life-support-jot-notes.md)
+- [phase2-contact-quarantine-fission-jot-notes.md](../06-project-log/research-log/phase2-contact-quarantine-fission-jot-notes.md)
 
 ## See also — research filed elsewhere that also applies here
 

@@ -35,6 +35,34 @@
 - MAY include local annex blanks for site maps and named equipment.
   - ↳ *register:* none cited · *strength:* not labelled in outline
 
+
+<!-- src: phase2-remainder-jot-notes.md L24 | applies:  | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l24"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L40 | applies: Prep 0 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l40"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L44 | applies: Prep 0 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l44"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L60 | applies: Prep 0 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l60"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L68 | applies: Prep 0 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l68"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L73 | applies: Prep 0 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l73"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L80 | applies: Prep 0 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l80"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L85 | applies: Prep 0 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l85"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L90 | applies: Prep 0 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l90"></a>
+<!-- /src -->
 ## Outline notes
 
 **Analog strength:** STRONG (submarine/ISS/Antarctic station handbooks; ADP 1-01 structure).
@@ -43,118 +71,22 @@
 **Research Appendix hooks:** Doctrine hierarchy notes; disclaimer language precedents.
 **Uncertainty:** Legal bindingness of an open-license handbook is charter-local (**PARTIAL**).
 
-## Research jot notes
+<a id="research-jot-notes"></a>
+<a id="from-phase2-remainder-jot-notesmd06-project-logresearch-logphase2-remainder-jot-notesmd"></a>
+<a id="cross-cutting--faith--agnostic-neutrality-p0-6"></a>
+<a id="prep-0--how-to-use-this-volume"></a>
+<a id="bullet-jot-notes"></a>
+<a id="must--should--may-stubs"></a>
+<a id="analog-strength--source-families"></a>
+<a id="diagram-todos"></a>
+<a id="research-appendix-hooks"></a>
+<a id="uncertainty--flags"></a>
+<a id="phase-1--phase-2-cross-links"></a>
+## Research logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
+The copied research sections are not the procedure. The logs keep the evidence:
 
-### From [`phase2-remainder-jot-notes.md`](../06-project-log/research-log/phase2-remainder-jot-notes.md)
-
-<!-- src: phase2-remainder-jot-notes.md L24 | applies:  | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l24"></a>
-
-###### Cross-cutting — Faith / agnostic neutrality (P0-6)
-
-Apply in **Prep 0** (how-to-read) and **Prep 1** (mission/charter), then carry as standing rule everywhere:
-
-- **MUST** protect private belief **and** non-belief equally; no religious / racial / political test for survival rights.
-- **MUST NOT** compel worship, ritual participation, or faith statements for access to food, air, medical care, or shelter.
-- **MAY** offer voluntary pastoral / listener roles under confidentiality; multi-use quiet space (not exclusive temple).
-- **MUST** yield ritual that consumes water, fire, animals, isolation space, or quarantine integrity to life-support / safety / quarantine **MUST** rules.
-- Pack hard topics as **procedures**, not ideologies (P0-5). Source family: OSCE/ODIHR FoRB analogs; military religious accommodation principles — **STRONG** for neutrality structure; **PARTIAL** for scarce-resource ritual conflicts.
-
----
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L40 | applies: Prep 0 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l40"></a>
-
-#### Prep 0 — How to use this volume
-
-**Purpose one-liner.** Orient every reader to scope, units, bindingness, disclaimers, and competence gates before technical chapters.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L44 | applies: Prep 0 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l44"></a>
-
-###### Bullet jot notes
-
-- **0.1 What this is / is not [E]**
-  - **Is:** Prep-only contingency handbook volume — stock, build, train, charter, certify **before** cut-off.
-  - **Is not:** Fiction; day-one Crisis procedures as primary text; jurisdiction; price list; habitat-class encyclopedia (ship/dome/planet TOC).
-  - Crisis volume stands alone after cut-off; Appendix not required for day-one ops (L4).
-- **0.2 MUST / SHOULD / MAY legend [E]** — reprint ADP 1-01-style table from Phase 0 §2.1; handbook informs; competent local authority decides under charter.
-- **0.3 Depth tags [E]** — **[E]** everyone / **[T]** trained / **[S]** specialist; reader finds level, does not skip gates.
-- **0.4 Competence gates [E/T]** — literacy ≠ permission; unsupervised hazardous acts require demonstrated gate + last drill date (cross-link Prep 14 / 22; skill matrices).
-- **0.5 Disclaimers [E]** — open free-to-adapt license; anonymous/project credit; legal bindingness of open-license handbook = **charter-local** (**PARTIAL**); when **not** to act = beyond competence / beyond ed.1 medical scope / when action worsens seal or life threat.
-- **0.6 Units, clock, materials-only [E]** — SI primary; Earth 24 h; materials only (no costs); gravity branch language pointer → [`phase1-gravity-branch-callouts.md`](../05-tools-templates/gravity-branch-callouts.md).
-- **0.7 Volume relationship [E]** — Prep ↔ Crisis ↔ Appendix diagram; minimal pointer only.
-- **0.8 Error reporting / living draft [T/S]** — pre-cut-off revision path; after cut-off → Crisis 23 Revision Board (not silent edits).
-- **Faith neutrality callout (P0-6):** place short box in Prep 0 front matter pointing to Prep 1.3–1.4 for full charter language.
-- The day-one tear sheet is [`05-tools-templates/day-one-tear-sheet.md`](../05-tools-templates/day-one-tear-sheet.md). The crisis volume’s own card is the operator copy.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L60 | applies: Prep 0 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l60"></a>
-
-###### MUST / SHOULD / MAY stubs
-
-- **MUST** state competence gates before unsupervised hazardous procedures.
-- **MUST** keep Prep usable without Crisis volume in hand.
-- **MUST** apply agnostic neutrality baselines (P0-6) as reading rule.
-- **SHOULD** index day-one tear sheet + standing-orders cache locations.
-- **MAY** include local annex blanks for site maps and named equipment.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L68 | applies: Prep 0 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l68"></a>
-
-###### Analog strength + source families
-
-- **STRONG** — submarine / ISS / Antarctic station handbook orientation; ADP 1-01 structure.
-- Sources: ADP 1-01; NASA-STD-3001 Vol 2; 46 CFR 109.213 / 42 CFR 482.15 as drill-culture analogs (not jurisdiction).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L73 | applies: Prep 0 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l73"></a>
-
-###### Diagram TODOs
-
-- [ ] How-to-read flowchart
-- [ ] Competence-gate ladder
-- [ ] Prep ↔ Crisis ↔ Appendix relationship diagram
-- [ ] Front-matter tear-sheet index stub
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L80 | applies: Prep 0 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l80"></a>
-
-###### Research Appendix hooks
-
-- III.0 / III.1 doctrine hierarchy notes; disclaimer language precedents.
-- III.5 FoRB / ADP citations in living bibliography.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L85 | applies: Prep 0 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l85"></a>
-
-###### Uncertainty / flags
-
-- Legal “bindingness” of open-license handbook = charter-local (**PARTIAL**).
-- Do not invent jurisdiction.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L90 | applies: Prep 0 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l90"></a>
-
-###### Phase 1 / Phase 2 cross-links
-
-- Day-one index: [`05-tools-templates/day-one-tear-sheet.md`](../05-tools-templates/day-one-tear-sheet.md). The crisis volume's own card is the operator copy.
-- Gravity language: [`phase1-gravity-branch-callouts.md`](../05-tools-templates/gravity-branch-callouts.md)
-- Skill gates: [`phase1-skill-redundancy-matrices.md`](../05-tools-templates/skill-redundancy-matrices.md)
-- Forward: Prep 1 (mission); Prep 14/22 (gates/training); Crisis 25 (tear-outs).
-
----
-<!-- /src -->
+- [phase2-remainder-jot-notes.md](../06-project-log/research-log/phase2-remainder-jot-notes.md)
 
 ## See also — research filed elsewhere that also applies here
 

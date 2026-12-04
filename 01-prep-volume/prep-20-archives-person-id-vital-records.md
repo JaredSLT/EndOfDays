@@ -42,6 +42,37 @@
 - MUST let each adult record wishes for personal items; default household → shared pool (**MISSION TIEBREAK** — SPECULATIVE; P0-30) (**P0-30 2026-10-09**, [`research/daily-living-sections-2026-10-09.md`](../06-project-log/research-log/daily-living-sections-2026-10-09.md#src-daily-living-sections-2026-10-09-l852)).
   - ↳ *register:* [P0-30](../04-decisions/register.md#p0-30) · *strength:* MISSION TIEBREAK; SPECULATIVE
 
+
+<!-- src: phase2-remainder-jot-notes.md L469 | applies: Prep 20 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l469"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L473 | applies: Prep 20 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l473"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L483 | applies: Prep 20 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l483"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L491 | applies: Prep 20 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l491"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L496 | applies: Prep 20 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l496"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L502 | applies: Prep 20 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l502"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L507 | applies: Prep 20 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l507"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L512 | applies: Prep 20 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l512"></a>
+<!-- /src -->
+<!-- src: daily-living-sections-2026-10-09.md L828 | applies: Prep 20 | skip: 0 -->
+<a id="src-daily-living-sections-2026-10-09-l828"></a>
+<!-- /src -->
+<!-- src: daily-living-sections-2026-10-09.md L852 | applies: Prep 20 | skip: 0 -->
+<a id="src-daily-living-sections-2026-10-09-l852"></a>
+<!-- /src -->
 ## Outline notes
 
 **Analog strength:** STRONG (WHO CRVS; UN DESA CRVS & identity management; UNSD unique identifiers).
@@ -50,145 +81,30 @@
 **Research Appendix hooks:** CRVS worksheets; biometric failure modes.
 **Uncertainty:** Biometrics fail across generations/injury — hence never sole key.
 
-## Research jot notes
+<a id="research-jot-notes"></a>
+<a id="from-phase2-remainder-jot-notesmd06-project-logresearch-logphase2-remainder-jot-notesmd"></a>
+<a id="prep-20--archives-person-id-vital-records-p0-22"></a>
+<a id="bullet-jot-notes"></a>
+<a id="must--should--may-stubs"></a>
+<a id="analog-strength--source-families"></a>
+<a id="diagram-todos"></a>
+<a id="research-appendix-hooks"></a>
+<a id="uncertainty--flags"></a>
+<a id="phase-1--phase-2-cross-links"></a>
+<a id="from-daily-living-sections-2026-10-09md06-project-logresearch-logdaily-living-sections-2026-10-09md"></a>
+<a id="prep-20-206--household-units-and-partnership-et-p0-30"></a>
+<a id="evidence"></a>
+<a id="defaults"></a>
+<a id="materials"></a>
+<a id="prep-20-207--personal-items-after-death-or-departure-s-p0-30"></a>
+## Research logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
+The copied research sections are not the procedure. The logs keep the evidence:
 
-### From [`phase2-remainder-jot-notes.md`](../06-project-log/research-log/phase2-remainder-jot-notes.md)
-
-<!-- src: phase2-remainder-jot-notes.md L469 | applies: Prep 20 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l469"></a>
-
-#### Prep 20 — Archives, person ID, vital records (P0-22)
-
-**Purpose one-liner.** Unique person ID and dual paper/digital CRVS across generations.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L473 | applies: Prep 20 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l473"></a>
-
-###### Bullet jot notes
-
-- **20.1 Unique person ID at birth/intake [E/T]** — assign at registration; never reuse IDs; death **retires** ID but lineage retained (20.5).
-- **20.2 Vital events register [T]** — birth, death, union, parentage, name changes; WHO CRVS event set as analog.
-- **20.3 Dual offline paper + digital; geographic cache redundancy [T/S]** — paper **primary** for catastrophe; digital secondary; caches geographically separated (ops / med / education / archive — align Prep 21).
-- **20.4 Biometrics optional, never sole key [T]** — injury, aging, equipment loss break biometrics; photograph + descriptor backup **SHOULD**.
-- **20.5 Death retires ID; lineage privacy gates [S]** — interface Crisis 11 death ID; genetics lineage (Prep 17) privacy-gated; medical ≠ public bulletin.
-- Accountability roster (Crisis 4) **uses** person ID; does not replace CRVS.
-- Revision / contact / fission / force archives → Crisis 26 mandatory set.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L483 | applies: Prep 20 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l483"></a>
-
-###### MUST / SHOULD / MAY stubs
-
-- **MUST** assign unique ID at birth/intake registration.
-- **MUST** maintain vital events register.
-- **MUST** keep paper primary + digital secondary with multiple caches.
-- **MUST NOT** use biometrics as sole key.
-- **SHOULD** photograph + descriptor backup.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L491 | applies: Prep 20 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l491"></a>
-
-###### Analog strength + source families
-
-- **STRONG** — WHO CRVS; UN DESA CRVS & identity management; UNSD unique identifiers.
-- Sources: WHO CRVS fact sheet family; UN DESA Handbook on CRVS and Identity Management Systems (cite durable titles in Appendix — prefer standard/report numbers, Uncertainty #8).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L496 | applies: Prep 20 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l496"></a>
-
-###### Diagram TODOs
-
-- [ ] CRVS process flowchart
-- [ ] Cache geography map (generic)
-- [ ] ID lifecycle diagram (issue → events → retire → lineage retain)
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L502 | applies: Prep 20 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l502"></a>
-
-###### Research Appendix hooks
-
-- III.1 CRVS evidence tables; biometric failure modes.
-- III.2 CRVS worksheets.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L507 | applies: Prep 20 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l507"></a>
-
-###### Uncertainty / flags
-
-- Biometrics fail across generations/injury — hence never sole key.
-- Media longevity under radiation/humidity **PARTIAL** (shared with Prep 21 / Crisis 26).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L512 | applies: Prep 20 | skip: 0 -->
-<a id="src-phase2-remainder-jot-notes-l512"></a>
-
-###### Phase 1 / Phase 2 cross-links
-
-- Print/caches: Prep 21 (this pack).
-- Death ID: [`phase2-medical-mh-jot-notes.md`](../06-project-log/research-log/phase2-medical-mh-jot-notes.md) Crisis 11.
-- Muster: Crisis 4 (this pack).
-- Privacy: Crisis 14 (this pack).
-- Fission archive mandate: [`phase1-fission-charter-template.md`](../05-tools-templates/fission-charter-template.md) / contact pack.
-- Governance version archive: [`phase2-dayone-governance-jot-notes.md`](../06-project-log/research-log/phase2-dayone-governance-jot-notes.md) Crisis 23.
-
----
-<!-- /src -->
-
-### From [`daily-living-sections-2026-10-09.md`](../06-project-log/research-log/daily-living-sections-2026-10-09.md)
-
-<!-- src: daily-living-sections-2026-10-09.md L828 | applies: Prep 20 | skip: 0 -->
-<a id="src-daily-living-sections-2026-10-09-l828"></a>
-
-##### Prep 20 §20.6 — Household units and partnership [E/T] (P0-30)
-
-###### Evidence
-
-- **DL-77** Holt-Lunstad et al. 2015 (meta-analysis of mortality studies): "social isolation odds ratio (OR) = 1.29, loneliness OR = 1.26, and living alone OR = 1.32" → offer shared living and check isolation — STRONG
-- **RP-09** Holt-Lunstad et al. 2010 (existing; 148 studies): stronger social relationships OR 1.50 for survival — STRONG
-
-###### Defaults
-
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| 20.6-1 | **MUST** let adults form, register and leave households by mutual consent (single, partnership, shared living) — **MISSION TIEBREAK** on process | tiebreak | SPECULATIVE |
-| 20.6-2 | **SHOULD** offer shared living or regular planned contact to anyone who would otherwise live alone, and check isolation yearly | DL-77, RP-09 | STRONG |
-
-###### Materials
-
-- Household register form (print + digital).
-
----
-<!-- /src -->
-
-<!-- src: daily-living-sections-2026-10-09.md L852 | applies: Prep 20 | skip: 0 -->
-<a id="src-daily-living-sections-2026-10-09-l852"></a>
-
-##### Prep 20 §20.7 — Personal items after death or departure [S] (P0-30)
-
-###### Evidence
-
-- **DL-53** Dittmar et al. 2014 (meta-analysis): materialism tied to lower well-being → keep inheritance simple and small-scale; outcome evidence on inheritance rules not found — PARTIAL
-
-###### Defaults
-
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| 20.7-1 | **MUST** let each adult record wishes for personal items; without a record, items go to the named household, then to a shared pool — **MISSION TIEBREAK** | tiebreak | SPECULATIVE |
-
-###### Materials
-
-- Personal-wishes form (print), kept with vital records.
-
----
-<!-- /src -->
+- [phase2-remainder-jot-notes.md](../06-project-log/research-log/phase2-remainder-jot-notes.md)
+- [phase2-medical-mh-jot-notes.md](../06-project-log/research-log/phase2-medical-mh-jot-notes.md)
+- [phase2-dayone-governance-jot-notes.md](../06-project-log/research-log/phase2-dayone-governance-jot-notes.md)
+- [daily-living-sections-2026-10-09.md](../06-project-log/research-log/daily-living-sections-2026-10-09.md)
 
 ## See also — research filed elsewhere that also applies here
 
