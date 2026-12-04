@@ -43,7 +43,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 27 |
-| Readiness (latest audit, §10 2026-10-09) | **THIN** — evidence items 28 (STRONG 1 / PARTIAL 16 / SPECULATIVE 11; spec 39%); key rules: outcome 4, uncited 5 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 34 (STRONG 1 / PARTIAL 22 / SPECULATIVE 11; spec 32%); key rules: outcome 4, uncited 5 |
 | Matching chapter(s) | [Crisis 24](../02-crisis-volume/crisis-24-cautious-reopen-criteria.md) |
 
 ## Purpose

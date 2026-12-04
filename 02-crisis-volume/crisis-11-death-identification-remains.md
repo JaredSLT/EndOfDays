@@ -127,7 +127,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 11 |
-| Readiness (latest audit, §10 2026-10-09) | **READY TO DRAFT** — evidence items 68 (STRONG 17 / PARTIAL 35 / SPECULATIVE 16; spec 24%); key rules: outcome 6, uncited 5 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 74 (STRONG 16 / PARTIAL 40 / SPECULATIVE 18; spec 24%); key rules: outcome 3, uncited 4 |
 | Matching chapter(s) | [Prep 20](../01-prep-volume/prep-20-archives-person-id-vital-records.md) |
 
 ## Purpose

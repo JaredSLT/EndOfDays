@@ -60,7 +60,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 16 |
-| Readiness (`readiness.py` 2026-10-29) | **READY TO DRAFT** — evidence items 45 (STRONG 7 / PARTIAL 33 / SPECULATIVE 5; spec 11%); key rules: outcome 5, tiebreak 1, uncited 5. Prior audit §10 2026-10-09 said THIN (E 18, spec 28%). |
+| Readiness (`readiness.py`) | **THIN** — evidence items 45 (STRONG 7 / PARTIAL 33 / SPECULATIVE 5; spec 11%); key rules: outcome 5, tiebreak 1, uncited 5 |
 | Matching chapter(s) | [Crisis 8](../02-crisis-volume/crisis-08-security-operations-and-use-of-force.md) · [Crisis 9](../02-crisis-volume/crisis-09-conflict-detention-sexual-violence-response.md) |
 
 ## Purpose

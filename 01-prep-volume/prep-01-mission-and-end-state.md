@@ -37,7 +37,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 1 |
-| Readiness (`readiness.py` 2026-10-29) | **READY TO DRAFT** — evidence items 15 (STRONG 2 / PARTIAL 11 / SPECULATIVE 2; spec 13%); key rules: outcome 5, tiebreak 1, uncited 6. Prior audit §11 2026-10-09 said READY (E 12, spec 17%). |
+| Readiness (`readiness.py`) | **THIN** — evidence items 15 (STRONG 2 / PARTIAL 11 / SPECULATIVE 2; spec 13%); key rules: outcome 5, tiebreak 1, uncited 6 |
 | Matching chapter(s) | [Crisis 23](../02-crisis-volume/crisis-23-post-cut-off-revision-of-rules.md) |
 
 ## Purpose

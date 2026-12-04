@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 16 |
-| Readiness (latest audit, §10 2026-10-09) | **READY TO DRAFT** — evidence items 7 (STRONG 2 / PARTIAL 5 / SPECULATIVE 0; spec 0%); key rules: uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 7 (STRONG 2 / PARTIAL 5 / SPECULATIVE 0; spec 0%); key rules: uncited 4 |
 | Matching chapter(s) | [Prep 11](../01-prep-volume/prep-11-thermal-humidity-noise-lighting-circadian-design.md) |
 
 ## Purpose

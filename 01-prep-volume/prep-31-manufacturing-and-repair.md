@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 31 |
-| Readiness (`readiness.py` 2026-10-29) | **READY TO DRAFT** — evidence items 28 (STRONG 1 / PARTIAL 20 / SPECULATIVE 7; spec 25%); key rules: outcome 4, tiebreak 1. Prior audit §12 2026-10-09 said THIN (E 18, spec 39%). |
+| Readiness (`readiness.py`) | **READY TO DRAFT** — evidence items 28 (STRONG 1 / PARTIAL 20 / SPECULATIVE 7; spec 25%); key rules: outcome 4, tiebreak 1 |
 | Matching chapter(s) | [Crisis 3](../02-crisis-volume/crisis-03-life-support-casualty-procedures.md) |
 
 ## Purpose

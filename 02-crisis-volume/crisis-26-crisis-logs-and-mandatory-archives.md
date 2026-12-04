@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 26 |
-| Readiness (latest audit, §10 2026-10-09) | **READY TO DRAFT** — evidence items 12 (STRONG 6 / PARTIAL 6 / SPECULATIVE 0; spec 0%); key rules: uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 19 (STRONG 6 / PARTIAL 13 / SPECULATIVE 0; spec 0%); key rules: outcome 1, uncited 4 |
 | Matching chapter(s) | [Prep 20](../01-prep-volume/prep-20-archives-person-id-vital-records.md) · [Prep 21](../01-prep-volume/prep-21-print-format-caches-redundancy-of-the.md) |
 
 ## Purpose

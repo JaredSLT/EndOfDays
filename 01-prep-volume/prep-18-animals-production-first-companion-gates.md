@@ -43,7 +43,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 18 |
-| Readiness (latest audit, §12 2026-10-09) | **THIN** — evidence items 39 (STRONG 6 / PARTIAL 30 / SPECULATIVE 3; spec 8%); key rules: outcome 1, tiebreak 4, uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 41 (STRONG 6 / PARTIAL 32 / SPECULATIVE 3; spec 7%); key rules: outcome 1, tiebreak 4, uncited 4 |
 | Matching chapter(s) | [Crisis 18](../02-crisis-volume/crisis-18-animals-in-crisis.md) |
 
 ## Purpose

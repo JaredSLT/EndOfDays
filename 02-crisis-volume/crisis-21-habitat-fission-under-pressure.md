@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 21 |
-| Readiness (latest audit, §10 2026-10-09) | **THIN** — evidence items 12 (STRONG 0 / PARTIAL 8 / SPECULATIVE 4; spec 33%); key rules: uncited 5 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 13 (STRONG 0 / PARTIAL 9 / SPECULATIVE 4; spec 31%); key rules: uncited 5 |
 | Matching chapter(s) | [Prep 17](../01-prep-volume/prep-17-human-and-crop-genetics-capacity-ethics.md) · [Prep 26](../01-prep-volume/prep-26-habitat-fission-planning.md) |
 
 ## Purpose

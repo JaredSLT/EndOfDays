@@ -41,7 +41,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 26 |
-| Readiness (`readiness.py` 2026-10-29) | **THIN** — evidence items 25 (STRONG 1 / PARTIAL 15 / SPECULATIVE 9; spec 36%); key rules: outcome 1, uncited 8. Prior audit §10 2026-10-09 said THIN (E 22, spec 41%). One new outcome rule does not clear 25% speculative. |
+| Readiness (`readiness.py`) | **THIN** — evidence items 23 (STRONG 1 / PARTIAL 14 / SPECULATIVE 8; spec 35%); key rules: outcome 1, uncited 6 |
 | Matching chapter(s) | [Crisis 21](../02-crisis-volume/crisis-21-habitat-fission-under-pressure.md) |
 
 ## Purpose

@@ -48,7 +48,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 15 |
-| Readiness (`readiness.py` 2026-10-29) | **READY TO DRAFT** — evidence items 41 (STRONG 7 / PARTIAL 27 / SPECULATIVE 7; spec 17%); key rules: outcome 4, tiebreak 2, uncited 5. Prior audit §11 2026-10-09 said READY (E 35, spec 20%). |
+| Readiness (`readiness.py`) | **THIN** — evidence items 41 (STRONG 7 / PARTIAL 27 / SPECULATIVE 7; spec 17%); key rules: outcome 4, tiebreak 2, uncited 5 |
 | Matching chapter(s) | [Crisis 7](../02-crisis-volume/crisis-07-rationing-and-labor-under-stress.md) |
 
 ## Purpose

@@ -25,7 +25,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 29 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 20 (STRONG 5 / PARTIAL 11 / SPECULATIVE 4; spec 20%); key rules: outcome 7, tiebreak 1 |
+| Readiness (`readiness.py`) | **READY TO DRAFT** — evidence items 21 (STRONG 5 / PARTIAL 12 / SPECULATIVE 4; spec 19%); key rules: outcome 7, tiebreak 1 |
 | Matching chapter(s) | [Crisis 27](../02-crisis-volume/crisis-27-crop-disease-outbreak.md) |
 
 ## Purpose

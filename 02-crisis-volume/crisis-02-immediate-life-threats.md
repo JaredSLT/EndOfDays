@@ -100,7 +100,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 2 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 13 (STRONG 3 / PARTIAL 9 / SPECULATIVE 1; spec 8%); key rules: outcome 4, uncited 3 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 183 (STRONG 71 / PARTIAL 96 / SPECULATIVE 16; spec 9%); key rules: outcome 11, uncited 3 |
 | Matching chapter(s) | [Prep 2](../01-prep-volume/prep-02-threat-and-unknown-classes.md) · [Prep 35](../01-prep-volume/prep-35-daily-living.md) |
 
 ## Purpose

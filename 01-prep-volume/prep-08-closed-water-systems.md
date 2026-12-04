@@ -61,7 +61,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 8 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 78 (STRONG 3 / PARTIAL 62 / SPECULATIVE 13; spec 17%); key rules: outcome 7, uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 106 (STRONG 7 / PARTIAL 80 / SPECULATIVE 19; spec 18%); key rules: outcome 7, uncited 4 |
 | Matching chapter(s) | [Crisis 3](../02-crisis-volume/crisis-03-life-support-casualty-procedures.md) |
 
 ## Purpose

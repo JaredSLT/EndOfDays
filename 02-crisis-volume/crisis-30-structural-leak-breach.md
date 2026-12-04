@@ -72,7 +72,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 30 |
-| Readiness (`readiness.py` 2026-10-29) | **READY TO DRAFT** — evidence items 105 (STRONG 23 / PARTIAL 63 / SPECULATIVE 19; spec 18%); key rules: outcome 6, tiebreak 1. Prior audit §12 2026-10-09 said GAP (E 11, spec 55%). |
+| Readiness (`readiness.py`) | **READY TO DRAFT** — evidence items 128 (STRONG 30 / PARTIAL 78 / SPECULATIVE 20; spec 16%); key rules: outcome 11, tiebreak 1 |
 | Matching chapter(s) | [Prep 4](../01-prep-volume/prep-04-site-structure-checklists.md) · [Prep 33](../01-prep-volume/prep-33-structure-and-equipment-ageing.md) |
 
 ## Purpose

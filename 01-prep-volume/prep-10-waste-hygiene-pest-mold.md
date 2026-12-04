@@ -64,7 +64,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 10 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 76 (STRONG 19 / PARTIAL 50 / SPECULATIVE 7; spec 9%); key rules: outcome 7, uncited 5 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 89 (STRONG 20 / PARTIAL 58 / SPECULATIVE 11; spec 12%); key rules: outcome 8, uncited 5 |
 | Matching chapter(s) | [Crisis 6](../02-crisis-volume/crisis-06-quarantine-and-infection-control.md) |
 
 ## Purpose

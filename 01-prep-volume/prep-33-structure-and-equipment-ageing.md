@@ -36,7 +36,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 33 |
-| Readiness (latest audit, §12 2026-10-09) | **THIN** — evidence items 6 (STRONG 0 / PARTIAL 4 / SPECULATIVE 2; spec 33%); key rules: outcome 3, tiebreak 2 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 29 (STRONG 1 / PARTIAL 21 / SPECULATIVE 7; spec 24%); key rules: outcome 3, tiebreak 2 |
 | Matching chapter(s) | [Crisis 30](../02-crisis-volume/crisis-30-structural-leak-breach.md) |
 
 ## Purpose

@@ -53,7 +53,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 25 |
-| Readiness (latest audit, §10 2026-10-09) | **THIN** — evidence items 45 (STRONG 2 / PARTIAL 25 / SPECULATIVE 18; spec 40%); key rules: outcome 3, uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 47 (STRONG 5 / PARTIAL 29 / SPECULATIVE 13; spec 28%); key rules: outcome 3, precedent-only 1, uncited 4 |
 | Matching chapter(s) | [Crisis 19](../02-crisis-volume/crisis-19-new-arrivals-entry-under-cut-off.md) · [Crisis 20](../02-crisis-volume/crisis-20-other-groups-contact-trade-quarantine-conflict.md) |
 
 ## Purpose

@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 20 |
-| Readiness (latest audit, §10 2026-10-09) | **THIN** — evidence items 35 (STRONG 3 / PARTIAL 21 / SPECULATIVE 11; spec 31%); key rules: outcome 2, uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 33 (STRONG 3 / PARTIAL 24 / SPECULATIVE 6; spec 18%); key rules: outcome 2, uncited 4 |
 | Matching chapter(s) | [Prep 25](../01-prep-volume/prep-25-contact-trade-quarantine-conflict-planning-with.md) |
 
 ## Purpose

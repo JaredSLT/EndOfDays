@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 18 |
-| Readiness (latest audit, §10 2026-10-09) | **THIN** — evidence items 8 (STRONG 3 / PARTIAL 4 / SPECULATIVE 1; spec 12%); key rules: tiebreak 2, uncited 4 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 8 (STRONG 3 / PARTIAL 4 / SPECULATIVE 1; spec 12%); key rules: tiebreak 2, uncited 4 |
 | Matching chapter(s) | [Prep 18](../01-prep-volume/prep-18-animals-production-first-companion-gates.md) |
 
 ## Purpose

@@ -4,7 +4,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 34 |
-| Readiness (latest audit, §11 2026-10-09) | **THIN** — evidence items 11 (STRONG 6 / PARTIAL 2 / SPECULATIVE 3; spec 27%); key rules: outcome 3, tiebreak 2 |
+| Readiness (`readiness.py`) | **THIN** — evidence items 16 (STRONG 7 / PARTIAL 6 / SPECULATIVE 3; spec 19%); key rules: outcome 4, tiebreak 2 |
 | Matching chapter(s) | [Crisis 12](../02-crisis-volume/crisis-12-disability-and-long-term-care-under.md) |
 
 ## Purpose

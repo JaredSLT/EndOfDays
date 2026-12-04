@@ -45,7 +45,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 32 |
-| Readiness (latest audit, §12 2026-10-09) | **READY** — evidence items 101 (STRONG 19 / PARTIAL 68 / SPECULATIVE 14; spec 14%); key rules: outcome 12, tiebreak 1 |
+| Readiness (`readiness.py`) | **READY TO DRAFT** — evidence items 130 (STRONG 28 / PARTIAL 88 / SPECULATIVE 14; spec 11%); key rules: outcome 11, tiebreak 1 |
 | Matching chapter(s) | [Crisis 31](../02-crisis-volume/crisis-31-medicine-stock-out.md) |
 
 ## Purpose

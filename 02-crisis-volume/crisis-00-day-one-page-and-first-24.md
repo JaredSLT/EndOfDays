@@ -55,7 +55,7 @@
 |---|---|
 | Volume | [Volume II — Crisis (after cut-off only; standalone)](_index.md) |
 | Chapter | Crisis 0 |
-| Readiness (`readiness.py` 2026-10-29) | **READY TO DRAFT** — evidence items 44 (STRONG 11 / PARTIAL 25 / SPECULATIVE 8; spec 18%); key rules: outcome 7, uncited 9. Prior audit §10 2026-10-09 said THIN (E 15, spec 27%). |
+| Readiness (`readiness.py`) | **THIN** — evidence items 48 (STRONG 12 / PARTIAL 29 / SPECULATIVE 7; spec 15%); key rules: outcome 7, uncited 8 |
 | Matching chapter(s) | [Prep 0](../01-prep-volume/prep-00-how-to-use-this-volume.md) |
 
 ## Universal emergency card (P0-32)

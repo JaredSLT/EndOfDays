@@ -46,7 +46,7 @@
 |---|---|
 | Volume | [Volume I — Prep (before cut-off only)](_index.md) |
 | Chapter | Prep 35 |
-| Readiness (latest audit, §11 2026-10-09) | **READY** — evidence items 78 (STRONG 14 / PARTIAL 49 / SPECULATIVE 15; spec 19%); key rules: outcome 17, tiebreak 2 |
+| Readiness (`readiness.py`) | **READY TO DRAFT** — evidence items 96 (STRONG 18 / PARTIAL 61 / SPECULATIVE 17; spec 18%); key rules: outcome 17, tiebreak 2 |
 | Matching chapter(s) | [Crisis 2](../02-crisis-volume/crisis-02-immediate-life-threats.md) · [Crisis 7](../02-crisis-volume/crisis-07-rationing-and-labor-under-stress.md) |
 
 ## Purpose
