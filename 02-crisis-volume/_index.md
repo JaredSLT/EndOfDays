@@ -4,6 +4,8 @@
 
 The readiness column copies [`readiness.json`](../06-project-log/tools/readiness.json). The Matching chapter column is an editor crosswalk. A crisis reader does not need the prep volume to act.
 
+[Universal emergency card](../05-tools-templates/universal-emergency-card.md) · [Day-one tear sheet](../05-tools-templates/day-one-tear-sheet.md)
+
 | # | Chapter | Readiness | Matching chapter(s) |
 |---|---|---|---|
 | 0 | [Crisis 0 — Day-one page & first 24 hours](crisis-00-day-one-page-and-first-24.md) | THIN | [Prep 0](../01-prep-volume/prep-00-how-to-use-this-volume.md) |
