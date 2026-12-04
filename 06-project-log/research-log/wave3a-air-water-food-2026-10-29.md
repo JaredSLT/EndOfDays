@@ -2,7 +2,7 @@
 
 
 - [01-wave-3a--air-water-food-outcomes-2026-10-29.md](wave3a-air-water-food-2026-10-29/01-wave-3a--air-water-food-outcomes-2026-10-29.md)
-- [02-q15-h₂s-and-methane-time-to-harm-from-waste-tanks.md](wave3a-air-water-food-2026-10-29/02-q15-h₂s-and-methane-time-to-harm-from-waste-tanks.md)
+- [02-q15-h₂s-and-methane-time-to-harm-from-waste-tanks.md](wave3a-air-water-food-2026-10-29/02-q15-h2s-and-methane-time-to-harm-from-waste-tanks.md)
 - [03-q24-field-made-ceramic-filters-log-reduction.md](wave3a-air-water-food-2026-10-29/03-q24-field-made-ceramic-filters-log-reduction.md)
 - [04-q32-aeroponics-and-deep-water-culture-versus-media.md](wave3a-air-water-food-2026-10-29/04-q32-aeroponics-and-deep-water-culture-versus-media.md)
 - [05-q41-health-outcomes-behind-waste-handling-rules.md](wave3a-air-water-food-2026-10-29/05-q41-health-outcomes-behind-waste-handling-rules.md)

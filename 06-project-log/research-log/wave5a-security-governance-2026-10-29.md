@@ -5,7 +5,7 @@
 - [02-q126-chaney--hornbeck-2016-waldinger-2010-hornung-2014.md](wave5a-security-governance-2026-10-29/02-q126-chaney--hornbeck-2016-waldinger-2010-hornung-2014.md)
 - [03-q132-age-and-comprehension-of-civic-information.md](wave5a-security-governance-2026-10-29/03-q132-age-and-comprehension-of-civic-information.md)
 - [04-q139-programmes-and-reoffending-including-nulls.md](wave5a-security-governance-2026-10-29/04-q139-programmes-and-reoffending-including-nulls.md)
-- [05-q143-siegel-könig--lazar-2022.md](wave5a-security-governance-2026-10-29/05-q143-siegel-könig--lazar-2022.md)
+- [05-q143-siegel-könig--lazar-2022.md](wave5a-security-governance-2026-10-29/05-q143-siegel-konig--lazar-2022.md)
 - [06-not-opened-with-the-query-that-was-run.md](wave5a-security-governance-2026-10-29/06-not-opened-with-the-query-that-was-run.md)
 
 <a id="wave-5a--security-governance-and-fair-process-2026-10-29"></a>
