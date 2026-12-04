@@ -34,6 +34,22 @@
 - **MAY** rewind a failed motor whose core is undamaged (LP-30 — PARTIAL); SHOULD NOT plan on fabricating Li-ion cells, power semiconductors, LED chips or PV cells inside (no feasible sealed-habitat fabrication — SPECULATIVE) (**P0-31 2026-10-09**, [`research/life-support-power-2026-10-09.md`](../06-project-log/research-log/life-support-power-2026-10-09.md#src-lp-7-6)).
   - ↳ *register:* [P0-31](../04-decisions/register.md#p0-31) · *strength:* PARTIAL; SPECULATIVE
 
+
+<!-- src: phase6-new-chapters-jots.md L246 | applies: Prep 31 | skip: 0 -->
+<a id="src-phase6-new-chapters-jots-l246"></a>
+<!-- /src -->
+<!-- src: phase6-new-chapters-jots.md L250 | applies: Prep 31 | skip: 0 -->
+<a id="src-phase6-new-chapters-jots-l250"></a>
+<!-- /src -->
+<!-- src: phase6-new-chapters-jots.md L257 | applies: Prep 31 | skip: 0 -->
+<a id="src-phase6-new-chapters-jots-l257"></a>
+<!-- /src -->
+<!-- src: phase6-new-chapters-jots.md L267 | applies: Prep 31 | skip: 0 -->
+<a id="src-phase6-new-chapters-jots-l267"></a>
+<!-- /src -->
+<!-- src: life-support-power-2026-10-09.md L650 | applies: Crisis 29; Prep 31 | skip: 0 -->
+<a id="src-lp-7-6"></a>
+<!-- /src -->
 ## Outline notes
 
 *(New chapter 2026-10-09, P0-28; no Crisis counterpart — equipment failures go to Crisis 3.)*
@@ -43,77 +59,21 @@
 **Research Appendix hooks:** Appendix §AT (NX-19, NX-20).
 **Uncertainty:** No demonstrated self-sustaining small industrial base (**SPECULATIVE**).
 
-## Research jot notes
+<a id="research-jot-notes"></a>
+<a id="from-phase6-new-chapters-jotsmd06-project-logresearch-logphase6-new-chapters-jotsmd"></a>
+<a id="prep-31--manufacturing--repair-minimum-industrial-base"></a>
+<a id="evidence"></a>
+<a id="defaults"></a>
+<a id="materials"></a>
+<a id="operate--fix-when-sealed--life-support-research-p0-31"></a>
+<a id="from-life-support-power-2026-10-09md06-project-logresearch-loglife-support-power-2026-10-09md"></a>
+<a id="76-rebuild-from-scrap--feasibility"></a>
+## Research logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
+The copied research sections are not the procedure. The logs keep the evidence:
 
-### From [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md)
-
-<!-- src: phase6-new-chapters-jots.md L246 | applies: Prep 31 | skip: 0 -->
-<a id="src-phase6-new-chapters-jots-l246"></a>
-
-##### Prep 31 — Manufacturing & repair (minimum industrial base)
-
-**Purpose [S].** Keep the ability to make and repair parts after spares run out.
-<!-- /src -->
-
-<!-- src: phase6-new-chapters-jots.md L250 | applies: Prep 31 | skip: 0 -->
-<a id="src-phase6-new-chapters-jots-l250"></a>
-
-###### Evidence
-
-- **NX-19** Prater 2017 (ISS 3D-print demonstration, 21 parts printed in orbit vs ground copies): mission aim to "provide the first demonstration of on-demand manufacturing for space exploration"; "operating the FDM process in microgravity has no substantive effect on the material produced". → a small plastic printer can make usable parts on site — PARTIAL (one demonstration, plastic only).
-- **NX-20** Owens & de Weck 2016 (systems analysis using ISS maintenance data): "maintenance logistics mass is directly linked to the Probability of Loss of Crew (P(LoC)), and the cost of driving down risk is an exponential increase in mass requirements"; in-space manufacturing "could reduce logistics requirements, mitigate risks". → making parts on site cuts the spares mass needed for the same risk — PARTIAL (model with real data).
-- Re-cited **LG-09** NASA OIG 2024: ISS parts "may be more difficult to acquire as suppliers decrease or cease production" — PARTIAL.
-- Re-cited **LG-10** Metzger 2013 model: start with "a sub-replicating system" and evolve "toward full self-sustainability (full closure) via an in situ technology spiral" — SPECULATIVE.
-<!-- /src -->
-
-<!-- src: phase6-new-chapters-jots.md L257 | applies: Prep 31 | skip: 0 -->
-<a id="src-phase6-new-chapters-jots-l257"></a>
-
-###### Defaults
-
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| 31-1 | **MUST** keep ≥1 working plastic 3D printer with feedstock, part files and spares, and train ≥2 operators (NX-19 demonstration) | NX-19 | PARTIAL |
-| 31-2 | **MUST** list the parts most likely to fail and decide for each: stock, make on site, or redesign (NX-20 analysis; LG-09 supplier loss) | NX-20, LG-09 | PARTIAL |
-| 31-3 | **SHOULD** recycle failed plastic parts into feedstock — **MISSION TIEBREAK** (not researched) | tiebreak | SPECULATIVE |
-| 31-4 | **SHOULD** hold basic machine tools (lathe, mill, welder, hand tools) and the skills to make tools — **MISSION TIEBREAK** (follows LG-10 staged model) | tiebreak | SPECULATIVE |
-| 31-5 | **MAY** plan a staged list of capabilities to add over decades (metals, glass, electronics repair) — **MISSION TIEBREAK** | tiebreak | SPECULATIVE |
-<!-- /src -->
-
-<!-- src: phase6-new-chapters-jots.md L267 | applies: Prep 31 | skip: 0 -->
-<a id="src-phase6-new-chapters-jots-l267"></a>
-
-###### Materials
-
-- At least 1 plastic printer; filament stock; spare nozzles, belts, boards; digital and printed part library. The shell is stock-and-repair, not a print job.
-- Bench lathe, small mill, welder, drill press; hand tools; measuring tools (callipers, micrometer).
-- Bar stock, sheet metal, fasteners; electronics repair bench (soldering, meter).
-
----
-<!-- /src -->
-
-### Operate & fix when sealed — life-support research (P0-31)
-
-#### From [`life-support-power-2026-10-09.md`](../06-project-log/research-log/life-support-power-2026-10-09.md)
-
-<!-- src: life-support-power-2026-10-09.md L650 | applies: Crisis 29; Prep 31 | skip: 0 -->
-<a id="src-lp-7-6"></a>
-
-##### 7.6 Rebuild from scrap — feasibility
-| Task | Feasible sealed? | Evidence | Label |
-|---|---|---|---|
-| Motor rewinding | Yes, with wire, insulation, varnish and a jig [S] | LP-30: "The change in efficiency ranged from -0.5% to +0.3%, with the overall average efficiency change of -0.1%" | PARTIAL (trained shops) |
-| Induction motor → generator (micro-hydro, wind) | Yes, with capacitor excitation [S] | LP-31, LP-32 | PARTIAL |
-| Small axial-flux PM wind turbine | Yes, with hand tools, but magnets must be in stock; corrosion and maintenance issues | LP-28, LP-29 | PARTIAL |
-| Lead-acid refurbishment | Marginal: only "fair" batteries respond | LP-21 | PARTIAL |
-| Re-crimp / re-terminate / rewire | Yes [T] | LP-08 | PARTIAL |
-| PV module repair | Limited: j-box, connector and bypass diode yes; cells and glass no | LP-06 | PARTIAL |
-| Li-ion cell manufacture or rebuild | No | — | SPECULATIVE |
-| Power semiconductors, LED chips, PV cells | No (needs industrial fab) | — | SPECULATIVE |
-| Copper or aluminium wire from scrap | Re-use yes; drawing new wire not assessed (gap) | — | SPECULATIVE |
-<!-- /src -->
+- [phase6-new-chapters-jots.md](../06-project-log/research-log/phase6-new-chapters-jots.md)
+- [life-support-power-2026-10-09.md](../06-project-log/research-log/life-support-power-2026-10-09.md)
 
 ## See also — research filed elsewhere that also applies here
 

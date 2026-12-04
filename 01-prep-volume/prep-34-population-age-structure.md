@@ -35,6 +35,22 @@
 - MUST run an ongoing balance-and-functional exercise programme for older residents, kept in crises (DL-83 Cochrane — STRONG; P0-30) (**P0-30 2026-10-09**, [`research/daily-living-sections-2026-10-09.md`](../06-project-log/research-log/daily-living-sections-2026-10-09.md#src-daily-living-sections-2026-10-09-l626)).
   - ↳ *register:* [P0-30](../04-decisions/register.md#p0-30) · *strength:* STRONG
 
+
+<!-- src: phase6-new-chapters-jots.md L368 | applies: Prep 34 | skip: 0 -->
+<a id="src-phase6-new-chapters-jots-l368"></a>
+<!-- /src -->
+<!-- src: phase6-new-chapters-jots.md L372 | applies: Prep 34 | skip: 0 -->
+<a id="src-phase6-new-chapters-jots-l372"></a>
+<!-- /src -->
+<!-- src: phase6-new-chapters-jots.md L378 | applies: Prep 34 | skip: 0 -->
+<a id="src-phase6-new-chapters-jots-l378"></a>
+<!-- /src -->
+<!-- src: daily-living-sections-2026-10-09.md L590 | applies: Prep 34 | skip: 0 -->
+<a id="src-daily-living-sections-2026-10-09-l590"></a>
+<!-- /src -->
+<!-- src: daily-living-sections-2026-10-09.md L626 | applies: Crisis 12; Prep 34 | skip: 0 -->
+<a id="src-daily-living-sections-2026-10-09-l626"></a>
+<!-- /src -->
 ## Outline notes
 
 *(New chapter 2026-10-09, P0-28; no Crisis counterpart — generational.)*
@@ -44,86 +60,21 @@
 **Research Appendix hooks:** Appendix §AS (LG-15, LG-16).
 **Uncertainty:** No outcome data on founder age mix (**SPECULATIVE**).
 
-## Research jot notes
+<a id="research-jot-notes"></a>
+<a id="from-phase6-new-chapters-jotsmd06-project-logresearch-logphase6-new-chapters-jotsmd"></a>
+<a id="prep-34--population-age-structure"></a>
+<a id="evidence"></a>
+<a id="defaults"></a>
+<a id="from-daily-living-sections-2026-10-09md06-project-logresearch-logdaily-living-sections-2026-10-09md"></a>
+<a id="prep-34-343--births-by-voluntary-spacing-cross-ref-343-et-p0-30"></a>
+<a id="crisis-12-123--elder-daily-support-falls-prevention-added-to-123-prep-34-341-cross-ref-e-p0-30"></a>
+<a id="materials"></a>
+## Research logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
+The copied research sections are not the procedure. The logs keep the evidence:
 
-### From [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md)
-
-<!-- src: phase6-new-chapters-jots.md L368 | applies: Prep 34 | skip: 0 -->
-<a id="src-phase6-new-chapters-jots-l368"></a>
-
-##### Prep 34 — Population age structure
-
-**Purpose [S].** Plan the mix of ages so the habitat is not overwhelmed when the founders grow old together.
-<!-- /src -->
-
-<!-- src: phase6-new-chapters-jots.md L372 | applies: Prep 34 | skip: 0 -->
-<a id="src-phase6-new-chapters-jots-l372"></a>
-
-###### Evidence
-
-- Re-cited **LG-15** Smith 2014 (model): a "properly screened and age- and sex-structured" founding population is needed → structure, not only headcount — PARTIAL.
-- Re-cited **LG-16** Prince 2013 (systematic review): dementia prevalence at age ≥60 is "5%-7% in most world regions" → an ageing founder cohort brings a care load — STRONG.
-- Re-cited **PG-08** Marin & Beluffi 2018: 98 founders sufficed only under strict breeding rules — PARTIAL.
-<!-- /src -->
-
-<!-- src: phase6-new-chapters-jots.md L378 | applies: Prep 34 | skip: 0 -->
-<a id="src-phase6-new-chapters-jots-l378"></a>
-
-###### Defaults
-
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| 34-1 | **MUST** project ages, dependants and care hours for 50 years at each founding (LG-16 prevalence data; LG-15 model) | LG-16, LG-15 | STRONG |
-| 34-2 | **SHOULD** spread founder ages across ≥3 adult age bands rather than one cohort — **MISSION TIEBREAK** (no outcome study) | tiebreak | SPECULATIVE |
-| 34-3 | **SHOULD** set births per year to keep the working-age share stable — **MISSION TIEBREAK** | tiebreak | SPECULATIVE |
-
----
-<!-- /src -->
-
-### From [`daily-living-sections-2026-10-09.md`](../06-project-log/research-log/daily-living-sections-2026-10-09.md)
-
-<!-- src: daily-living-sections-2026-10-09.md L590 | applies: Prep 34 | skip: 0 -->
-<a id="src-daily-living-sections-2026-10-09-l590"></a>
-
-##### Prep 34 §34.3 — Births by voluntary spacing (cross-ref, §34.3) [E/T] (P0-30)
-
-###### Evidence
-
-- **DL-49** Schummers et al. 2018 (cohort): short intervals raise fetal and infant risk at ages 20–34 ("2.0% at 6 months vs 1.4% at 18 months") → birth planning works through voluntary spacing, never quotas on individuals — STRONG
-
-###### Defaults
-
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| 34.3-1 | **MUST** plan births only through voluntary choices and spacing counsel (≥18 months birth-to-conception); no individual quotas | DL-49, DL-08 | STRONG |
-
----
-<!-- /src -->
-
-<!-- src: daily-living-sections-2026-10-09.md L626 | applies: Crisis 12; Prep 34 | skip: 0 -->
-<a id="src-daily-living-sections-2026-10-09-l626"></a>
-
-##### Crisis 12 §12.3 — Elder daily support: falls prevention (added to §12.3; Prep 34 §34.1 cross-ref) [E] (P0-30)
-
-###### Evidence
-
-- **DL-83** Sherrington et al. 2019 (Cochrane, 108 RCTs, 23,407 people): "Exercise reduces the rate of falls by 23% (rate ratio (RaR) 0.77"; "balance and functional exercises reduce the rate of falls by 24%" (high-certainty evidence) — STRONG
-
-###### Defaults
-
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| C12.3-1 | **MUST** run an ongoing balance-and-functional exercise programme for older residents and keep it going in a crisis | DL-83 | STRONG |
-| C12.3-2 | **SHOULD** review daily-living help (bathing, dressing, meals, mobility) for each older or disabled resident at least yearly — **MISSION TIEBREAK** | tiebreak | SPECULATIVE |
-
-###### Materials
-
-- Exercise space; balance aids; programme cards (print).
-
----
-<!-- /src -->
+- [phase6-new-chapters-jots.md](../06-project-log/research-log/phase6-new-chapters-jots.md)
+- [daily-living-sections-2026-10-09.md](../06-project-log/research-log/daily-living-sections-2026-10-09.md)
 
 ## See also — research filed elsewhere that also applies here
 
