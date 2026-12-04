@@ -51,7 +51,7 @@ Compact register of product locks and accepted Phase 0 defaults. Source: **Lock*
 
 - **MISSION TIEBREAK purpose:** every tiebreak serves survival plus health and wellbeing ([P0-29](../04-decisions/register.md#p0-29)).
 - **Cautious end:** where evidence gives a range, tiebreaks take the cautious end ([P0-29a](../04-decisions/register.md#p0-29a)). Existing tiebreaks re-checked; revisions [P0-29e](../04-decisions/register.md#p0-29e)..[P0-29j](../04-decisions/register.md#p0-29j).
-- **Jot notes until READY:** the project stays in jot notes until every chapter is READY TO DRAFT ([P0-29b](../04-decisions/register.md#p0-29b)).
+- **Survival core:** the survival core may be drafted while other chapters are THIN. The core is the emergency card, the day-one sheet, and the air, water, food, power, heat, leak, fire, and accountability procedures. Any other chapter stays in research notes until that chapter's own rating is READY TO DRAFT ([P0-29b](../04-decisions/register.md#p0-29b)). Operator pages state the current action. The register holds the lock. Research logs are not copied into operator pages. Evidence labels stay as they are.
 - **Holistic security chapters:** prevention of conflict, de-escalation, community safety, custody, fair process, rehabilitation and reintegration, weapons storage, post-incident recovery; no weapons-use or tactics detail ([P0-29c](../04-decisions/register.md#p0-29c); missing sub-areas in [open gaps §7](../04-decisions/open-gaps.md#security-holistic)).
 - **Children born inside:** full truth about the mission and the outside world, disclosed gradually by age, starting before age 3 ([P0-29d](../04-decisions/register.md#p0-29d); Prep 1.6).
 
