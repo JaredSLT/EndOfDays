@@ -13,7 +13,6 @@
 <a id="priority-order--operative-five-tiers"></a>
 <a id="1-life-threat-stop-fire--atmosphere--pressure--toxics"></a>
 <a id="2-account-for-people"></a>
-<a id="3-demoted--do-not-use-this-block-as-the-life-threat-order"></a>
 <a id="4-medical-triage"></a>
 <a id="5-quarantine-gate"></a>
 <a id="6-comms-silence-protocol"></a>
@@ -28,7 +27,6 @@
 
 *Primary chapter: [Crisis 0](../02-crisis-volume/crisis-00-day-one-page-and-first-24.md). Moved verbatim from `research/phase1-day-one-tear-sheet.md` (2026-10-09 restructure); struck text → [struck-text history](../06-project-log/struck-text-history.md).*
 
-<!-- src: phase1-day-one-tear-sheet.md L1 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l1"></a>
 
 # Phase 1 — Day-One One-Pager Tear Sheet
@@ -39,13 +37,11 @@
 | **Document** | Phase 1 deliverable 2 — Day-One crisis tear sheet |
 | **Date** | 2026-10-06 (America/Toronto, EDT) |
 | **Authority** | Phase 0 default #12; Crisis Ch. 0 (standalone procedures live there) |
-| **Priority order** | Five tiers on the sheet face. The old seven-step list is demoted. |
+| **Priority order** | Five tiers on the sheet face: breath by the shortest reserve, then slow loss of oxygen or rise of CO2, then heat and cold, then water, then food. Power is ranked by what it stops. |
 | **Analog strength** | The five-tier order is the operative order. ICS / NIMS labels are precedent, not the order. |
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L14 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l14"></a>
 
 ## Pointer to full procedures
@@ -53,9 +49,7 @@
 **Full procedures live in Crisis Ch. 0–2 (standalone).** This sheet is muscle-memory only. Do not require Prep volume to act. Expanded first-24 h, hazard-order shifts, and watchbill detail: Crisis Ch. 0–1. Per-hazard cards: Crisis Ch. 2. Life-support casualty: Crisis Ch. 3.
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L20 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l20"></a>
 
 # DAY-ONE TEAR SHEET — FRONT (MUST actions only)
@@ -63,9 +57,7 @@
 *Print this section as the single face of the card. Cut or fold on the horizontal rule if needed. Fill blanks in waterproof ink.*
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L26 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l26"></a>
 
 ## HABITAT / TIME / AUTHORITY
@@ -82,21 +74,32 @@
 | **Next all-hands time** (24 h) | ______ : ______ |
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L41 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l41"></a>
 
 ## PRIORITY ORDER — operative five tiers
 
-The old seven-step list is not the life-threat order. Do not log water or power before this order.
-
 Breath by the shortest reserve (pressure, smoke and fire, toxic gas; a growing fire before a steady leak of equal reserve), then slow loss of oxygen or rise of CO2, then heat and cold, then water, then food. Power is ranked by what it stops. Bleeding and violence are first-minute acts beside breath-fast.
 
-The numbered blocks below are demoted. They are not this order.
-<!-- /src -->
+Do not log water or power before this order.
 
-<!-- src: phase1-day-one-tear-sheet.md L45 | applies: Crisis 0 | skip: 0 -->
+| Five-tier order | Done |
+|---|---|
+| Breath by the shortest reserve (pressure, smoke and fire, toxic gas; a growing fire before a steady leak of equal reserve) | [ ] |
+| Slow loss of oxygen or rise of CO2 | [ ] |
+| Heat and cold | [ ] |
+| Water | [ ] |
+| Food | [ ] |
+
+| Loop | Status OK / DEGRADED / FAILED | Backup string active? | Operator ID |
+|---|---|---|---|
+| AIR | | [ ] Y [ ] N | ______ |
+| H2O | | [ ] Y [ ] N | ______ |
+| PWR | | [ ] Y [ ] N | ______ |
+| THERMAL | | [ ] Y [ ] N | ______ |
+
+---
+
 <a id="src-phase1-day-one-tear-sheet-l45"></a>
 
 ### 1. Life threat stop (fire / atmosphere / pressure / toxics)
@@ -111,9 +114,7 @@ The numbered blocks below are demoted. They are not this order.
 **Hazard active:** [ ] Fire [ ] Atm/CO₂/O₂ [ ] Pressure [ ] Toxics [ ] Structural [ ] Violence [ ] Other ______
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L58 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l58"></a>
 
 ### 2. Account for people
@@ -132,34 +133,7 @@ The numbered blocks below are demoted. They are not this order.
 Missing names / IDs: _______________________________________________
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L75 | applies: Crisis 0 | skip: 0 -->
-<a id="src-phase1-day-one-tear-sheet-l75"></a>
-
-### 3. Demoted — do not use this block as the life-threat order
-
-Water and power are not logged before breath and heat. Use the five tiers at the top of this sheet. Power is ranked by what it stops.
-
-| Check, after the five tiers | Done |
-|---|---|
-| Breath reserve (pressure, smoke and fire, toxic gas) | [ ] |
-| Slow loss of oxygen or rise of CO2 | [ ] |
-| Heat and cold | [ ] |
-| Water | [ ] |
-| Food | [ ] |
-
-| Loop | Status OK / DEGRADED / FAILED | Backup string active? | Operator ID |
-|---|---|---|---|
-| AIR | | [ ] Y [ ] N | ______ |
-| H2O | | [ ] Y [ ] N | ______ |
-| PWR | | [ ] Y [ ] N | ______ |
-| THERMAL | | [ ] Y [ ] N | ______ |
-
----
-<!-- /src -->
-
-<!-- src: phase1-day-one-tear-sheet.md L94 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l94"></a>
 
 ### 4. Medical triage
@@ -175,9 +149,7 @@ Water and power are not logged before breath and heat. Use the five tiers at the
 Triage lead Name / ID: ______________________ / ________
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L108 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l108"></a>
 
 ### 5. Quarantine gate
@@ -193,9 +165,7 @@ Triage lead Name / ID: ______________________ / ________
 Quarantine officer Name / ID: ______________________ / ________
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L122 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l122"></a>
 
 ### 6. Comms silence protocol
@@ -210,9 +180,7 @@ Quarantine officer Name / ID: ______________________ / ________
 Comms discipline lead Name / ID: ______________________ / ________
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L135 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l135"></a>
 
 ### 7. Who is in charge for 24 h
@@ -232,9 +200,7 @@ Comms discipline lead Name / ID: ______________________ / ________
 | 3 | ____:____ | ________ / ____ | |
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L153 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l153"></a>
 
 ## ORDER-SHIFT / DEVIATION LOG
@@ -245,9 +211,7 @@ Comms discipline lead Name / ID: ______________________ / ________
 | ____:____ | | | |
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L162 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l162"></a>
 
 ## SHOULD (brief — use if space on reverse or margin)
@@ -258,9 +222,7 @@ Comms discipline lead Name / ID: ______________________ / ________
 - SHOULD protect sleep opportunities even under surge (NPS Crew Endurance analog).
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L171 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l171"></a>
 
 # PRINTER BRIEF
@@ -279,9 +241,7 @@ Comms discipline lead Name / ID: ______________________ / ________
 | **Language** | English core; translate tear sheet first among Crisis materials (Crisis Ch. 25). |
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L188 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l188"></a>
 
 ## Analog note
@@ -290,9 +250,7 @@ Comms discipline lead Name / ID: ______________________ / ________
 Stop killing hazard → account for people → stabilize life support → triage → control contamination/access → information discipline → clear command. Exact order **can shift** with hazard type (e.g., toxic atmosphere may force air actions inside step 1). Record deviation. Sources: Phase 0 §11–12; Crisis Ch. 0; vessel/hospital drill culture (46 CFR 109.213; 42 CFR 482.15) as cadence analogs — not jurisdiction.
 
 ---
-<!-- /src -->
 
-<!-- src: phase1-day-one-tear-sheet.md L195 | applies: Crisis 0 | skip: 0 -->
 <a id="src-phase1-day-one-tear-sheet-l195"></a>
 
 ## Competence gate reminder
@@ -308,4 +266,3 @@ Literacy is not permission.
 ---
 
 *End of Phase 1 deliverable 2 — Day-One tear sheet. Full procedures: Crisis Ch. 0–2.*
-<!-- /src -->
