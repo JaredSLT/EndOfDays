@@ -30,11 +30,11 @@
  {
   "ch": "Prep 2",
   "file": "01-prep-volume/prep-02-threat-and-unknown-classes.md",
-  "E": 9,
-  "S": 3,
-  "P": 4,
+  "E": 7,
+  "S": 2,
+  "P": 3,
   "X": 2,
-  "spec": 0.222,
+  "spec": 0.286,
   "rules": {
    "uncited": 4
   },
@@ -43,11 +43,11 @@
  {
   "ch": "Prep 3",
   "file": "01-prep-volume/prep-03-population-planning-and-skill-redundancy-matrix.md",
-  "E": 61,
-  "S": 11,
-  "P": 35,
-  "X": 15,
-  "spec": 0.246,
+  "E": 56,
+  "S": 10,
+  "P": 33,
+  "X": 13,
+  "spec": 0.232,
   "rules": {
    "uncited": 6,
    "outcome": 3
@@ -57,11 +57,11 @@
  {
   "ch": "Prep 4",
   "file": "01-prep-volume/prep-04-site-structure-checklists.md",
-  "E": 118,
-  "S": 30,
-  "P": 71,
-  "X": 17,
-  "spec": 0.144,
+  "E": 112,
+  "S": 29,
+  "P": 67,
+  "X": 16,
+  "spec": 0.143,
   "rules": {
    "uncited": 4,
    "outcome": 9,
@@ -86,11 +86,11 @@
  {
   "ch": "Prep 6",
   "file": "01-prep-volume/prep-06-power-options-and-degrade-tiers.md",
-  "E": 250,
-  "S": 72,
-  "P": 139,
-  "X": 39,
-  "spec": 0.156,
+  "E": 190,
+  "S": 50,
+  "P": 110,
+  "X": 30,
+  "spec": 0.158,
   "rules": {
    "uncited": 4,
    "outcome": 13,
@@ -101,11 +101,11 @@
  {
   "ch": "Prep 7",
   "file": "01-prep-volume/prep-07-closed-air-systems.md",
-  "E": 301,
-  "S": 65,
-  "P": 193,
-  "X": 43,
-  "spec": 0.143,
+  "E": 222,
+  "S": 49,
+  "P": 145,
+  "X": 28,
+  "spec": 0.126,
   "rules": {
    "uncited": 5,
    "outcome": 15
@@ -115,11 +115,11 @@
  {
   "ch": "Prep 8",
   "file": "01-prep-volume/prep-08-closed-water-systems.md",
-  "E": 106,
-  "S": 7,
-  "P": 80,
-  "X": 19,
-  "spec": 0.179,
+  "E": 67,
+  "S": 4,
+  "P": 49,
+  "X": 14,
+  "spec": 0.209,
   "rules": {
    "uncited": 4,
    "outcome": 7
@@ -129,11 +129,11 @@
  {
   "ch": "Prep 9",
   "file": "01-prep-volume/prep-09-food-systems-and-full-nutrient-recycle.md",
-  "E": 179,
-  "S": 16,
-  "P": 122,
-  "X": 41,
-  "spec": 0.229,
+  "E": 159,
+  "S": 15,
+  "P": 110,
+  "X": 34,
+  "spec": 0.214,
   "rules": {
    "uncited": 5,
    "outcome": 7
@@ -143,11 +143,11 @@
  {
   "ch": "Prep 10",
   "file": "01-prep-volume/prep-10-waste-hygiene-pest-mold.md",
-  "E": 89,
-  "S": 20,
-  "P": 58,
-  "X": 11,
-  "spec": 0.124,
+  "E": 52,
+  "S": 16,
+  "P": 29,
+  "X": 7,
+  "spec": 0.135,
   "rules": {
    "uncited": 5,
    "outcome": 8
@@ -157,11 +157,11 @@
  {
   "ch": "Prep 11",
   "file": "01-prep-volume/prep-11-thermal-humidity-noise-lighting-circadian-design.md",
-  "E": 78,
-  "S": 27,
-  "P": 46,
+  "E": 70,
+  "S": 24,
+  "P": 41,
   "X": 5,
-  "spec": 0.064,
+  "spec": 0.071,
   "rules": {
    "outcome": 7,
    "uncited": 5
@@ -171,11 +171,11 @@
  {
   "ch": "Prep 12",
   "file": "01-prep-volume/prep-12-medical-prep-kits-pharmacy-sterile-capacity.md",
-  "E": 243,
-  "S": 64,
-  "P": 134,
-  "X": 45,
-  "spec": 0.185,
+  "E": 218,
+  "S": 60,
+  "P": 118,
+  "X": 40,
+  "spec": 0.183,
   "rules": {
    "uncited": 5,
    "outcome": 16,
@@ -186,11 +186,11 @@
  {
   "ch": "Prep 13",
   "file": "01-prep-volume/prep-13-mental-health-prep-and-selection-training.md",
-  "E": 21,
-  "S": 9,
-  "P": 10,
+  "E": 17,
+  "S": 8,
+  "P": 7,
   "X": 2,
-  "spec": 0.095,
+  "spec": 0.118,
   "rules": {
    "uncited": 3,
    "outcome": 1
@@ -200,11 +200,11 @@
  {
   "ch": "Prep 14",
   "file": "01-prep-volume/prep-14-education-system-and-open-library.md",
-  "E": 37,
-  "S": 7,
-  "P": 27,
+  "E": 33,
+  "S": 6,
+  "P": 24,
   "X": 3,
-  "spec": 0.081,
+  "spec": 0.091,
   "rules": {
    "uncited": 3,
    "outcome": 4
@@ -214,11 +214,11 @@
  {
   "ch": "Prep 15",
   "file": "01-prep-volume/prep-15-labor-credits-and-competence-economy.md",
-  "E": 41,
+  "E": 40,
   "S": 7,
-  "P": 27,
+  "P": 26,
   "X": 7,
-  "spec": 0.171,
+  "spec": 0.175,
   "rules": {
    "uncited": 5,
    "outcome": 4,
@@ -229,11 +229,11 @@
  {
   "ch": "Prep 16",
   "file": "01-prep-volume/prep-16-security-and-force-organization-training-roe.md",
-  "E": 45,
-  "S": 7,
-  "P": 33,
-  "X": 5,
-  "spec": 0.111,
+  "E": 42,
+  "S": 6,
+  "P": 32,
+  "X": 4,
+  "spec": 0.095,
   "rules": {
    "uncited": 5,
    "outcome": 5,
@@ -244,11 +244,11 @@
  {
   "ch": "Prep 17",
   "file": "01-prep-volume/prep-17-human-and-crop-genetics-capacity-ethics.md",
-  "E": 132,
-  "S": 57,
-  "P": 42,
-  "X": 33,
-  "spec": 0.25,
+  "E": 119,
+  "S": 55,
+  "P": 40,
+  "X": 24,
+  "spec": 0.202,
   "rules": {
    "uncited": 5,
    "outcome": 3
@@ -273,11 +273,11 @@
  {
   "ch": "Prep 19",
   "file": "01-prep-volume/prep-19-intoxicants-inventory-storage-policy-templates.md",
-  "E": 53,
-  "S": 16,
-  "P": 23,
-  "X": 14,
-  "spec": 0.264,
+  "E": 41,
+  "S": 10,
+  "P": 19,
+  "X": 12,
+  "spec": 0.293,
   "rules": {
    "uncited": 4,
    "outcome": 2
@@ -287,11 +287,11 @@
  {
   "ch": "Prep 20",
   "file": "01-prep-volume/prep-20-archives-person-id-vital-records.md",
-  "E": 26,
-  "S": 15,
-  "P": 9,
+  "E": 20,
+  "S": 11,
+  "P": 7,
   "X": 2,
-  "spec": 0.077,
+  "spec": 0.1,
   "rules": {
    "uncited": 5,
    "outcome": 1,
@@ -302,11 +302,11 @@
  {
   "ch": "Prep 21",
   "file": "01-prep-volume/prep-21-print-format-caches-redundancy-of-the.md",
-  "E": 101,
-  "S": 55,
-  "P": 39,
-  "X": 7,
-  "spec": 0.069,
+  "E": 75,
+  "S": 41,
+  "P": 29,
+  "X": 5,
+  "spec": 0.067,
   "rules": {
    "uncited": 2,
    "outcome": 2
@@ -316,11 +316,11 @@
  {
   "ch": "Prep 22",
   "file": "01-prep-volume/prep-22-training-path-facility-tabletop-certification.md",
-  "E": 154,
-  "S": 55,
-  "P": 65,
-  "X": 34,
-  "spec": 0.221,
+  "E": 148,
+  "S": 54,
+  "P": 63,
+  "X": 31,
+  "spec": 0.209,
   "rules": {
    "uncited": 4,
    "outcome": 8
@@ -330,11 +330,11 @@
  {
   "ch": "Prep 23",
   "file": "01-prep-volume/prep-23-stockpile-duration-and-rotation.md",
-  "E": 77,
+  "E": 76,
   "S": 12,
-  "P": 47,
+  "P": 46,
   "X": 18,
-  "spec": 0.234,
+  "spec": 0.237,
   "rules": {
    "uncited": 4,
    "outcome": 1
@@ -344,11 +344,11 @@
  {
   "ch": "Prep 24",
   "file": "01-prep-volume/prep-24-governance-charters-and-revision-authority.md",
-  "E": 76,
-  "S": 16,
-  "P": 44,
-  "X": 16,
-  "spec": 0.211,
+  "E": 71,
+  "S": 15,
+  "P": 42,
+  "X": 14,
+  "spec": 0.197,
   "rules": {
    "uncited": 6,
    "precedent-only": 1,
@@ -360,11 +360,11 @@
  {
   "ch": "Prep 25",
   "file": "01-prep-volume/prep-25-contact-trade-quarantine-conflict-planning-with.md",
-  "E": 47,
-  "S": 5,
+  "E": 42,
+  "S": 4,
   "P": 29,
-  "X": 13,
-  "spec": 0.277,
+  "X": 9,
+  "spec": 0.214,
   "rules": {
    "uncited": 4,
    "outcome": 3,
@@ -375,11 +375,11 @@
  {
   "ch": "Prep 26",
   "file": "01-prep-volume/prep-26-habitat-fission-planning.md",
-  "E": 23,
+  "E": 21,
   "S": 1,
   "P": 14,
-  "X": 8,
-  "spec": 0.348,
+  "X": 6,
+  "spec": 0.286,
   "rules": {
    "uncited": 6,
    "outcome": 1
@@ -389,11 +389,11 @@
  {
   "ch": "Prep 27",
   "file": "01-prep-volume/prep-27-cautious-reopen-exit-criteria.md",
-  "E": 34,
+  "E": 32,
   "S": 1,
   "P": 22,
-  "X": 11,
-  "spec": 0.324,
+  "X": 9,
+  "spec": 0.281,
   "rules": {
    "uncited": 5,
    "outcome": 4
@@ -458,11 +458,11 @@
  {
   "ch": "Prep 32",
   "file": "01-prep-volume/prep-32-medicine-supply-and-production.md",
-  "E": 130,
-  "S": 28,
-  "P": 88,
+  "E": 123,
+  "S": 27,
+  "P": 82,
   "X": 14,
-  "spec": 0.108,
+  "spec": 0.114,
   "rules": {
    "outcome": 11,
    "tiebreak": 1
@@ -528,11 +528,11 @@
  {
   "ch": "Crisis 1",
   "file": "02-crisis-volume/crisis-01-command-watches-and-earth-24-h.md",
-  "E": 49,
+  "E": 48,
   "S": 11,
-  "P": 28,
+  "P": 27,
   "X": 10,
-  "spec": 0.204,
+  "spec": 0.208,
   "rules": {
    "uncited": 4,
    "outcome": 8
@@ -542,11 +542,11 @@
  {
   "ch": "Crisis 2",
   "file": "02-crisis-volume/crisis-02-immediate-life-threats.md",
-  "E": 183,
-  "S": 71,
-  "P": 96,
-  "X": 16,
-  "spec": 0.087,
+  "E": 140,
+  "S": 52,
+  "P": 75,
+  "X": 13,
+  "spec": 0.093,
   "rules": {
    "uncited": 3,
    "outcome": 11
@@ -556,11 +556,11 @@
  {
   "ch": "Crisis 3",
   "file": "02-crisis-volume/crisis-03-life-support-casualty-procedures.md",
-  "E": 140,
-  "S": 54,
-  "P": 60,
-  "X": 26,
-  "spec": 0.186,
+  "E": 118,
+  "S": 47,
+  "P": 51,
+  "X": 20,
+  "spec": 0.169,
   "rules": {
    "uncited": 4,
    "outcome": 10
@@ -570,11 +570,11 @@
  {
   "ch": "Crisis 4",
   "file": "02-crisis-volume/crisis-04-accounting-for-people-search-missing.md",
-  "E": 21,
-  "S": 6,
+  "E": 20,
+  "S": 5,
   "P": 13,
   "X": 2,
-  "spec": 0.095,
+  "spec": 0.1,
   "rules": {
    "uncited": 3,
    "outcome": 2,
@@ -585,11 +585,11 @@
  {
   "ch": "Crisis 5",
   "file": "02-crisis-volume/crisis-05-medical-crisis-operations.md",
-  "E": 185,
-  "S": 71,
-  "P": 81,
-  "X": 33,
-  "spec": 0.178,
+  "E": 179,
+  "S": 68,
+  "P": 80,
+  "X": 31,
+  "spec": 0.173,
   "rules": {
    "tiebreak": 2,
    "uncited": 2,
@@ -600,11 +600,11 @@
  {
   "ch": "Crisis 6",
   "file": "02-crisis-volume/crisis-06-quarantine-and-infection-control.md",
-  "E": 127,
-  "S": 30,
-  "P": 60,
-  "X": 37,
-  "spec": 0.291,
+  "E": 114,
+  "S": 28,
+  "P": 55,
+  "X": 31,
+  "spec": 0.272,
   "rules": {
    "uncited": 3,
    "outcome": 12,
@@ -615,11 +615,11 @@
  {
   "ch": "Crisis 7",
   "file": "02-crisis-volume/crisis-07-rationing-and-labor-under-stress.md",
-  "E": 44,
-  "S": 3,
+  "E": 43,
+  "S": 2,
   "P": 31,
   "X": 10,
-  "spec": 0.227,
+  "spec": 0.233,
   "rules": {
    "uncited": 5,
    "outcome": 7,
@@ -645,11 +645,11 @@
  {
   "ch": "Crisis 9",
   "file": "02-crisis-volume/crisis-09-conflict-detention-sexual-violence-response.md",
-  "E": 84,
-  "S": 29,
-  "P": 40,
-  "X": 15,
-  "spec": 0.179,
+  "E": 53,
+  "S": 19,
+  "P": 28,
+  "X": 6,
+  "spec": 0.113,
   "rules": {
    "uncited": 5,
    "outcome": 5,
@@ -660,11 +660,11 @@
  {
   "ch": "Crisis 10",
   "file": "02-crisis-volume/crisis-10-mental-health-crisis-and-critical-incident.md",
-  "E": 38,
-  "S": 15,
-  "P": 21,
+  "E": 35,
+  "S": 14,
+  "P": 19,
   "X": 2,
-  "spec": 0.053,
+  "spec": 0.057,
   "rules": {
    "uncited": 2,
    "outcome": 4
@@ -674,11 +674,11 @@
  {
   "ch": "Crisis 11",
   "file": "02-crisis-volume/crisis-11-death-identification-remains.md",
-  "E": 74,
-  "S": 16,
-  "P": 40,
-  "X": 18,
-  "spec": 0.243,
+  "E": 47,
+  "S": 5,
+  "P": 28,
+  "X": 14,
+  "spec": 0.298,
   "rules": {
    "uncited": 4,
    "outcome": 3
@@ -688,11 +688,11 @@
  {
   "ch": "Crisis 12",
   "file": "02-crisis-volume/crisis-12-disability-and-long-term-care-under.md",
-  "E": 58,
-  "S": 28,
-  "P": 23,
-  "X": 7,
-  "spec": 0.121,
+  "E": 48,
+  "S": 22,
+  "P": 21,
+  "X": 5,
+  "spec": 0.104,
   "rules": {
    "uncited": 5,
    "outcome": 7
@@ -702,11 +702,11 @@
  {
   "ch": "Crisis 13",
   "file": "02-crisis-volume/crisis-13-children-duty-ages-protection.md",
-  "E": 78,
-  "S": 24,
-  "P": 50,
-  "X": 4,
-  "spec": 0.051,
+  "E": 22,
+  "S": 10,
+  "P": 11,
+  "X": 1,
+  "spec": 0.045,
   "rules": {
    "uncited": 2,
    "outcome": 2,
@@ -732,11 +732,11 @@
  {
   "ch": "Crisis 15",
   "file": "02-crisis-volume/crisis-15-arts-sport-play-as-maintained-infrastructure.md",
-  "E": 58,
-  "S": 14,
-  "P": 35,
-  "X": 9,
-  "spec": 0.155,
+  "E": 17,
+  "S": 3,
+  "P": 12,
+  "X": 2,
+  "spec": 0.118,
   "rules": {
    "uncited": 4,
    "outcome": 2
@@ -746,9 +746,9 @@
  {
   "ch": "Crisis 16",
   "file": "02-crisis-volume/crisis-16-circadian-and-quiet-hours-enforcement-when.md",
-  "E": 7,
+  "E": 4,
   "S": 2,
-  "P": 5,
+  "P": 2,
   "X": 0,
   "spec": 0.0,
   "rules": {
@@ -759,11 +759,11 @@
  {
   "ch": "Crisis 17",
   "file": "02-crisis-volume/crisis-17-intoxicants-incidents.md",
-  "E": 13,
-  "S": 3,
-  "P": 5,
-  "X": 5,
-  "spec": 0.385,
+  "E": 10,
+  "S": 2,
+  "P": 4,
+  "X": 4,
+  "spec": 0.4,
   "rules": {},
   "rating": "THIN"
  },
@@ -784,11 +784,11 @@
  {
   "ch": "Crisis 19",
   "file": "02-crisis-volume/crisis-19-new-arrivals-entry-under-cut-off.md",
-  "E": 44,
-  "S": 7,
+  "E": 40,
+  "S": 5,
   "P": 27,
-  "X": 10,
-  "spec": 0.227,
+  "X": 8,
+  "spec": 0.2,
   "rules": {
    "uncited": 4,
    "outcome": 4,
@@ -799,11 +799,11 @@
  {
   "ch": "Crisis 20",
   "file": "02-crisis-volume/crisis-20-other-groups-contact-trade-quarantine-conflict.md",
-  "E": 33,
-  "S": 3,
-  "P": 24,
+  "E": 30,
+  "S": 2,
+  "P": 22,
   "X": 6,
-  "spec": 0.182,
+  "spec": 0.2,
   "rules": {
    "uncited": 4,
    "outcome": 2
@@ -840,11 +840,11 @@
  {
   "ch": "Crisis 23",
   "file": "02-crisis-volume/crisis-23-post-cut-off-revision-of-rules.md",
-  "E": 16,
+  "E": 15,
   "S": 1,
-  "P": 12,
+  "P": 11,
   "X": 3,
-  "spec": 0.188,
+  "spec": 0.2,
   "rules": {
    "uncited": 5,
    "outcome": 7
@@ -854,11 +854,11 @@
  {
   "ch": "Crisis 24",
   "file": "02-crisis-volume/crisis-24-cautious-reopen-criteria.md",
-  "E": 28,
+  "E": 24,
   "S": 7,
-  "P": 14,
-  "X": 7,
-  "spec": 0.25,
+  "P": 12,
+  "X": 5,
+  "spec": 0.208,
   "rules": {
    "uncited": 6,
    "outcome": 3
@@ -868,11 +868,11 @@
  {
   "ch": "Crisis 25",
   "file": "02-crisis-volume/crisis-25-standing-orders-library.md",
-  "E": 24,
+  "E": 23,
   "S": 3,
-  "P": 20,
+  "P": 19,
   "X": 1,
-  "spec": 0.042,
+  "spec": 0.043,
   "rules": {
    "uncited": 4,
    "outcome": 1
@@ -882,9 +882,9 @@
  {
   "ch": "Crisis 26",
   "file": "02-crisis-volume/crisis-26-crisis-logs-and-mandatory-archives.md",
-  "E": 19,
-  "S": 6,
-  "P": 13,
+  "E": 16,
+  "S": 4,
+  "P": 12,
   "X": 0,
   "spec": 0.0,
   "rules": {
@@ -923,11 +923,11 @@
  {
   "ch": "Crisis 29",
   "file": "02-crisis-volume/crisis-29-power-degradation-generation-loss.md",
-  "E": 78,
-  "S": 8,
-  "P": 58,
+  "E": 74,
+  "S": 7,
+  "P": 55,
   "X": 12,
-  "spec": 0.154,
+  "spec": 0.162,
   "rules": {
    "tiebreak": 2,
    "outcome": 7
@@ -937,11 +937,11 @@
  {
   "ch": "Crisis 30",
   "file": "02-crisis-volume/crisis-30-structural-leak-breach.md",
-  "E": 128,
-  "S": 30,
-  "P": 78,
-  "X": 20,
-  "spec": 0.156,
+  "E": 74,
+  "S": 14,
+  "P": 47,
+  "X": 13,
+  "spec": 0.176,
   "rules": {
    "outcome": 11,
    "tiebreak": 1

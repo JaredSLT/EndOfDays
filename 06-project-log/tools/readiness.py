@@ -8,6 +8,8 @@ Same rules as the audit chain ready4.py -> dec.py -> ready5.py (audit sections 9
 - GAP if E=0 or spec>50 %; READY if E>=3, STRONG>=1, spec<=25 %; else THIN; analog 'gap G1/G2' caps at THIN;
 - decision cap: tiebreak + precedent-only key rules >= 1/3 of a chapter's key rules -> not READY.
 Uncited MUST/SHOULD/MAY key rules cap the chapter at THIN.
+Key-rule lines are counted in the chapter file and every markdown file in its same-stem packet directory.
+A line counts only inside a section whose heading is exactly "# Current defaults (Key rules)" or "## Current defaults (Key rules)" (packet files use the level-1 form).
 2026-10-09 (P0-30): DL-xx (outcome sources, bibliography §AV–§AW) added to the outcome-ID lists, as DS was before.
 2026-10-09 (P0-31): LP-xx, LW-xx, LA-xx, LX-xx, LF-xx, LM-xx (life-support outcome sources, bibliography §AX–§BA) added to the outcome-ID lists, as DL was.
 2026-10-09 (P0-32): EA-xx, EB2-xx, EC-xx (emergencies outcome sources, bibliography §BB–§BD) added to the outcome-ID lists, as LP was (EB2 was already matched through EB).
@@ -62,6 +64,26 @@ def rate(Ec, ana, rules):
     if n and weak/n>=1/3 and r=='READY TO DRAFT': r='THIN'
     if rules.get('uncited',0) and r=='READY TO DRAFT': r='THIN'
     return r
+KEY_RULES_H2='## Current defaults (Key rules)'
+KEY_RULES_H1='# Current defaults (Key rules)'
+def count_key_rules(lines):
+    rules=collections.Counter(); on=False
+    for t in lines:
+        s=t.strip()
+        # Level-3+ headings stay inside the open section; only # / ## retarget it.
+        if s.startswith('## ') or s==KEY_RULES_H1:
+            on=s in (KEY_RULES_H2, KEY_RULES_H1)
+            continue
+        if not on: continue
+        u=unstrike(t)
+        if re.match(r'\s*(-|\d+a?b?\.)\s',u) and re.search(r'\b(MUST|SHOULD|MAY)\b',u): rules[classify_rule(u)]+=1
+    return rules
+def chapter_md_files(chapter_file):
+    files=[chapter_file]
+    packet=chapter_file[:-3]
+    if os.path.isdir(packet):
+        files.extend(sorted(glob.glob(os.path.join(packet,'*.md'))))
+    return files
 ROOT=os.path.abspath(sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(__file__),'..','..'))
 CH={}
 for d in ('01-prep-volume','02-crisis-volume'):
@@ -69,12 +91,10 @@ for d in ('01-prep-volume','02-crisis-volume'):
         L=open(f,encoding='utf-8').read().split('\n')
         m=re.match(r'# ((Prep|Crisis) \d+) — ',L[0]); c=m[1]
         ana=next((unstrike(t).replace('**Analog strength:**','').strip() for t in L if t.startswith('**Analog strength:**')),'')
-        rules=collections.Counter(); on=False
-        for t in L:
-            if t.startswith('## '): on=(t.strip()=='## Current defaults (Key rules)'); continue
-            if not on: continue
-            u=unstrike(t)
-            if re.match(r'\s*(-|\d+a?b?\.)\s',u) and re.search(r'\b(MUST|SHOULD|MAY)\b',u): rules[classify_rule(u)]+=1
+        rules=collections.Counter()
+        for p in chapter_md_files(f):
+            lines=L if p==f else open(p,encoding='utf-8').read().split('\n')
+            rules.update(count_key_rules(lines))
         CH[c]=dict(file=os.path.relpath(f,ROOT),ana=ana,rules=rules)
 def refs(text):
     out=set()
