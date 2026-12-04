@@ -1,0 +1,42 @@
+# 3. Evidence notes (new DL sources; quotes verbatim; abstract or full text read 2026-10-09)
+
+- **DL-02** Reddy 2018 PROSPER RCT — STRONG [E]
+  - "between-group difference of 5·25 kg per day (95% CI 4·50-5·99; 21·7% relative productivity increase…)" with near glasses for tea pickers aged 40+.
+  - "Presbyopia… is the most common cause of vision impairment globally".
+- **DL-03** Fricke 2018 — STRONG [E] (prevalence): "1.8 billion people (prevalence, 25%…) globally with presbyopia in 2015, 826 million… had near VI because they had no, or inadequate, vision correction."
+- **DL-04** Livingston 2020 Lancet Commission (PMC7392084 full text) — STRONG for risk-factor list; hearing-aid benefit PARTIAL [E/T] (observational).
+  - "Together the 12 modifiable risk factors account for around 40% of worldwide dementias".
+  - "Hearing loss had the highest PAF for dementia in our first report".
+  - "Using hearing aids appears to reduce the excess risk from hearing loss."
+  - "Encourage use of hearing aids for hearing loss and reduce hearing loss by protection of ears from excessive noise exposure."
+- **DL-05** Hennegan 2019, qualitative synthesis of 76 studies — PARTIAL [E] (qualitative).
+  - "Impacts included harms to physical and psychological health as well as education and social engagement."
+  - "Resource limitations underlay inadequate physical infrastructure to support menstruation, as well as an economic environment restricting access to affordable menstrual materials."
+- **DL-06** Hammons & Fiese 2011, meta-analysis of 17 studies, n=182,836 — PARTIAL [E] (observational association): sharing ≥3 family meals/week → "reduction in the odds for overweight (12%), eating unhealthy foods (20%), and disordered eating (35%) and an increase in the odds for eating healthy foods (24%)".
+- **DL-07** Pega 2021 WHO/ILO systematic review — STRONG [E]: "exposure to long working hours (≥55 hours/week) is common and causes large attributable burdens of ischemic heart disease and stroke"; 745,194 deaths in 2016.
+- **DL-08** Conde-Agudelo 2006 meta-analysis — STRONG [E] (association).
+  - "Interpregnancy intervals shorter than 18 months and longer than 59 months are significantly associated with increased risk of adverse perinatal outcomes".
+  - <6 months: preterm OR 1.40, LBW 1.61, SGA 1.26.
+- **DL-09** Cappuccio 2010 meta-analysis (16 studies, 27 cohorts, 1,382,999 people) — STRONG [E] (association).
+  - "short duration of sleep was associated with a greater risk of death (RR: 1.12; 95% CI 1.06 to 1.18…)"; "Long duration of sleep was also associated with a greater risk of death (1.30; [1.22 to 1.38]…)".
+  - "Both short and long duration of sleep are significant predictors of death".
+  - The abstract gives no cut-off hours; the band needs the full text.
+- **DL-10** Douglas 2025, ISS food acceptability (15 astronauts) — PARTIAL [E] (small n).
+  - "Astronauts limited selections to their personal favorites early in the mission and did not consume foods they did not like."
+  - "Intake of only liked foods from mission start may impact total variety and quantity available to each astronaut within the restricted system on ISS, which may ultimately impact total nutritional intake."
+- **DL-11** Hirsch 2005, 20-year military ration research review — PARTIAL [E/T].
+  - "food intake is inadequate when packaged military rations are fed as the sole source of food. Food intake is much lower and there is a loss of body weight."
+  - Factors: "acceptability, variety, portion size, beverages, serving temperature, appropriateness for time of day, monotony, and novelty" and "the eating milieu (social interactions, time, ease of preparing and consuming a meal)".
+- **DL-12** Van de Velde 2009 systematic review (4 studies) — PARTIAL [E].
+  - "First aid training improved the quality of help for a bleeding emergency (relative risk 25.94; 95% CI 3.60 to 186.93), not the rate of helping".
+  - "First aid programs that also train participants to overcome inhibitors of emergency helping behavior could lead to better help and higher helping rates."
+- **DL-13** NFPA, *Home Cooking Fires* (Hall & McGree, 2023; US 2017–2021) — STRONG [E] (national incident statistics).
+  - "cooking was the leading cause of reported home fires and home fire injuries and the second leading cause of home fire deaths."
+  - "Unattended cooking was the leading factor contributing to cooking fires and casualties."
+  - "Ranges or cooktops were involved in 53 percent of the reported home cooking fires, 88 percent of cooking fire deaths".
+  - "Flames from a small oil or grease fire can be smothered by sliding a lid over the pan and turning off the burner."
+  - "Thanksgiving is by far the leading day for home cooking fires" (links DLG-1 to DLG-22).
+- **DL-01** Ryan & Deci 2000 — PARTIAL [T] (theory review; quote in §1).
+
+---
+
