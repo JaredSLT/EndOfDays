@@ -36,6 +36,47 @@
 - MAY cooperate on life-support emergencies under quarantine discipline.
   - ↳ *register:* none cited · *strength:* not labelled in outline
 
+
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L472 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l472"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L476 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l476"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L478 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l478"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L485 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l485"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L491 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l491"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L498 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l498"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L504 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l504"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L510 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l510"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L518 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l518"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L524 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l524"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L530 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l530"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L534 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l534"></a>
+<!-- /src -->
+<!-- src: phase2-contact-quarantine-fission-jot-notes.md L539 | applies: Crisis 20 | skip: 0 -->
+<a id="src-phase2-contact-quarantine-fission-jot-notes-l539"></a>
+<!-- /src -->
+
 ## Outline notes
 
 **Analog strength:** PARTIAL (expedition encounters; quarantine adherence data EB-35/36; contact/population-size data EB-25 (P5 2026-10-09); intentional-community border practice). *Gap-outcomes 2026-10-09:* + GO-25, GO-28..GO-32.
@@ -44,136 +85,40 @@
 **Research Appendix hooks:** Contested first-contact ethics. *Register ERs (2026-10-09 pointer):* P0-25a, P0-25b.
 **Uncertainty:** No closed multi-habitat ICE analog at scale (**SPECULATIVE**).
 
-## Research jot notes
+## Source logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
-
-### From [`phase2-contact-quarantine-fission-jot-notes.md`](../06-project-log/research-log/phase2-contact-quarantine-fission-jot-notes.md)
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L472 | applies: Crisis 20 | skip: 0 -->
+<a id="research-jot-notes"></a>
+<a id="from-phase2-contact-quarantine-fission-jot-notesmd06-project-logresearch-logphase2-contact-quarantine-fission-jot-notesmd"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l472"></a>
-
-#### Crisis 20 — Other groups: contact, trade, quarantine, conflict
-
-**Purpose one-liner.** Execute pre-planned outsider protocols under fear and scarcity.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L476 | applies: Crisis 20 | skip: 0 -->
+<a id="crisis-20--other-groups-contact-trade-quarantine-conflict"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l476"></a>
-
-###### Bullet jot notes
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L478 | applies: Crisis 20 | skip: 0 -->
+<a id="bullet-jot-notes"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l478"></a>
-
-###### 20.1 Listen-only to controlled contact progression **[E/T]**
-
-- **MUST follow Prep 25 templates**; record deviations with Earth date/time + authority.
-- Start listen-only unless already at later ratified stage.
-- Contact officer + command; factual internal updates only.
-- Daughter habitats post-fission = this chapter until/unless prove-out free movement granted (Crisis 21.5).
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L485 | applies: Crisis 20 | skip: 0 -->
+<a id="201-listen-only-to-controlled-contact-progression-et"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l485"></a>
-
-###### 20.2 Trade under quarantine **[T]**
-
-- Execute Prep 25.2 swimlane — goods ≠ people.
-- No panic barter that opens seals; external intake extreme caution remains.
-- Log all trades in mandatory contact archive.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L491 | applies: Crisis 20 | skip: 0 -->
+<a id="202-trade-under-quarantine-t"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l491"></a>
-
-###### 20.3 Conflict de-escalation / ROE **[T/S]**
-
-- **SHOULD** de-escalate before force; climb Prep 16 continuum only as needed.
-- **MUST** log force use; medical standby; no minors in force roles.
-- **MUST NOT** invent field weapons/cyber doctrine.
-- If other group breaches seal / attacks LS → Pattern A; life-threat procedures (Crisis 2) + security (Crisis 8).
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L498 | applies: Crisis 20 | skip: 0 -->
+<a id="203-conflict-de-escalation--roe-ts"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l498"></a>
-
-###### 20.4 Joint life-support emergency cooperation gates **[S]**
-
-- **MAY** cooperate on LS emergencies under quarantine discipline — pre-agreed gate from Prep 25 / fission charter.
-- Cooperation ≠ free mixing; shared work in buffer/module with PPE/decon.
-- Clearance authority can abort cooperation and reseal.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L504 | applies: Crisis 20 | skip: 0 -->
+<a id="204-joint-life-support-emergency-cooperation-gates-s"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l504"></a>
-
-###### 20.5 Archive all contacts **[T]**
-
-- **MUST** archive all contacts as mandatory history (who/when/channel/outcome/trade/force/deviations).
-- Dual paper + offline digital if possible (Crisis 26 pointer).
-- Public facts without doxxing clinical detail (P0-14).
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L510 | applies: Crisis 20 | skip: 0 -->
+<a id="205-archive-all-contacts-t"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l510"></a>
-
-###### MUST / SHOULD / MAY stubs (Crisis 20)
-
-- **MUST** follow Prep 25 templates; record deviations.
-- **MUST** archive all contacts as mandatory history.
-- **MUST** keep sealed defaults + extreme caution on external media.
-- **SHOULD** de-escalate before force.
-- **MAY** cooperate on LS emergencies under quarantine discipline.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L518 | applies: Crisis 20 | skip: 0 -->
+<a id="must--should--may-stubs-crisis-20"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l518"></a>
-
-###### Analog strength + durable sources
-
-- **PARTIAL** — Expedition encounters; quarantine law process; intentional-community border practice.
-- WHO IHR principles; Prep 16/25; Phase 0 hard topic (outsiders).
-- **SPECULATIVE** — No closed multi-habitat ICE analog at scale.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L524 | applies: Crisis 20 | skip: 0 -->
+<a id="analog-strength--durable-sources"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l524"></a>
-
-###### Diagram TODOs
-
-- [ ] Contact progression ladder (execution card).
-- [ ] Trade-under-quarantine card.
-- [ ] Cooperation gate / abort card.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L530 | applies: Crisis 20 | skip: 0 -->
+<a id="diagram-todos"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l530"></a>
-
-###### Research Appendix hooks
-
-- Contested first-contact ethics; long-term militarization risk at borders (**SPECULATIVE** — security pack).
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L534 | applies: Crisis 20 | skip: 0 -->
+<a id="research-appendix-hooks"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l534"></a>
-
-###### Uncertainty / flags
-
-- Multi-habitat contact unproven — **SPECULATIVE**.
-- Fear-driven deviation from templates — mitigate with drills/tabletops.
-<!-- /src -->
-
-<!-- src: phase2-contact-quarantine-fission-jot-notes.md L539 | applies: Crisis 20 | skip: 0 -->
+<a id="uncertainty--flags"></a>
 <a id="src-phase2-contact-quarantine-fission-jot-notes-l539"></a>
+<a id="phase-1--phase-2-cross-links"></a>
 
-###### Phase 1 / Phase 2 cross-links
+Copied blocks are not repeated in this chapter. Read the log each block came from. This chapter keeps one key-rules list.
 
-- Prep 25; Prep 16 / Crisis 8–9; Crisis 19 if contact becomes intake; Crisis 21 daughter rules; Crisis 0 listen-only continuity.
-
----
-<!-- /src -->
+- [phase2-contact-quarantine-fission-jot-notes.md](../06-project-log/research-log/phase2-contact-quarantine-fission-jot-notes.md)
 
 ## See also — research filed elsewhere that also applies here
 

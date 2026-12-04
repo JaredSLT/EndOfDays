@@ -29,7 +29,7 @@
 - [Sections](crisis-04-accounting-for-people-search-missing.md#sections)
 - [Current defaults (Key rules)](crisis-04-accounting-for-people-search-missing.md#current-defaults-key-rules)
 - [Outline notes](crisis-04-accounting-for-people-search-missing.md#outline-notes)
-- [Research jot notes](crisis-04-accounting-for-people-search-missing.md#research-jot-notes)
+- [Source logs](crisis-04-accounting-for-people-search-missing.md#research-jot-notes)
 - [See also — research filed elsewhere that also applies here](crisis-04-accounting-for-people-search-missing.md#see-also--research-filed-elsewhere-that-also-applies-here)
 - [Open gaps and tiebreaks](crisis-04-accounting-for-people-search-missing.md#open-gaps-and-tiebreaks)
 - [Sources cited](crisis-04-accounting-for-people-search-missing.md#sources-cited)
@@ -74,6 +74,38 @@
 - Identification uses at least two independent factors. Photo and written descriptors are required. Dental records or fingerprints cannot be the only key. A missing person stays missing until a body is identified or a recorded review declares death. No day count declares death (P0-22a; GO-51, GO-52) (**gap-outcome ER 2026-10-09**, [`research/phase5-gap-outcomes.md`](../06-project-log/research-log/phase5-gap-outcomes.md)).
   - ↳ *register:* [P0-22a](../04-decisions/register.md#p0-22a) · *strength:* not labelled in outline
 
+
+<!-- src: phase2-remainder-jot-notes.md L630 | applies: Crisis 4 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l630"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L634 | applies: Crisis 4 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l634"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L642 | applies: Crisis 4 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l642"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L649 | applies: Crisis 4 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l649"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L655 | applies: Crisis 4 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l655"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L661 | applies: Crisis 4 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l661"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L665 | applies: Crisis 4 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l665"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L670 | applies: Crisis 4 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l670"></a>
+<!-- /src -->
+<!-- src: phase5-near-ready-push.md L49 | applies: Crisis 4 | skip: 0 -->
+<a id="src-phase5-near-ready-push-l49"></a>
+<!-- /src -->
+<!-- src: emergencies-C-framework-human-2026-10-09-human-cases.md L132 | applies: Crisis 14; Crisis 4 | skip: 0 -->
+<a id="src-ec-5-5"></a>
+<!-- /src -->
+
 ## Outline notes
 
 **Analog strength:** *P5 2026-10-09:* NIMS / vessel-muster rules = precedent; accountability = MISSION TIEBREAK (no outcome study found; EB-22 notes ICS evidence is scant). *Gap-outcomes 2026-10-09:* + GO-06, GO-07, GO-08, GO-51, GO-52.
@@ -82,123 +114,39 @@
 **Research Appendix hooks:** Search under hazardous atmosphere case notes.
 **Uncertainty:** Unfinished habitats complicate maps — use local annex blanks.
 
-## Research jot notes
+## Source logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
-
-### From [`phase2-remainder-jot-notes.md`](../06-project-log/research-log/phase2-remainder-jot-notes.md)
-
-<!-- src: phase2-remainder-jot-notes.md L630 | applies: Crisis 4 | skip: 0 -->
+<a id="research-jot-notes"></a>
+<a id="from-phase2-remainder-jot-notesmd06-project-logresearch-logphase2-remainder-jot-notesmd"></a>
 <a id="src-phase2-remainder-jot-notes-l630"></a>
-
-#### Crisis 4 — Accounting for people; search; missing
-
-**Purpose one-liner.** Know who is alive, injured, missing; control search without careless seal breaks.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L634 | applies: Crisis 4 | skip: 0 -->
+<a id="crisis-4--accounting-for-people-search-missing"></a>
 <a id="src-phase2-remainder-jot-notes-l634"></a>
-
-###### Bullet jot notes
-
-- **4.1 Accountability roster [E/T]** — person ID from Prep 20; ICS/vessel muster analog (**STRONG**); status tags: present / injured / missing / deceased-pending-ID / off-habitat (quarantine module).
-- **4.2 Search under seal discipline [T]** — search grid from local annex map; **SHOULD** avoid secondary seal breaches; atmosphere/toxic abort overrides search aggressiveness (Crisis 2).
-- **4.3 Missing-person escalation [T]** — time triggers local; notify CMD; security interface if foul play suspected (Crisis 8–9) without rumor justice.
-- **4.4 Interface medical triage & death ID [T]** — living injured → Crisis 5; dead → Crisis 11 WHO ID-first; update CRVS (Prep 20 / Crisis 26).
-- Day-one step 2 (account) research already in day-one pack — this chapter expands search/missing depth; **do not reprint** tear sheet.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L642 | applies: Crisis 4 | skip: 0 -->
+<a id="bullet-jot-notes"></a>
 <a id="src-phase2-remainder-jot-notes-l642"></a>
-
-###### MUST / SHOULD / MAY stubs
-
-- **MUST** account for all persons after life-threat stop.
-- **MUST** update CRVS/accountability logs.
-- **SHOULD** control search to avoid secondary seal breaches.
-- **MAY** pause search for atmosphere/fire abort; resume with logged justification.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L649 | applies: Crisis 4 | skip: 0 -->
+<a id="must--should--may-stubs"></a>
 <a id="src-phase2-remainder-jot-notes-l649"></a>
-
-###### Analog strength + source families
-
-- **STRONG** — ICS accountability; vessel muster.
-- Sources: ICS/military muster practice; WHO CRVS.
-- Unfinished maps = local annex blanks (**PARTIAL**).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L655 | applies: Crisis 4 | skip: 0 -->
+<a id="analog-strength--source-families"></a>
 <a id="src-phase2-remainder-jot-notes-l655"></a>
-
-###### Diagram TODOs
-
-- [ ] Muster card (person ID + status)
-- [ ] Search grid blank (generic)
-- [ ] Escalation ladder
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L661 | applies: Crisis 4 | skip: 0 -->
+<a id="diagram-todos"></a>
 <a id="src-phase2-remainder-jot-notes-l661"></a>
-
-###### Research Appendix hooks
-
-- III.1 search under hazardous atmosphere case notes (when sourced).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L665 | applies: Crisis 4 | skip: 0 -->
+<a id="research-appendix-hooks"></a>
 <a id="src-phase2-remainder-jot-notes-l665"></a>
-
-###### Uncertainty / flags
-
-- Unfinished habitats complicate maps — annex blanks.
-- Foul-play vs accident = evidence discipline (Crisis 8/26), not spectacle.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L670 | applies: Crisis 4 | skip: 0 -->
+<a id="uncertainty--flags"></a>
 <a id="src-phase2-remainder-jot-notes-l670"></a>
-
-###### Phase 1 / Phase 2 cross-links
-
-- Day-one account step: [`phase1-day-one-tear-sheet.md`](../05-tools-templates/day-one-tear-sheet.md) + [`phase2-dayone-governance-jot-notes.md`](../06-project-log/research-log/phase2-dayone-governance-jot-notes.md) Crisis 0
-- Death ID: [`phase2-medical-mh-jot-notes.md`](../06-project-log/research-log/phase2-medical-mh-jot-notes.md) Crisis 11
-- Person ID: Prep 20 (this pack)
-- Security: [`phase2-security-force-jot-notes.md`](../06-project-log/research-log/phase2-security-force-jot-notes.md) Crisis 8–9
-- LS abort: [`phase2-life-support-jot-notes.md`](../06-project-log/research-log/phase2-life-support-jot-notes.md) Crisis 2–3
-
----
-<!-- /src -->
-
-### From [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md)
-
-<!-- src: phase5-near-ready-push.md L49 | applies: Crisis 4 | skip: 0 -->
+<a id="phase-1--phase-2-cross-links"></a>
+<a id="from-phase5-near-ready-pushmd06-project-logresearch-logphase5-near-ready-pushmd"></a>
 <a id="src-phase5-near-ready-push-l49"></a>
-
-###### 2.5 Search (Crisis 4)
-
-- **NR-07** Macintyre 2006 (34 earthquakes, 48 medical articles + media reports): "Twenty-five medical articles report multiple rescues that occurred after two days (48 hours)"; "the longest reliably reported survival is 14 days"; "The average maximum times reported from these 18 earthquakes was 6.8 days". → no stop at 48 h; survival windows run to days (Crisis 4) — PARTIAL (case reports, earthquake rubble).
-<!-- /src -->
-
-### Emergency response — emergencies research (P0-32)
-
-#### From [`emergencies-C-framework-human-2026-10-09-human-cases.md`](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09-human-cases.md)
-
-<!-- src: emergencies-C-framework-human-2026-10-09-human-cases.md L132 | applies: Crisis 14; Crisis 4 | skip: 0 -->
+<a id="25-search-crisis-4"></a>
+<a id="emergency-response--emergencies-research-p0-32"></a>
+<a id="from-emergencies-c-framework-human-2026-10-09-human-casesmd06-project-logresearch-logemergencies-c-framework-human-2026-10-09-human-casesmd"></a>
 <a id="src-ec-5-5"></a>
+<a id="55-mass-panic--myth-vs-evidence"></a>
 
-##### 5.5 Mass panic — myth vs evidence
-- Quarantelli (EC-39): "panic flight is very rare"; panic is "statistically quite rare, usually involve only a handful of persons, and are of short duration"; "prosocial rather than antisocial behavior predominates even in such contexts" — **STRONG** (decades of field studies; review).
-- Drury et al. (EC-40): "shared identity in an emergency crowd enhances expressions of solidarity and reduces 'panic' behaviour" — PARTIAL (survivor interviews).
-- NIST WTC (EC-41): "In WTC 1, the median time to initiate evacuation was 3 minutes for occupants from the ground floor to floor 76, and 5 minutes for occupants near the impact region"; survivor: "seemed calm, and walked at a steady pace, no sense of panic." — STRONG (large survivor sample).
-- Freezing / delay (EC-33) and waiting in a failing refuge (EC-11) are the real killers.
+Copied blocks are not repeated in this chapter. Read the log each block came from. This chapter keeps one key-rules list.
 
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| C-HO-20 | **MUST NOT** withhold information *to prevent panic*; give facts, the danger, the action and the next update time | EC-39, EC-40, EC-41 | STRONG |
-| C-HO-21 | **MUST** plan and drill for **delay and freezing**: specific orders (e.g. *Go to refuge B now, close doors*), named helpers for children, elders and injured | EC-41, EC-33, EC-11 | PARTIAL |
-| C-HO-22 | **SHOULD** build shared identity (all-hands drills, shared tasks) because it increases mutual help in emergencies | EC-40 | PARTIAL |
-<!-- /src -->
+- [phase2-remainder-jot-notes.md](../06-project-log/research-log/phase2-remainder-jot-notes.md)
+- [phase5-near-ready-push.md](../06-project-log/research-log/phase5-near-ready-push.md)
+- [emergencies-C-framework-human-2026-10-09-human-cases.md](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09-human-cases.md)
 
 ## See also — research filed elsewhere that also applies here
 

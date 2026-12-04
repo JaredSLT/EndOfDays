@@ -68,7 +68,7 @@
 - [Sections](crisis-25-standing-orders-library.md#sections)
 - [Current defaults (Key rules)](crisis-25-standing-orders-library.md#current-defaults-key-rules)
 - [Outline notes](crisis-25-standing-orders-library.md#outline-notes)
-- [Research jot notes](crisis-25-standing-orders-library.md#research-jot-notes)
+- [Source logs](crisis-25-standing-orders-library.md#research-jot-notes)
 - [From phase2-remainder-jot-notes.md(../../06-project-log/research-log/phase2-remainder-jot-notes.md)](crisis-25-standing-orders-library.md#from-phase2-remainder-jot-notesmd06-project-logresearch-logphase2-remainder-jot-notesmd)
 - [Emergency response — emergencies research (P0-32)](crisis-25-standing-orders-library.md#emergency-response--emergencies-research-p0-32)
 - [Prevention & drills — emergencies research (P0-32)](crisis-25-standing-orders-library.md#prevention--drills--emergencies-research-p0-32)
@@ -153,6 +153,41 @@
 - SHOULD model check-in cards on ICS Form 211 fields (TH-01; PARTIAL — no card-usability study found) (**ER 2026-10-09**, [`research/phase4-gapfill-thin-chapters.md`](../06-project-log/research-log/phase4-gapfill-thin-chapters.md) §1). *Basis 2026-10-09:* MISSION TIEBREAK (SPECULATIVE); ICS forms = precedent.
   - ↳ *register:* none cited · *strength:* MISSION TIEBREAK; PARTIAL, SPECULATIVE
 
+
+<!-- src: phase2-remainder-jot-notes.md L932 | applies: Crisis 25 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l932"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L936 | applies: Crisis 25 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l936"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L946 | applies: Crisis 25 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l946"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L966 | applies: Crisis 25 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l966"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L973 | applies: Crisis 25 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l973"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L978 | applies: Crisis 25 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l978"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L984 | applies: Crisis 25 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l984"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L988 | applies: Crisis 25 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l988"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L992 | applies: Crisis 25 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l992"></a>
+<!-- /src -->
+<!-- src: emergencies-C-framework-human-2026-10-09.md L344 | applies: Crisis 0; Crisis 25 | skip: 0 -->
+<a id="src-ec-4"></a>
+<!-- /src -->
+<!-- src: emergencies-C-framework-human-2026-10-09.md L199 | applies: Crisis 25; Prep 22 | skip: 0 -->
+<a id="src-ec-3-5"></a>
+<!-- /src -->
+
 ## Outline notes
 
 **Analog strength:** PARTIAL: ICS standard forms (TH-01, Form 211) + vessel emergency/drill sources DR-02, DR-03; usability-under-panic evidence still absent (G1 closed 2026-10-09).
@@ -161,214 +196,41 @@
 **Research Appendix hooks:** Usability under panic studies (if sourced later — do not invent).
 **Uncertainty:** Card overload risk — keep set minimal.
 
-## Research jot notes
+## Source logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
-
-### From [`phase2-remainder-jot-notes.md`](../06-project-log/research-log/phase2-remainder-jot-notes.md)
-
-<!-- src: phase2-remainder-jot-notes.md L932 | applies: Crisis 25 | skip: 0 -->
+<a id="research-jot-notes"></a>
+<a id="from-phase2-remainder-jot-notesmd06-project-logresearch-logphase2-remainder-jot-notesmd"></a>
 <a id="src-phase2-remainder-jot-notes-l932"></a>
-
-#### Crisis 25 — Standing orders library (tear-out procedures)
-
-**Purpose one-liner.** Collect one-page standing orders for rapid use under stress.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L936 | applies: Crisis 25 | skip: 0 -->
+<a id="crisis-25--standing-orders-library-tear-out-procedures"></a>
 <a id="src-phase2-remainder-jot-notes-l936"></a>
-
-###### Bullet jot notes
-
-- **25.1 Index of tear-outs [E]** — wall poster + cache contents list; map each card → Crisis chapter MUST set.
-- **25.2 Life-threat cards [E/T]** — fire / atm / pressure / toxics / structural (Crisis 2); day-one tear sheet is **card zero** → [`05-tools-templates/day-one-tear-sheet.md`](../05-tools-templates/day-one-tear-sheet.md). The crisis volume's own card is the operator copy.
-- **25.3 LS casualty cards [T]** — air/water/power/thermal abort (Crisis 3 / LS pack).
-- **25.4 Medical / quarantine / force cards [T/S]** — triage gates; quarantine hold; ROE continuum **response** stubs (not attack how-tos); fitness-for-duty removal; Quiet Hours override PA script.
-- **25.5 Print & cache rules [T]** — consistent MUST/SHOULD/MAY language; version-stamp; pack with MIL-PRF-121 class barriers (Prep 21) *(+ MIL-PRF-131-class vapour barrier, MIL-D-3464 desiccant, humidity indicator for dry caches — P0-4 ER 2026-10-09)*; working copies refreshable.
-- **MAY** translate cards first among all materials.
-- **Card overload risk** — keep set minimal; index beats thick binder under panic.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L946 | applies: Crisis 25 | skip: 0 -->
+<a id="bullet-jot-notes"></a>
 <a id="src-phase2-remainder-jot-notes-l946"></a>
-
-###### Suggested minimal card set (jot index — not full card text)
-
-These IDs collide with section 25.6. The life-threat card in section 25.6 wins: fire C02, air C03, leak C04, bleed C10, count C23. Rows below use unused labels. No force-continuum card.
-
-| Card ID | Title stub | Owner jot |
-|---|---|---|
-| C0 | Day-one priority order | Phase 1 tear sheet |
-| C12 | Muster / missing escalation (was C4; C04 is the leak card) | This pack Crisis 4 |
-| C25 | Triage / when-not-to-operate gates (was C5) | Medical pack |
-| C26 | Quarantine hold / entry (was C6) | Contact pack |
-| C27 | MH critical incident peers (was C10; C10 is bleeding) | Medical pack |
-| C28 | Death ID-first (was C11) | Medical pack |
-| C29 | Quiet Hours override PA (was C16) | Phase 1 quiet-hours |
-| C30 | Fitness-for-duty removal (was C17) | Phase 1 intoxicants |
-| C31 | Entry module hold (was C19) | Contact pack |
-| C32 | Fission STOP / redundancy (was C21) | Phase 1 fission charter |
-| C33 | Field-order expiry (was C23; C23 is the count card) | Governance pack |
-| C34 | Reopen abort / reseal (was C24) | Contact pack |
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L966 | applies: Crisis 25 | skip: 0 -->
+<a id="suggested-minimal-card-set-jot-index--not-full-card-text"></a>
 <a id="src-phase2-remainder-jot-notes-l966"></a>
-
-###### MUST / SHOULD / MAY stubs
-
-- **MUST** keep tear-outs consistent with MUST/SHOULD/MAY language.
-- **MUST** cache tear-outs with handbook waterproof packs.
-- **SHOULD** version-stamp every card.
-- **MAY** translate cards first among all materials.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L973 | applies: Crisis 25 | skip: 0 -->
+<a id="must--should--may-stubs"></a>
 <a id="src-phase2-remainder-jot-notes-l973"></a>
-
-###### Analog strength + source families
-
-- **STRONG** — military/ICS quick-reference cards; vessel emergency cards.
-- Sources: cross-cutting Crisis chapters; MIL-PRF-121 packing (+ MIL-PRF-131 / MIL-D-3464, 2026-10-09).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L978 | applies: Crisis 25 | skip: 0 -->
+<a id="analog-strength--source-families"></a>
 <a id="src-phase2-remainder-jot-notes-l978"></a>
-
-###### Diagram TODOs
-
-- [ ] Card template (header: ID / version / Earth date / MUST strip)
-- [ ] Index wall poster
-- [ ] Cache packing for cards
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L984 | applies: Crisis 25 | skip: 0 -->
+<a id="diagram-todos"></a>
 <a id="src-phase2-remainder-jot-notes-l984"></a>
-
-###### Research Appendix hooks
-
-- III.1 usability-under-panic studies **if sourced later — do not invent**.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L988 | applies: Crisis 25 | skip: 0 -->
+<a id="research-appendix-hooks"></a>
 <a id="src-phase2-remainder-jot-notes-l988"></a>
-
-###### Uncertainty / flags
-
-- Card overload risk — keep set minimal.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L992 | applies: Crisis 25 | skip: 0 -->
+<a id="uncertainty--flags"></a>
 <a id="src-phase2-remainder-jot-notes-l992"></a>
-
-###### Phase 1 / Phase 2 cross-links
-
-- Tear sheet / quiet-hours / intoxicants / fission Phase 1 files (pointers).
-- All Phase 2 packs as card content owners.
-- Prep 21 caches (this pack).
-
----
-<!-- /src -->
-
-### Emergency response — emergencies research (P0-32)
-
-#### From [`emergencies-C-framework-human-2026-10-09.md`](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09.md)
-
-<!-- src: emergencies-C-framework-human-2026-10-09.md L344 | applies: Crisis 0; Crisis 25 | skip: 0 -->
+<a id="phase-1--phase-2-cross-links"></a>
+<a id="emergency-response--emergencies-research-p0-32"></a>
+<a id="from-emergencies-c-framework-human-2026-10-09md06-project-logresearch-logemergencies-c-framework-human-2026-10-09md"></a>
 <a id="src-ec-4"></a>
-
-##### 4. Universal emergency card (jot form; one page; for Crisis 25 tear-out and Crisis 0 margin)
-
-> **Design rule:** short enough to finish inside the fastest emergency (C-DP-23); 3 memory items for everyone; the rest read aloud by one person (GO-04).
-
-```
-UNIVERSAL EMERGENCY CARD  v0.1 (jot)                     [E] everyone
-
-MEMORY ITEMS (no card needed)
- 1. SHOUT + ALARM     "FIRE / AIR / LEAK / HELP — <place>" ; hit alarm
- 2. GET TO SAFETY     nearest refuge, away from the hazard;
-                      CLOSE DOORS BEHIND YOU;
-                      never close a door between you and your refuge/exit
- 3. BE COUNTED        report to the refuge roll-caller; do not leave unlogged
-
-READ-DO (one person reads aloud, others answer "done")
- 4. LEAD?             senior qualified person present = lead (succession list);
-                      lead silent/unreachable 5 min -> next on list takes over
- 5. WHAT + HOW LONG?  what is failing; reserve time for each (min/h)
- 6. SHORTEST CLOCK    Breath by the shortest reserve (pressure, smoke and fire, toxic gas;
-   FIRST              a growing fire before a steady leak of equal reserve),
-                      then slow loss of oxygen or rise of CO2, then heat and cold,
-                      then water, then food.
-                      Power is ranked by what it stops.
-                      Bleeding and violence are first-minute acts beside breath-fast.
- 7. BUY TIME          isolate zone (doors, fans, power, feeds from OUTSIDE);
-                      lifeboat power-down if needed
- 8. LEAVE IF          refuge abandonment criteria met -> 2nd refuge
- 9. TELL              facts only; next update time; who is doing what
-10. LOG               time-stamped decisions + status board
-11. AFTER             first aid -> hotwash (no compulsory debrief) -> fix -> card update
-```
-
-**Evidence per step**
-| Step | Why (evidence) | Label |
-|---|---|---|
-| 1 Shout + alarm | ISS common response starts "Warn everyone" (EC-23); people delay (WTC median 3–5 min, EC-41) and freeze (EC-33) without a clear cue | PARTIAL |
-| 2 Get to safety, close doors | ISS "Get to a safe haven" (EC-23); closed doors keep rooms survivable (EC-37, EC-38); never trap yourself behind a hatch (EC-24); Piper refuge lesson (EC-11) | STRONG (doors) / PARTIAL |
-| 3 Be counted | ISS "Is everyone accounted for?" (EC-23); counting failures rise in emergencies (GO-06 surgical-count analog, as used in Crisis 4) | PARTIAL |
-| 4 Lead + succession | ISS "Who is doing what?" (EC-23); Piper: "At no stage was there 3 [sic] systematic attempt to lead men" (EC-11); emergent leadership helps (EB-24); succession timer = tiebreak | PARTIAL / MISSION TIEBREAK |
-| 5 What + how long | ISS TRes is "The most important piece of information" in a depress response (EC-24) | PARTIAL |
-| 6 Shortest clock first | §3.9 time-to-death table | STRONG (tiers) |
-| 7 Buy time | Apollo 13 power-down improved consumables "greatly" (EC-12); Mir hatch lesson (EC-19) | PARTIAL |
-| 8 Leave if | Piper: staying "meant certain death"; survivors left on their own initiative (EC-11) | PARTIAL |
-| 9 Tell | Panic rare; prosocial behaviour predominates (EC-39, EC-40); facts reduce delay (EC-41) | PARTIAL |
-| 10 Log | Apollo 1 lost data made later timing "impossible" (EC-14); Crisis 26 | PARTIAL |
-| 11 After | Hotwash = AAR evidence (TD-19, TD-20); compulsory debriefing not supported (GO-15, GO-16); PFA principles (EC-55) | STRONG (AAR) / PARTIAL |
-
-**Card defaults**
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| C-UC-1 | **MUST** post the universal card at every refuge, every compartment exit and every control point; teach memory items 1–3 to everyone from school age | §4 table | PARTIAL |
-| C-UC-2 | **MUST** keep the card to one side of one sheet; any hazard-specific card starts with the same three memory items | EC-30, EC-29 | PARTIAL |
-| C-UC-3 | **MUST** time the card in the monthly drill; target: memory items 1–3 complete for the whole population within the posted refuge time | EC-30 | MISSION TIEBREAK |
-
-*(Defaults roll-up, placement, bibliography, gaps and quote check: [Part 3](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09-sources.md).)*
-<!-- /src -->
-
-### Prevention & drills — emergencies research (P0-32)
-
-#### From [`emergencies-C-framework-human-2026-10-09.md`](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09.md)
-
-<!-- src: emergencies-C-framework-human-2026-10-09.md L199 | applies: Crisis 25; Prep 22 | skip: 0 -->
+<a id="4-universal-emergency-card-jot-form-one-page-for-crisis-25-tear-out-and-crisis-0-margin"></a>
+<a id="prevention--drills--emergencies-research-p0-32"></a>
 <a id="src-ec-3-5"></a>
+<a id="35-emergency-checklists-and-quick-reference-cards"></a>
+<a id="governance-card-p0-34-2026-10-29"></a>
 
-##### 3.5 Emergency checklists and quick-reference cards
-- Already in the wiki: read-do checklists cut missed steps 23% → 6% (GO-04); Crisis 0 rule 0b.
-- Stress narrows attention: "When experiencing stress, human attention narrows—a phenomenon referred to as tunneling"; "under stress a pilot may focus on a single cockpit indicator and not notice other indications" (EC-29).
-- "Many non-normal situations involve a single, well-isolated malfunction. However, even these situations often go beyond the scope of published procedures and checklists" (EC-29).
-- US Airways 1549 (EC-30): "The ENG DUAL FAILURE checklist that US Airways procedures required pilots to use was long and complicated and not designed for a low-altitude emergency"; "the pilots only completed the first nine of fifteen steps from Part 1, and none of Parts 2 and 3 of the checklist." Its ditching guidance "was not consistent with a separate, stand-alone ditching checklist".
-- Apollo 1 (EC-14): "No procedures for this type of emergency had been established either for the crew or for the spacecraft pad work team."
+Copied blocks are not repeated in this chapter. Read the log each block came from. This chapter keeps one key-rules list.
 
-**Defaults**
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| C-DP-23 | **MUST** write each emergency card for the **shortest** time the emergency allows; put the life-saving steps first; split long procedures into *first minute* and *after stable* | EC-30, EC-29 | PARTIAL |
-| C-DP-24 | **MUST** keep ≤3 memory items for everyone [E] (§4 card); everything else is read-do | EC-29; GO-04 | PARTIAL |
-| C-DP-25 | **MUST** keep one source per procedure; when two cards cover the same event they must say the same thing (version stamp) | EC-30 | PARTIAL |
-| C-DP-26 | **MUST** time every card in drills; a card that cannot be finished inside its emergency's reserve time is rewritten | EC-30 | PARTIAL ; MISSION TIEBREAK (method) |
-| C-DP-27 | **MUST** write a card for every hazardous test or unusual operation before it starts, including how people get out and who stands by | EC-14 | PARTIAL (case) |
-| C-DP-28 | **SHOULD** end every card with *if this card does not fit: protect breath, buy time, gather, re-assess* | EC-29 | SPECULATIVE |
-<!-- /src -->
-
-### Governance card (P0-34, 2026-10-29)
-
-Four lines on one card. The full sheet is [governance-charter-template.md](../05-tools-templates/governance-charter-template.md).
-
-| Line | Write |
-|---|---|
-| Pattern in force | |
-| Who has the lead | |
-| Field-order expiry (Earth date and time) | |
-| Who hears a dispute | |
+- [phase2-remainder-jot-notes.md](../06-project-log/research-log/phase2-remainder-jot-notes.md)
+- [emergencies-C-framework-human-2026-10-09.md](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09.md)
 
 ## 25.6 Sole-source act cards [E]
 

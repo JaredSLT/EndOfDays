@@ -34,6 +34,35 @@
 - Enforcement is an emergency exception announced with hazard, start, expected end, and authority; it is not a punishment.
   - ↳ *register:* none cited · *strength:* mission rule, ungraded
 
+
+<!-- src: phase2-remainder-jot-notes.md L782 | applies: Crisis 16 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l782"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L786 | applies: Crisis 16 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l786"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L790 | applies: Crisis 16 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l790"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L799 | applies: Crisis 16 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l799"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L807 | applies: Crisis 16 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l807"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L812 | applies: Crisis 16 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l812"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L816 | applies: Crisis 16 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l816"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L820 | applies: Crisis 16 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l820"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L824 | applies: Crisis 16 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l824"></a>
+<!-- /src -->
+
 ## Outline notes
 
 **Analog strength:** STRONG (USN 24 h watch; NPS Crew Endurance; submarine lighting studies).
@@ -42,98 +71,32 @@
 **Research Appendix hooks:** Lighting intervention evidence tables.
 **Uncertainty:** Shared vs personalized lighting zones engineering tradeoff (**PARTIAL**).
 
-## Research jot notes
+## Source logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
-
-### From [`phase2-remainder-jot-notes.md`](../06-project-log/research-log/phase2-remainder-jot-notes.md)
-
-<!-- src: phase2-remainder-jot-notes.md L782 | applies: Crisis 16 | skip: 0 -->
+<a id="research-jot-notes"></a>
+<a id="from-phase2-remainder-jot-notesmd06-project-logresearch-logphase2-remainder-jot-notesmd"></a>
 <a id="src-phase2-remainder-jot-notes-l782"></a>
-
-#### Crisis 16 — Circadian & quiet-hours enforcement when degraded
-
-**Purpose one-liner.** Keep Earth 24 h and Quiet Hours alive when power/lighting degrade.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L786 | applies: Crisis 16 | skip: 0 -->
+<a id="crisis-16--circadian--quiet-hours-enforcement-when-degraded"></a>
 <a id="src-phase2-remainder-jot-notes-l786"></a>
-
-###### POINTER — do not rewrite Phase 1 quiet-hours / lighting
-
-**Authoritative setpoints, schedules, and degrade-tier lighting live in** [`phase1-quiet-hours-lighting-schedule.md`](../05-tools-templates/quiet-hours-lighting-schedule.md). Prep 11 LS pack already points there.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L790 | applies: Crisis 16 | skip: 0 -->
+<a id="pointer--do-not-rewrite-phase-1-quiet-hours--lighting"></a>
 <a id="src-phase2-remainder-jot-notes-l790"></a>
-
-###### Bullet jot notes (Crisis enforcement framing only)
-
-- **16.1 Clock discipline under casualty [E]** — Earth calendar + 24 h **MUST** continue even if lighting fails (mechanical clocks / logged watch).
-- **16.2 Degraded lighting protocols [T]** — execute Phase 1 degrade tiers; preserve dim/warm pre-sleep on mid-tier power **SHOULD**.
-- **16.3 Quiet Hours 23:00–07:00 [E/T]** — **MUST** keep with loud-and-clear emergency exceptions only.
-- **16.4 Maintenance scheduling [T]** — noisy work outside Quiet Hours when possible.
-- **16.5 Emergency override announcement standard [E]** — PA script: hazard · exception start · expected end · authority ID; log in Crisis 26.
-- Watchbill circadian protection already in Crisis 1 jot — cross-link, don’t duplicate.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L799 | applies: Crisis 16 | skip: 0 -->
+<a id="bullet-jot-notes-crisis-enforcement-framing-only"></a>
 <a id="src-phase2-remainder-jot-notes-l799"></a>
-
-###### MUST / SHOULD / MAY stubs
-
-- **MUST** enforce Earth 24 h calendar/clock.
-- **MUST** keep Quiet Hours 23:00–07:00 with loud-and-clear emergency exceptions.
-- **SHOULD** schedule noisy maintenance outside Quiet Hours when possible.
-- **SHOULD** preserve dim/warm pre-sleep lighting even on mid-tier power.
-- **MAY** use red/night-safe only in berths during Quiet Hours.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L807 | applies: Crisis 16 | skip: 0 -->
+<a id="must--should--may-stubs"></a>
 <a id="src-phase2-remainder-jot-notes-l807"></a>
-
-###### Analog strength + source families
-
-- **STRONG** — USN 24 h watch; NPS Crew Endurance; submarine lighting studies; WHO night noise family.
-- Shared vs personalized lighting zones = engineering tradeoff (**PARTIAL**).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L812 | applies: Crisis 16 | skip: 0 -->
+<a id="analog-strength--source-families"></a>
 <a id="src-phase2-remainder-jot-notes-l812"></a>
-
-###### Diagram TODOs
-
-- Phase 1 already plans degraded schedule / door card / override PA — version-stamp into Crisis 25.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L816 | applies: Crisis 16 | skip: 0 -->
+<a id="diagram-todos"></a>
 <a id="src-phase2-remainder-jot-notes-l816"></a>
-
-###### Research Appendix hooks
-
-- III.1 lighting intervention evidence tables.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L820 | applies: Crisis 16 | skip: 0 -->
+<a id="research-appendix-hooks"></a>
 <a id="src-phase2-remainder-jot-notes-l820"></a>
-
-###### Uncertainty / flags
-
-- Shared vs personalized lighting zones (**PARTIAL**).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L824 | applies: Crisis 16 | skip: 0 -->
+<a id="uncertainty--flags"></a>
 <a id="src-phase2-remainder-jot-notes-l824"></a>
+<a id="phase-1--phase-2-cross-links"></a>
 
-###### Phase 1 / Phase 2 cross-links
+Copied blocks are not repeated in this chapter. Read the log each block came from. This chapter keeps one key-rules list.
 
-- **Primary:** [`phase1-quiet-hours-lighting-schedule.md`](../05-tools-templates/quiet-hours-lighting-schedule.md)
-- Prep 11 pointer: [`phase2-life-support-jot-notes.md`](../06-project-log/research-log/phase2-life-support-jot-notes.md)
-- Crisis 1 watches: [`phase2-dayone-governance-jot-notes.md`](../06-project-log/research-log/phase2-dayone-governance-jot-notes.md)
-- Power degrade: LS pack Prep 6
-
----
-<!-- /src -->
+- [phase2-remainder-jot-notes.md](../06-project-log/research-log/phase2-remainder-jot-notes.md)
 
 ## See also — research filed elsewhere that also applies here
 

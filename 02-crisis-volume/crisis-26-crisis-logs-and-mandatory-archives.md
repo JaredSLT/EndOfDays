@@ -37,6 +37,35 @@
 - **MUST** keep paper copies of all emergency cards, the population roster, the medical list and life-support setpoints at each refuge and command point, refreshed monthly, on pre-printed downtime forms (C-HO-27, C-HO-30; EC-50, EC-51 — PARTIAL) (**P0-32 2026-10-09**, [`research/emergencies-C-framework-human-2026-10-09-human-cases.md`](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09-human-cases.md#src-ec-5-7)).
   - ↳ *register:* [P0-32](../04-decisions/register.md#p0-32) · *strength:* PARTIAL
 
+
+<!-- src: phase2-remainder-jot-notes.md L1000 | applies: Crisis 26 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l1000"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L1004 | applies: Crisis 26 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l1004"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L1013 | applies: Crisis 26 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l1013"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L1021 | applies: Crisis 26 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l1021"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L1027 | applies: Crisis 26 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l1027"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L1033 | applies: Crisis 26 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l1033"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L1038 | applies: Crisis 26 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l1038"></a>
+<!-- /src -->
+<!-- src: phase2-remainder-jot-notes.md L1042 | applies: Crisis 26 | skip: 0 -->
+<a id="src-phase2-remainder-jot-notes-l1042"></a>
+<!-- /src -->
+<!-- src: emergencies-C-framework-human-2026-10-09-human-cases.md L166 | applies: Crisis 26; Crisis 14 | skip: 0 -->
+<a id="src-ec-5-7"></a>
+<!-- /src -->
+
 ## Outline notes
 
 **Analog strength:** STRONG (CRVS + military/ship logging culture).
@@ -45,117 +74,35 @@
 **Research Appendix hooks:** Archive longevity under unknown environment.
 **Uncertainty:** Media longevity under radiation/humidity (**PARTIAL**).
 
-## Research jot notes
+## Source logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
-
-### From [`phase2-remainder-jot-notes.md`](../06-project-log/research-log/phase2-remainder-jot-notes.md)
-
-<!-- src: phase2-remainder-jot-notes.md L1000 | applies: Crisis 26 | skip: 0 -->
+<a id="research-jot-notes"></a>
+<a id="from-phase2-remainder-jot-notesmd06-project-logresearch-logphase2-remainder-jot-notesmd"></a>
 <a id="src-phase2-remainder-jot-notes-l1000"></a>
-
-#### Crisis 26 — Crisis logs & mandatory archives
-
-**Purpose one-liner.** Preserve truth across generations: ops, medical, force, revision, contact, fission, death.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L1004 | applies: Crisis 26 | skip: 0 -->
+<a id="crisis-26--crisis-logs--mandatory-archives"></a>
 <a id="src-phase2-remainder-jot-notes-l1004"></a>
-
-###### Bullet jot notes
-
-- **26.1 Mandatory log types [T]** — ops/watch; LS status; medical (privacy-gated); force/detention/sexual-violence **response** records; Revision Board votes + field orders; external contacts; quarantine cohorts; fission/reopen attempts; deaths/ID; intoxicant incidents; animal cull/zoonosis decisions.
-- **26.2 Dual paper/digital [T]** — paper primary where possible; digital secondary offline.
-- **26.3 Geographic cache redundancy [S]** — align Prep 20/21 four-cache geography; fission split must not orphan sole archive.
-- **26.4 Privacy gates [T/S]** — medical/force sensitive logs need-to-know (Crisis 14); CRVS lineage privacy (Prep 20); no rumor boards of medical detail.
-- **26.5 Generational handover [E/T]** — archive officer competence gate; checklist on Pattern change / fission / death of archivist.
-- FoRB: archive belief **affiliation** only if person opts in for pastoral coordination — never as loyalty test (P0-6).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L1013 | applies: Crisis 26 | skip: 0 -->
+<a id="bullet-jot-notes"></a>
 <a id="src-phase2-remainder-jot-notes-l1013"></a>
-
-###### MUST / SHOULD / MAY stubs
-
-- **MUST** maintain mandatory archives of versions, contacts, force use, deaths, revisions, fission.
-- **MUST** keep dual paper/digital where possible.
-- **MUST** apply privacy gates to medical and sensitive security logs.
-- **SHOULD** geographically separate caches.
-- **MAY** summarize public ops logs for all-hands without medical detail.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L1021 | applies: Crisis 26 | skip: 0 -->
+<a id="must--should--may-stubs"></a>
 <a id="src-phase2-remainder-jot-notes-l1021"></a>
-
-###### Analog strength + source families
-
-- **STRONG** — CRVS + military/ship logging culture.
-- Sources: WHO CRVS; UN DESA CRVS; Prep 20/21.
-- Media longevity under radiation/humidity **PARTIAL**.
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L1027 | applies: Crisis 26 | skip: 0 -->
+<a id="analog-strength--source-families"></a>
 <a id="src-phase2-remainder-jot-notes-l1027"></a>
-
-###### Diagram TODOs
-
-- [ ] Log-type matrix (type × privacy × cache)
-- [ ] Archive handover checklist
-- [ ] Privacy gate legend
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L1033 | applies: Crisis 26 | skip: 0 -->
+<a id="diagram-todos"></a>
 <a id="src-phase2-remainder-jot-notes-l1033"></a>
-
-###### Research Appendix hooks
-
-- III.1 / III.2 archive longevity under unknown environment.
-- III.6 phase research logs pointer (this Phase 2 corpus).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L1038 | applies: Crisis 26 | skip: 0 -->
+<a id="research-appendix-hooks"></a>
 <a id="src-phase2-remainder-jot-notes-l1038"></a>
-
-###### Uncertainty / flags
-
-- Media longevity under radiation/humidity (**PARTIAL**).
-<!-- /src -->
-
-<!-- src: phase2-remainder-jot-notes.md L1042 | applies: Crisis 26 | skip: 0 -->
+<a id="uncertainty--flags"></a>
 <a id="src-phase2-remainder-jot-notes-l1042"></a>
-
-###### Phase 1 / Phase 2 cross-links
-
-- Prep 20/21 (this pack)
-- Governance archive: [`phase2-dayone-governance-jot-notes.md`](../06-project-log/research-log/phase2-dayone-governance-jot-notes.md) Crisis 23
-- Contact/fission archive mandates: [`phase2-contact-quarantine-fission-jot-notes.md`](../06-project-log/research-log/phase2-contact-quarantine-fission-jot-notes.md)
-- Force evidence: [`phase2-security-force-jot-notes.md`](../06-project-log/research-log/phase2-security-force-jot-notes.md)
-- Death: [`phase2-medical-mh-jot-notes.md`](../06-project-log/research-log/phase2-medical-mh-jot-notes.md) Crisis 11
-- Fission charter archive line: [`phase1-fission-charter-template.md`](../05-tools-templates/fission-charter-template.md)
-
----
-<!-- /src -->
-
-### Emergency response — emergencies research (P0-32)
-
-#### From [`emergencies-C-framework-human-2026-10-09-human-cases.md`](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09-human-cases.md)
-
-<!-- src: emergencies-C-framework-human-2026-10-09-human-cases.md L166 | applies: Crisis 26; Crisis 14 | skip: 0 -->
+<a id="phase-1--phase-2-cross-links"></a>
+<a id="emergency-response--emergencies-research-p0-32"></a>
+<a id="from-emergencies-c-framework-human-2026-10-09-human-casesmd06-project-logresearch-logemergencies-c-framework-human-2026-10-09-human-casesmd"></a>
 <a id="src-ec-5-7"></a>
+<a id="57-loss-of-communications-or-records"></a>
 
-##### 5.7 Loss of communications or records
-- Hospital EHR downtime (EC-50): "166 US hospitals experienced a total of 701 days of downtime in 43 events between 2012 and 2018"; "Almost half (48.8%)… involved some form of cyber-attacks"; staff are "rapidly forced to use rarely-practiced, paper-based methods".
-- During downtime "laboratory testing results were delayed by an average of 62%", and "the archival data were incomplete due to inconsistencies in the downtime paper records" (EC-51) — PARTIAL (2 hospitals).
-- Apollo 1 (EC-14): the communication system was found "unsatisfactory".
-- Piper Alpha (EC-11): central control and communications lost together.
+Copied blocks are not repeated in this chapter. Read the log each block came from. This chapter keeps one key-rules list.
 
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| C-HO-27 | **MUST** keep paper versions of all emergency cards, the population roster, the medical list (allergies, medicines) and life-support setpoints at each refuge and command point; refresh monthly | EC-50, EC-51 | PARTIAL |
-| C-HO-28 | A yearly *screens dark* drill is a mission tiebreak, not a MUST | EC-50, EC-51 | MISSION TIEBREAK |
-| C-HO-29 | **MUST** keep ≥2 dissimilar communication paths between every compartment and the command point (e.g. wired intercom + runner + sound signal) | EC-14, EC-11 | PARTIAL |
-| C-HO-30 | **MUST** use pre-printed downtime forms with fixed fields so paper records can be merged back later | EC-51 | PARTIAL |
-<!-- /src -->
+- [phase2-remainder-jot-notes.md](../06-project-log/research-log/phase2-remainder-jot-notes.md)
+- [emergencies-C-framework-human-2026-10-09-human-cases.md](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09-human-cases.md)
 
 ## See also — research filed elsewhere that also applies here
 

@@ -40,6 +40,17 @@
 - **[E]** Put infants to sleep on their back, on a firm, flat, separate surface, room-sharing without bed-sharing (same rule as Prep 11; DL-25 — STRONG).
   - ↳ *register:* [P0-30](../04-decisions/register.md#p0-30) · *strength:* STRONG
 
+
+<!-- src: phase6-new-chapters-jots.md L142 | applies: Crisis 28 | skip: 0 -->
+<a id="src-phase6-new-chapters-jots-l142"></a>
+<!-- /src -->
+<!-- src: phase6-new-chapters-jots.md L146 | applies: Crisis 28 | skip: 0 -->
+<a id="src-phase6-new-chapters-jots-l146"></a>
+<!-- /src -->
+<!-- src: phase6-new-chapters-jots.md L153 | applies: Crisis 28 | skip: 0 -->
+<a id="src-phase6-new-chapters-jots-l153"></a>
+<!-- /src -->
+
 ## Outline notes
 
 *(New chapter 2026-10-09, P0-28; standalone; decision and process level only.)*
@@ -49,46 +60,20 @@
 **Research Appendix hooks:** Appendix §AT.
 **Uncertainty:** Anaesthesia and blood supply not researched (**SPECULATIVE**).
 
-## Research jot notes
+## Source logs
 
-*Consolidated verbatim from the phase files (struck text removed → [history](../06-project-log/struck-text-history.md)). Each block keeps a source marker (old file + line) used by the readiness script.*
-
-### From [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md)
-
-<!-- src: phase6-new-chapters-jots.md L142 | applies: Crisis 28 | skip: 0 -->
+<a id="research-jot-notes"></a>
+<a id="from-phase6-new-chapters-jotsmd06-project-logresearch-logphase6-new-chapters-jotsmd"></a>
 <a id="src-phase6-new-chapters-jots-l142"></a>
-
-##### Crisis 28 — Obstetric & newborn emergency
-
-**Purpose [E].** Act in the first minutes when a birth goes wrong. Stands alone.
-<!-- /src -->
-
-<!-- src: phase6-new-chapters-jots.md L146 | applies: Crisis 28 | skip: 0 -->
+<a id="crisis-28--obstetric--newborn-emergency"></a>
 <a id="src-phase6-new-chapters-jots-l146"></a>
-
-###### Evidence (restated)
-
-- **NX-10** (RCT): tranexamic acid cut bleeding deaths "especially in women given treatment within 3 h of giving birth" — STRONG.
-- **NX-08** (8 hospitals): basic newborn resuscitation training gave "significant reduction in neonatal deaths (relative risk [RR] with training 0.53 …)" — PARTIAL.
-- **NX-09** (Cochrane): skin-to-skin care cut small-baby "hypothermia (RR 0.28 …)" — STRONG.
-- **NX-07** (meta-analysis): trained non-physicians performed caesareans with no significant survival difference — PARTIAL.
-<!-- /src -->
-
-<!-- src: phase6-new-chapters-jots.md L153 | applies: Crisis 28 | skip: 0 -->
+<a id="evidence-restated"></a>
 <a id="src-phase6-new-chapters-jots-l153"></a>
+<a id="response-defaults"></a>
 
-###### Response defaults
+Copied blocks are not repeated in this chapter. Read the log each block came from. This chapter keeps one key-rules list.
 
-| # | Default | Evidence | Label |
-|---|---|---|---|
-| C28-1 | **MUST** call the two trained birth/surgical leads and open the obstetric kit at the first sign of obstructed labour or heavy bleeding (NX-07) | NX-07 | PARTIAL |
-| C28-2 | **MUST** give tranexamic acid 1 g IV for bleeding after birth as early as possible, within 3 h (NX-10) | NX-10 | STRONG |
-| C28-3 | **MUST** begin dry–stimulate–airway–bag-and-mask at once for a newborn not breathing (NX-08) | NX-08 | PARTIAL |
-| C28-4 | **MUST** put a small or cold newborn skin-to-skin with an adult (NX-09) | NX-09 | STRONG |
-| C28-5 | **SHOULD** log every obstetric emergency for after-action review — **MISSION TIEBREAK** (process) | tiebreak | SPECULATIVE |
-
----
-<!-- /src -->
+- [phase6-new-chapters-jots.md](../06-project-log/research-log/phase6-new-chapters-jots.md)
 
 ## See also — research filed elsewhere that also applies here
 
