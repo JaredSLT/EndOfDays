@@ -224,7 +224,7 @@ Eight quotes were re-opened at the URL written next to them. Failures were not e
 | 5 | "we find substantial long-term effects of Huguenot settlement on the productivity of textile manufactories." (NR-27) | https://www.aeaweb.org/articles?id=10.1257/aer.104.1.84 | Pass. The sentence is in the abstract on that page. |
 | 6 | The ratchet "will not be used in space" and "will be returned to the ground for analysis" (PW-18) | https://www.nasa.gov/missions/station/space-station-3-d-printer-builds-ratchet-wrench-to-complete-first-phase-of-operations/ | Pass. The page says "This wrench will not be used in space" and "This ratchet wrench will be returned to the ground for analysis and testing". |
 | 7 | 89 completed responses; 94% use fixity; practices vary widely; a quarter never encountered fixity errors (DY-07) | https://www.ndsa.org/2026/04/30/2025-ndsa-fixity-survey-report-published.html | Pass. Those sentences are on the page. |
-| 8 | Electronic monitoring decreases job satisfaction, r = −.10, and does not raise performance (EB-21) | https://osf.io/r6nhe | Fail. The URL returned an empty OSF shell. The quoted sentences were not on the page this close-out opened. The wave 5a log was not edited. |
+| 8 | Electronic monitoring decreases job satisfaction, r = −.10, and does not raise performance (EB-21) | https://osf.io/r6nhe | Fail. The URL returned an empty OSF shell. The quoted sentences were not on the page this close-out opened. The wave 5a log was not edited. OSF quote unverified. It is not a basis for a MUST. The journal PDF returned 403. |
 
 Spot-check: **7 pass / 1 fail**.
 
