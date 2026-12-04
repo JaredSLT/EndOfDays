@@ -291,10 +291,10 @@ Field studies: job satisfaction r = −0.13 (−0.20, −0.06); stress r = 0.16 
 
 **Transfer.** PARTIAL. Do not justify electronic monitoring by a performance or satisfaction gain. The pooled performance correlation is null. Satisfaction is lower, stress and counterproductive behavior higher.
 
-**RULE CHANGE candidate.** Crisis 14 can drop any leftover claim that monitoring improves performance. **EB-21** is no longer "not used," if the manuscript is accepted as the text. Not adopted in this file.
+**RULE CHANGE candidate.** Crisis 14 can drop any leftover claim that monitoring improves performance. **EB-21** is no longer "not used," if the manuscript is accepted as the text. Not adopted in this file. OSF quote unverified. The wave 7 close-out did not find these sentences on the OSF page. The quote is not a basis for a MUST. The journal PDF returned 403. The bibliography row stays not used.
 
 <!-- src: wave5a-security-governance-2026-10-29.md L296 | applies: Crisis 14; Prep 16 | skip: 0 -->
-- **EB-21** Siegel R, König CJ, Lazar V 2022, author manuscript opened from OSF (journal PDF still 403). "electronic monitoring decreases job satisfaction, r = −.10, and increases stress, r = .11"; "no relationship between electronic monitoring and performance, r = −.01, but a positive relationship with CWB, r = .09." Table 2 CIs: satisfaction −0.10 (−0.16, −0.04); stress 0.11 (0.05, 0.17); performance −0.01 (−0.06, 0.03); CWB 0.09 (0.02, 0.16). k = 70 samples in the abstract; Table 2 splits them by outcome. — PARTIAL. Transfer: workplace monitoring did not raise performance and was associated with worse satisfaction, higher stress, and more counterproductive behavior.
+- **EB-21** Siegel R, König CJ, Lazar V 2022, author manuscript opened from OSF (journal PDF still 403). "electronic monitoring decreases job satisfaction, r = −.10, and increases stress, r = .11"; "no relationship between electronic monitoring and performance, r = −.01, but a positive relationship with CWB, r = .09." Table 2 CIs: satisfaction −0.10 (−0.16, −0.04); stress 0.11 (0.05, 0.17); performance −0.01 (−0.06, 0.03); CWB 0.09 (0.02, 0.16). k = 70 samples in the abstract; Table 2 splits them by outcome. — PARTIAL. Transfer: workplace monitoring did not raise performance and was associated with worse satisfaction, higher stress, and more counterproductive behavior. OSF quote unverified. It is not a basis for a MUST.
 <!-- /src -->
 
 ## Q144. CERT insider-threat guide
