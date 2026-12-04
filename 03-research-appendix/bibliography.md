@@ -1,1879 +1,1365 @@
 # Bibliography — master source list (Vol III §III.2)
 
-<!-- src: phase3-research-appendix-starter.md L142 | applies:  | skip: 0 -->
+- [Bibliography — master source list (Vol III §III.2)](bibliography/01-bibliography--master-source-list-vol-iii-iii2.md)
+- [I. ADP 1-01 & drills](bibliography/02-i-adp-1-01--drills.md)
+- [P. Population genetics / minimum population (P7-a gap-fill)](bibliography/03-p-population-genetics--minimum-population-p7-a-gap-fill.md)
+- [T. Intoxicants — hazards, fitness-for-duty, harm reduction (P7-b gap-fill)](bibliography/04-t-intoxicants--hazards-fitness-for-duty-harm-reduction-p7-b-gap-fill.md)
+- [X. Remains-to-nutrient — regulation, residues, consent (III.3.1 gap-fill)](bibliography/05-x-remains-to-nutrient--regulation-residues-consent-iii31-gap-fill.md)
+- [AA. Children in isolated/confined settings; play; nature substitutes (P7-d follow-on, b4)](bibliography/06-aa-children-in-isolatedconfined-settings-play-nature-substitutes-p7-d-follow-on-b4.md)
+- [AF. Ageing of seals/desiccants, inks, microfilm; chronic low-dose radiation (P7-c follow-on, b5)](bibliography/07-af-ageing-of-sealsdesiccants-inks-microfilm-chronic-low-dose-radiation-p7-c-follow-on-b5.md)
+- [AH. Faith positions on new disposal methods (alphabetical, unranked; b5)](bibliography/08-ah-faith-positions-on-new-disposal-methods-alphabetical-unranked-b5.md)
+- [AI. Flag resolutions — band genetics (FR-01..21) + Revision Board tie (FR-22..36)](bibliography/09-ai-flag-resolutions--band-genetics-fr-0121--revision-board-tie-fr-2236.md)
+- [AJ. Training path, certification, drills & after-action (Prep 22 / Crisis 22 deepen)](bibliography/10-aj-training-path-certification-drills--after-action-prep-22--crisis-22-deepen.md)
+- [AL. Hard ethics scenarios (III.3 queued: force/detention/GBV; asylum/trade; privacy override; FoRB)](bibliography/11-al-hard-ethics-scenarios-iii3-queued-forcedetentiongbv-asylumtrade-privacy-override-forb.md)
+- [AM. Custody, evaluator-loss rebuild, isolated-crew discipline, submarine cadence, rescue/accommodation margins (CU)](bibliography/12-am-custody-evaluator-loss-rebuild-isolated-crew-discipline-submarine-cadence-rescueaccommodation-margins-cu.md)
+- [AN. Remains & faith, third pass (named AH rulings; missing traditions and jurisdictions) (RF)](bibliography/13-an-remains--faith-third-pass-named-ah-rulings-missing-traditions-and-jurisdictions-rf.md)
+- [AO. Phase 4 gap-fill — NIMS/ICS, Annex II + animal welfare, fission, reopen, entry screening, sanitation/damp, labour, group size (TH; 2026-10-09)](bibliography/14-ao-phase-4-gap-fill--nimsics-annex-ii--animal-welfare-fission-reopen-entry-screening-sanitationdamp-labour-group-size-th-2026-10-09.md)
+- [AP. Phase 5 evidence re-base — outcome sources replacing legal bases (EB; 2026-10-09)](bibliography/15-ap-phase-5-evidence-re-base--outcome-sources-replacing-legal-bases-eb-2026-10-09.md)
+- [AQ. Phase 5b — outcome sources for the GAP chapters (GO; 2026-10-09)](bibliography/16-aq-phase-5b--outcome-sources-for-the-gap-chapters-go-2026-10-09.md)
+- [AQ. Phase 5b — outcome sources for the GAP chapters (GO; 2026-10-09) (2)](bibliography/17-aq-phase-5b--outcome-sources-for-the-gap-chapters-go-2026-10-09-2.md)
+- [AR. Phase 5c — near-READY outcome push (NR; 2026-10-09)](bibliography/18-ar-phase-5c--near-ready-outcome-push-nr-2026-10-09.md)
+- [AS. Phase 6 — long-term coverage gap analysis (LG; 2026-10-09)](bibliography/19-as-phase-6--long-term-coverage-gap-analysis-lg-2026-10-09.md)
+- [AT. Phase 6b — outcome sources for the new chapters (NX; 2026-10-09)](bibliography/20-at-phase-6b--outcome-sources-for-the-new-chapters-nx-2026-10-09.md)
+- [AV. Daily-life coverage gap analysis (DL; 2026-10-09)](bibliography/21-av-daily-life-coverage-gap-analysis-dl-2026-10-09.md)
+- [AW. Daily-living sections — outcome sources (DL-14..DL-83; 2026-10-09)](bibliography/22-aw-daily-living-sections--outcome-sources-dl-14dl-83-2026-10-09.md)
+- [AW. Daily-living sections — outcome sources (DL-14..DL-83; 2026-10-09) (2)](bibliography/23-aw-daily-living-sections--outcome-sources-dl-14dl-83-2026-10-09-2.md)
+- [AW. Daily-living sections — outcome sources (DL-14..DL-83; 2026-10-09) (3)](bibliography/24-aw-daily-living-sections--outcome-sources-dl-14dl-83-2026-10-09-3.md)
+- [AX. Life support — power (LP; 2026-10-09)](bibliography/25-ax-life-support--power-lp-2026-10-09.md)
+- [AX. Life support — power (LP; 2026-10-09) (2)](bibliography/26-ax-life-support--power-lp-2026-10-09-2.md)
+- [AY. Life support — water, air and body waste (LW, LA, LX; 2026-10-09)](bibliography/27-ay-life-support--water-air-and-body-waste-lw-la-lx-2026-10-09.md)
+- [AY. Life support — water, air and body waste (LW, LA, LX; 2026-10-09) (2)](bibliography/28-ay-life-support--water-air-and-body-waste-lw-la-lx-2026-10-09-2.md)
+- [AY. Life support — water, air and body waste (LW, LA, LX; 2026-10-09) (3)](bibliography/29-ay-life-support--water-air-and-body-waste-lw-la-lx-2026-10-09-3.md)
+- [AZ. Life support — food production (LF; 2026-10-09)](bibliography/30-az-life-support--food-production-lf-2026-10-09.md)
+- [AZ. Life support — food production (LF; 2026-10-09) (2)](bibliography/31-az-life-support--food-production-lf-2026-10-09-2.md)
+- [BA. Life support — basic medicine production (LM; 2026-10-09)](bibliography/32-ba-life-support--basic-medicine-production-lm-2026-10-09.md)
+- [BB. Emergencies — physical: breach, fire, toxic atmosphere, water / thermal / power (EA; 2026-10-09)](bibliography/33-bb-emergencies--physical-breach-fire-toxic-atmosphere-water--thermal--power-ea-2026-10-09.md)
+- [BB. Emergencies — physical: breach, fire, toxic atmosphere, water / thermal / power (EA; 2026-10-09) (2)](bibliography/34-bb-emergencies--physical-breach-fire-toxic-atmosphere-water--thermal--power-ea-2026-10-09-2.md)
+- [BC. Emergencies — biomedical: outbreak, mass casualty, no-doctor medicine, poisoning, psychiatric, loss of medic, mould, pests; prophylactic appendectomy (EB2; 2026-10-09)](bibliography/35-bc-emergencies--biomedical-outbreak-mass-casualty-no-doctor-medicine-poisoning-psychiatric-loss-of-medic-mould-pests-prophylactic-appendectomy-eb2-2026-10-09.md)
+- [BC. Emergencies — biomedical: outbreak, mass casualty, no-doctor medicine, poisoning, psychiatric, loss of medic, mould, pests; prophylactic appendectomy (EB2; 2026-10-09) (2)](bibliography/36-bc-emergencies--biomedical-outbreak-mass-casualty-no-doctor-medicine-poisoning-psychiatric-loss-of-medic-mould-pests-prophylactic-appendectomy-eb2-2026-10-09-2.md)
+- [BC. Emergencies — biomedical: outbreak, mass casualty, no-doctor medicine, poisoning, psychiatric, loss of medic, mould, pests; prophylactic appendectomy (EB2; 2026-10-09) (3)](bibliography/37-bc-emergencies--biomedical-outbreak-mass-casualty-no-doctor-medicine-poisoning-psychiatric-loss-of-medic-mould-pests-prophylactic-appendectomy-eb2-2026-10-09-3.md)
+- [BC. Emergencies — biomedical: outbreak, mass casualty, no-doctor medicine, poisoning, psychiatric, loss of medic, mould, pests; prophylactic appendectomy (EB2; 2026-10-09) (4)](bibliography/38-bc-emergencies--biomedical-outbreak-mass-casualty-no-doctor-medicine-poisoning-psychiatric-loss-of-medic-mould-pests-prophylactic-appendectomy-eb2-2026-10-09-4.md)
+- [BD. Emergencies — framework, cascades and human / organisational emergencies (EC; 2026-10-09)](bibliography/39-bd-emergencies--framework-cascades-and-human--organisational-emergencies-ec-2026-10-09.md)
+- [BD. Emergencies — framework, cascades and human / organisational emergencies (EC; 2026-10-09) (2)](bibliography/40-bd-emergencies--framework-cascades-and-human--organisational-emergencies-ec-2026-10-09-2.md)
+- [BF. Governance stability — term, emergency, age, sanctions, communes (GS; 2026-10-29)](bibliography/41-bf-governance-stability--term-emergency-age-sanctions-communes-gs-2026-10-29.md)
+- [Bibliography counts (Phase 3 starter)](bibliography/42-bibliography-counts-phase-3-starter.md)
+- [Bibliography counts (Phase 3 starter) (2)](bibliography/43-bibliography-counts-phase-3-starter-2.md)
+
+<a id="bibliography--master-source-list-vol-iii-iii2"></a>
 <a id="src-phase3-research-appendix-starter-l142"></a>
-
-## III.2 Living bibliography (by source family)
-
-**Legend:** `HTTP` = curl status 2026-10-06 EDT. `Strength` = how the family supports handbook defaults. `+` = closely related primary added this Phase (≤2 per family). Prefer **standard number / DOI** in print cites. “Verified” in the [counts](#bibliography-counts) section means a locator answered, not that a chapter MUST was quote-checked. See the “not counted” rows and the **NOT quote-verified** marks.
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L146 | applies:  | skip: 0 -->
+<a id="iii2-living-bibliography-by-source-family"></a>
 <a id="src-phase3-research-appendix-starter-l146"></a>
-
-### A. Closed ecology & crew analogs
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="ce-01"></a>CE-01 | Biosphere 2 (overview) | https://en.wikipedia.org/wiki/Biosphere_2 | 200 | PARTIAL | Orientation only; prefer primary papers below for claims |
-| <a id="ce-02"></a>CE-02 | Nelson et al. — group dynamics / Bio2 lessons (PDF) | https://marknelsonbiospherian.com/wp-content/uploads/2018/08/Group-Dynamics-Bio2-LSSR-2015.pdf | 200 | PARTIAL | Crew/social lessons |
-| <a id="ce-03"></a>CE-03 | Silverstone & Nelson — Food and nutrition Bio2 (*Adv. Space Res.* 1995 PDF host) | https://ecotechnics.edu/wp-content/uploads/2011/08/Advances-Space-Research-1995-Food-and-Nutrition-Bio2-Silverstone-and-Nelson.pdf | 200 | PARTIAL | Food self-sufficiency ~80% class claims — verify against PDF before quoting |
-| <a id="ce-04"></a>CE-04 | Living in Space — Bio2 Mars testbed strategies (1996 PDF) | https://ecotechnics.edu/wp-content/uploads/2013/03/Living-in-Space-1996-Strategies-for-Mars.pdf | 200 | PARTIAL | O₂ drop / food / closure narrative |
-| <a id="ce-05"></a>CE-05 | ESA MELiSSA pilot plant integration — *Front. Astron. Space Sci.* 2021 | https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2021.750616/full | 200 | PARTIAL | Sizing 4–6 crew class analog |
-| <a id="ce-06"></a>CE-06 | HI-SEAS (overview) | https://en.wikipedia.org/wiki/HI-SEAS | 200 | PARTIAL | Small-crew ICE analog |
-| <a id="ce-07"></a>CE-07 + | Severinghaus, Broecker, et al. — “Oxygen loss in Biosphere 2,” *Eos* 1994; **DOI 10.1029/94EO00285** | https://doi.org/10.1029/94EO00285 ; read at https://agupubs.onlinelibrary.wiley.com/doi/10.1029/94EO00285 | **ABSTRACT READ (browser 2026-10-07)** | STRONG (headline + cause, abstract) | **Keep DOI**; cite by DOI/title; 21%→14% in first 16 months; soil microbial respiration + CO₂ → concrete CaCO₃ |
-| <a id="ce-08"></a>CE-08 + | Nelson, Burgess, Alling, et al. — “Using a closed ecological system…” *BioScience* 43:225 (1993) | https://www.jstor.org/stable/1312123 | 200 | PARTIAL | Early Bio2 results; JSTOR gate may limit full text |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L159 | applies:  | skip: 0 -->
+<a id="a-closed-ecology--crew-analogs"></a>
+<a id="ce-01"></a>
+<a id="ce-02"></a>
+<a id="ce-03"></a>
+<a id="ce-04"></a>
+<a id="ce-05"></a>
+<a id="ce-06"></a>
+<a id="ce-07"></a>
+<a id="ce-08"></a>
 <a id="src-phase3-research-appendix-starter-l159"></a>
-
-### B. NASA ECLSS / STD-3001 / BHP
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="ns-01"></a>NS-01 | **NASA-STD-3001 Vol 2** — Human Factors, Habitability, and Environmental Health (**Rev F current**: nasa.gov PDF reads "NASA-STD-3001, VOLUME 2, REVISION F", approved 2026-07-14; re-checked 2026-10-09; supersedes Rev E 2025-05) | https://www.nasa.gov/wp-content/uploads/2025/05/nasa-std-3001-vol-2.pdf ; https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_2 | 200 / 200 | STRONG | Prefer standard number; check current revision letter before print freeze |
-| <a id="ns-02"></a>NS-02 | NASA environments reference (Vol 2 §6 natural/induced) | https://www.nasa.gov/reference/6-0-natural-and-induced-environments-vol-2/ | 200 | STRONG | Pointer into STD-3001 family |
-| <a id="ns-03"></a>NS-03 | NASA OCHMO Acoustics technical brief | https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-035-acoustics.pdf | 200 | STRONG–PARTIAL | NC-class / sleep noise support |
-| <a id="ns-04"></a>NS-04 | NASA Behavioral Health capability page | https://www.nasa.gov/directorates/esdmd/hhp/behavioral-health/ | 200 | STRONG | Portal; prefer TB PDF for cites |
-| <a id="ns-05"></a>NS-05 | NASA BHP technical brief (OCHMO) | https://www.nasa.gov/wp-content/uploads/2023/03/behavioral-health-technical-brief-ochmo.pdf | 200 | STRONG | MH depth |
-| <a id="ns-06"></a>NS-06 | ISS ECLSS 6-crew integration (NTRS 20100014813) | https://ntrs.nasa.gov/api/citations/20100014813/downloads/20100014813.pdf | 200 | STRONG–PARTIAL | ECLSS integration |
-| <a id="ns-07"></a>NS-07 | Crew complement / skill redundancy Mars vicinity (NTRS 20250007638) | https://ntrs.nasa.gov/api/citations/20250007638/downloads/Crew_Complement_Mars_Vicinity_Final.pdf | 200 | PARTIAL | Skill-redundancy analog |
-| <a id="ns-08"></a>NS-08 + | NASA HRP HHC — partial-gravity analogs workshop summary (NTRS 20160008093) | https://ntrs.nasa.gov/citations/20160008093 ; PDF https://ntrs.nasa.gov/api/citations/20160008093/downloads/20160008093.pdf | 200 | PARTIAL (need) / SPECULATIVE (thresholds) | Supports U2 — no safe-g invention |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L172 | applies:  | skip: 0 -->
+<a id="b-nasa-eclss--std-3001--bhp"></a>
+<a id="ns-01"></a>
+<a id="ns-02"></a>
+<a id="ns-03"></a>
+<a id="ns-04"></a>
+<a id="ns-05"></a>
+<a id="ns-06"></a>
+<a id="ns-07"></a>
+<a id="ns-08"></a>
 <a id="src-phase3-research-appendix-starter-l172"></a>
-
-### C. Antarctic ICE analogs
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="an-01"></a>AN-01 | Psychological hibernation / Concordia — *Front. Psychol.* 2018 | https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.02235/full | 200 | PARTIAL–STRONG (MH) | Winter-over MH |
-| <a id="an-02"></a>AN-02 | 45 CFR Part 675 — medical clearance Antarctica (GovInfo CFR 2024) | https://www.govinfo.gov/content/pkg/CFR-2024-title45-vol4/pdf/CFR-2024-title45-vol4-part675.pdf | 200 | PARTIAL | Screening analog — note EDI weakness (U7) |
-| <a id="an-03"></a>AN-03 | NSF OPP SOH Policy Vol 2 (Health/Medical) | https://nsf-gov-resources.nsf.gov/files/SOH_POL_2000.10_VOL2.pdf | 200 | PARTIAL | Station medical policy |
-| <a id="an-04"></a>AN-04 | USAP Alcohol Policy | https://nsf-gov-resources.nsf.gov/files/usap-alcohol-policy-r.pdf | 200 | PARTIAL | Intoxicants fitness analog — principles only |
-| <a id="an-05"></a>AN-05 | Australian Antarctic — alcohol on station | https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/amenities-and-operations/food/alcohol-on-station/ | 200 | PARTIAL | Comparative policy principles |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L182 | applies:  | skip: 0 -->
+<a id="c-antarctic-ice-analogs"></a>
+<a id="an-01"></a>
+<a id="an-02"></a>
+<a id="an-03"></a>
+<a id="an-04"></a>
+<a id="an-05"></a>
 <a id="src-phase3-research-appendix-starter-l182"></a>
-
-### D. Submarine / circadian / endurance
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="sc-01"></a>SC-01 | USNI News — Sub Force anti-fatigue / natural-light measures (2021-06-15) | https://news.usni.org/2021/06/15/sub-force-experimenting-with-anti-fatigue-measures-to-mimic-natural-light | 200 | STRONG–PARTIAL | Lighting interventions |
-| <a id="sc-02"></a>SC-02 | USNI *Proceedings* — NPS Crew Endurance Handbook discussion (2022-07) | https://www.usni.org/magazines/proceedings/2022/july/new-nps-crew-endurance-handbook | 200 | STRONG–PARTIAL | Watchstanding / endurance |
-| <a id="sc-03"></a>SC-03 | Circadian-informed lighting in submarine environment — **PMC11543615** | https://pmc.ncbi.nlm.nih.gov/articles/PMC11543615/ | 200 | STRONG–PARTIAL | Prefer PMCID |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L190 | applies:  | skip: 0 -->
+<a id="d-submarine--circadian--endurance"></a>
+<a id="sc-01"></a>
+<a id="sc-02"></a>
+<a id="sc-03"></a>
 <a id="src-phase3-research-appendix-starter-l190"></a>
-
-### E. Habitability — ASHRAE / WHO noise
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="hb-01"></a>HB-01 | **ASHRAE Standard 55** (Thermal Environmental Conditions for Human Occupancy) — overview | https://en.wikipedia.org/wiki/ASHRAE_55 | 200 | STRONG | Prefer **ASHRAE 55** number; full text paywalled — cite standard number + year of local copy |
-| <a id="hb-02"></a>HB-02 | WHO Night Noise Guidelines for Europe — ISBN/item 9789289041737 | https://www.who.int/europe/publications/i/item/9789289041737 | 200 | STRONG–PARTIAL | Sleep ≤30 dB(A) class support |
-| <a id="hb-03"></a>HB-03 | WHO Environmental Noise Guidelines for the European Region — 9789289053563 | https://www.who.int/publications/i/item/9789289053563 | 200 | STRONG–PARTIAL | Broader noise |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L198 | applies:  | skip: 0 -->
+<a id="e-habitability--ashrae--who-noise"></a>
+<a id="hb-01"></a>
+<a id="hb-02"></a>
+<a id="hb-03"></a>
 <a id="src-phase3-research-appendix-starter-l198"></a>
-
-### F. WHO dead-body / IHR / TESK / IMEESC
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="wh-01"></a>WH-01 | WHO — Management of dead bodies Q&A | https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies | 200 | STRONG | ID-first / infection-when-indicated |
-| <a id="wh-02"></a>WH-02 | WHO/ICRC — Management of dead bodies after disasters (field manual PDF) | https://cdn.who.int/media/docs/default-source/documents/publications/management-of-dead-bodies-after-disasters.pdf | 200 | STRONG | Field procedures |
-| <a id="wh-03"></a>WH-03 | WHO TESK (Trauma and Emergency Surgery Kit) page | https://www.who.int/emergencies/emergency-health-kits/trauma-emergency-surgery-kit | 200 | STRONG | Kit scope ed.1 |
-| <a id="wh-04"></a>WH-04 | WHO IMEESC toolkit | https://www.who.int/publications/i/item/integrated-management-for-emergency-and-surgical-care-(-imeesc)-toolkit | 200 | STRONG | Level 1–2 surgical scope |
-| <a id="wh-05"></a>WH-05 | **International Health Regulations (2005)** — 2022 consolidated text PDF | https://apps.who.int/gb/bd/pdf_files/IHR_2022-en.pdf | 200 | STRONG | Prefer **IHR (2005)**; note later amendments · *2026-10-09:* Art 23 (least-intrusive exam, itinerary, consent), Art 31(2), Art 32 (dignity, food, water, language) quoted (TH gap-fill §5) |
-| <a id="wh-06"></a>WH-06 + | IHR (2005) Third edition — WHO pub 9789241580496 / IRIS | https://www.who.int/publications/i/item/9789241580496 ; https://iris.who.int/handle/10665/246107 | 200 / 200 | STRONG | Durable ISBN/handle |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L209 | applies:  | skip: 0 -->
+<a id="f-who-dead-body--ihr--tesk--imeesc"></a>
+<a id="wh-01"></a>
+<a id="wh-02"></a>
+<a id="wh-03"></a>
+<a id="wh-04"></a>
+<a id="wh-05"></a>
+<a id="wh-06"></a>
 <a id="src-phase3-research-appendix-starter-l209"></a>
-
-### G. CRVS / identity
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="cr-01"></a>CR-01 | WHO CRVS fact sheet | https://www.who.int/news-room/fact-sheets/detail/civil-registration-and-vital-statistics | 200 | STRONG | Unique ID / vital events |
-| <a id="cr-02"></a>CR-02 | UN DESA — Handbook on CRVS and Identity Management Systems | https://desapublications.un.org/file/1074/download | 200 | STRONG | Dual paper/digital practice |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L216 | applies:  | skip: 0 -->
+<a id="g-crvs--identity"></a>
+<a id="cr-01"></a>
+<a id="cr-02"></a>
 <a id="src-phase3-research-appendix-starter-l216"></a>
-
-### H. ILO C138 (child duty ages)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="il-01"></a>IL-01 | **ILO C138** — Minimum Age Convention, 1973 (OHCHR instrument page) | https://www.ohchr.org/en/instruments-mechanisms/instruments/minimum-age-convention-1973-no-138 | 200 | STRONG | Ethical floor: hazardous 18+ |
-| <a id="il-02"></a>IL-02 | ILO C138 at a glance (PDF) | https://www.ilo.org/sites/default/files/2024-04/C138_at_a_glance_EN.pdf | 200 | STRONG | Summary · *2026-10-09:* quoted — C138 does not apply to work by persons ≥14 in approved school/training programmes or government-approved apprenticeships (never hazardous); light work 13–14 (TH gap-fill §9; closes G4 at summary level; verbatim Art 6 on browser worklist) |
-| <a id="il-03"></a>IL-03 + | ILO Quality Apprenticeships Recommendation, 2023 (**No. 208**) | https://www.ilo.org/publications/quality-apprenticeships-recommendation-2023-no-208 | 200 | PARTIAL | Apprenticeship supervision analog (Prep 14/22) |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L224 | applies:  | skip: 0 -->
+<a id="h-ilo-c138-child-duty-ages"></a>
+<a id="il-01"></a>
+<a id="il-02"></a>
+<a id="il-03"></a>
 <a id="src-phase3-research-appendix-starter-l224"></a>
-
-### I. ADP 1-01 & drills
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="dr-01"></a>DR-01 | **ADP 1-01** Doctrine Primer (Army Pubs PDF) | https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN18138_ADP%201-01%20FINAL%20WEB.pdf | 200 | STRONG (structure); PARTIAL (legal force of open handbook) | MUST/SHOULD/MAY hierarchy analog |
-| <a id="dr-02"></a>DR-02 | **42 CFR 482.15** Emergency preparedness (eCFR) | https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-482/subpart-B/section-482.15 | 200 | STRONG | Hospital EP drill cadence analog |
-| <a id="dr-03"></a>DR-03 | **46 CFR 109.213** Emergency training and drills (Cornell LII) | https://www.law.cornell.edu/cfr/text/46/109.213 | 200 | STRONG | Vessel monthly drill analog |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L232 | applies:  | skip: 0 -->
+<a id="i-adp-1-01--drills"></a>
+<a id="dr-01"></a>
+<a id="dr-02"></a>
+<a id="dr-03"></a>
 <a id="src-phase3-research-appendix-starter-l232"></a>
-
-### J. Stockpile baseline (open-world — insufficient alone)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="st-01"></a>ST-01 | Ready.gov — Food | https://www.ready.gov/food | 200 | STRONG (open-world short kits only) | Explicitly insufficient alone for closed ecology |
-| <a id="st-02"></a>ST-02 | CDC — Create and store an emergency water supply | https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html | **READ (browser 2026-10-07)** | STRONG (open-world baseline) | **Keep topic + URL**; automated fetch blocked 2026-10-06; human browser may succeed — recheck before print; ≥1 gal (≈3.8 L)/person/day × 3 days; 2-week supply if possible; replace every 6 months |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L239 | applies:  | skip: 0 -->
+<a id="j-stockpile-baseline-open-world--insufficient-alone"></a>
+<a id="st-01"></a>
+<a id="st-02"></a>
 <a id="src-phase3-research-appendix-starter-l239"></a>
-
-### K. ISO / MIL permanence
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="pm-01"></a>PM-01 | **ISO 9706:2025** — Paper for documents — Requirements for permanence | https://www.iso.org/standard/88908.html | 200 | STRONG | Prefer standard number (paywalled full text) |
-| <a id="pm-02"></a>PM-02 | **ISO 11108:2025** — Archival paper — Permanence and durability | https://www.iso.org/standard/88909.html | 200 | STRONG | Prefer standard number |
-| <a id="pm-03"></a>PM-03 | **MIL-PRF-121G** — Barrier Materials, Greaseproof, Waterproof, Flexible, Heat-Sealable (30 Apr 2001) | https://www.woodencrates.org/standards/MIL-PRF-121.pdf | 200 | STRONG | Class waterproof cache packs; confirm revision letter if Assyst/DLA updates. *2026-10-09:* liquid-water barrier only; dry caches pair with MR-12 (MIL-PRF-131) + MR-13 (MIL-D-3464) per P0-4 ER |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L247 | applies:  | skip: 0 -->
+<a id="k-iso--mil-permanence"></a>
+<a id="pm-01"></a>
+<a id="pm-02"></a>
+<a id="pm-03"></a>
 <a id="src-phase3-research-appendix-starter-l247"></a>
-
-### L. Faith neutrality analogs
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="fn-01"></a>FN-01 | OSCE/ODIHR — *Human Rights of Armed Forces Personnel* (religion/belief sections) | https://odihr.osce.org/sites/default/files/f/documents/4/f/480257.pdf | 200 | STRONG (neutrality principles); PARTIAL (closed-habitat resource conflict) | FoRB / voluntary pastoral analogs |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L253 | applies:  | skip: 0 -->
+<a id="l-faith-neutrality-analogs"></a>
+<a id="fn-01"></a>
 <a id="src-phase3-research-appendix-starter-l253"></a>
-
-### M. Privacy / monitoring ethics (ICE)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="pr-01"></a>PR-01 | PNAS Antarctic wearable social-interaction study — DOI **10.1073/pnas.2533420123** | https://www.pnas.org/doi/10.1073/pnas.2533420123 | 200 | PARTIAL | IRB-gated wearables analog |
-| <a id="pr-02"></a>PR-02 | Ethical considerations for non-governmental space exploration — **PMC11166968** | https://pmc.ncbi.nlm.nih.gov/articles/PMC11166968/ | 200 | PARTIAL | Space ethics / monitoring |
-
-*Families N–S added 2026-10-07 (U6, P7-a, U7 gap-fills). HTTP re-checked 2026-10-07 EDT. AN-02 (45 CFR 675) is reused from family C, not re-added.*
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L262 | applies:  | skip: 0 -->
+<a id="m-privacy--monitoring-ethics-ice"></a>
+<a id="pr-01"></a>
+<a id="pr-02"></a>
 <a id="src-phase3-research-appendix-starter-l262"></a>
-
-### N. Quarantine / public-health ethics & incubation method (U6 gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="qe-01"></a>QE-01 | Siracusa Principles, UN doc E/CN.4/1985/4 Annex | https://hrlibrary.law.umn.edu/instree/siracusaprinciples.html (also ICJ PDF) | 200 | STRONG (State-level) | ¶7, 8, 10, 11, 24–26 read |
-| <a id="qe-02"></a>QE-02 | WHO 2016 *Guidance for managing ethical issues in infectious disease outbreaks*, ISBN 978 92 4 154983 7 | https://www.who.int/publications/i/item/9789241549837 ; IRIS 10665/250580 | 200 | STRONG | Guideline 6 read via public mirror PDF (IRIS PDF renders by JS) |
-| <a id="qe-03"></a>QE-03 | WHO *Considerations for quarantine of contacts of COVID-19 cases*, interim guidance, 25 Jun 2021 | https://www.paho.org/en/documents/considerations-quarantine-contacts-covid-19-cases-interim-guidance-25-june-2021 | 200 | PARTIAL (one agent) | WHO item URL guess = 404, not used |
-| <a id="qe-04"></a>QE-04 | Upshur 2002, *Can J Public Health* — principles for justifying public health intervention, PMC6979585 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6979585/ | 200 | STRONG (framework) | Harm, least restrictive, reciprocity, transparency |
-| <a id="qe-05"></a>QE-05 | Childress et al. 2002, *J Law Med Ethics* — Public health ethics: mapping the terrain, PMID 12066595 | https://pubmed.ncbi.nlm.nih.gov/12066595/ | 203 | STRONG (framework) | Five justificatory conditions |
-| <a id="qe-06"></a>QE-06 | Nuffield Council on Bioethics 2007, *Public health: ethical issues* | https://www.nuffieldbioethics.org/publication/public-health-ethical-issues/ | 200 | STRONG (framework) | Intervention ladder |
-| <a id="qe-07"></a>QE-07 | Sartwell 1950, *Am J Hyg* — incubation period distribution, DOI 10.1093/oxfordjournals.aje.a119397 | https://doi.org/10.1093/oxfordjournals.aje.a119397 | 200 | STRONG (method) | Lognormal incubation |
-| <a id="qe-08"></a>QE-08 | Nishiura 2008, *Theor Biol Med Model* 5:20, DOI 10.1186/1742-4682-5-20 | https://tbiomed.biomedcentral.com/articles/10.1186/1742-4682-5-20 | 200 | STRONG (method example) | Smallpox n=131; 99th pct 18.6 d |
-| <a id="qe-09"></a>QE-09 | Farewell et al. 2005, *Stat Med*, DOI 10.1002/sim.2206 | https://onlinelibrary.wiley.com/doi/10.1002/sim.2206 | **ABSTRACT READ (browser 2026-10-07)** | PARTIAL (abstract) | Model choice drives max-incubation inference; some infected released at any window |
-| <a id="qe-10"></a>QE-10 | Lessler et al. 2009, *Lancet Infect Dis*, DOI 10.1016/S1473-3099(09)70069-6 | https://doi.org/10.1016/S1473-3099(09)70069-6 | 200 | STRONG | Respiratory-virus incubation review |
-| <a id="qe-11"></a>QE-11 | Lauer et al. 2020, *Ann Intern Med*, PMC7081172 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7081172/ | 200 | STRONG (one agent) | Median 5.1 d; 101/10 000 leak at 14 d |
-| <a id="qe-12"></a>QE-12 | WHO recommended criteria for declaring the end of an Ebola virus disease outbreak | https://www.who.int/docs/default-source/inaugural-who-partners-forum/who-recommended-criteria-for-declaring-the-end-of-the-ebola-virus-disease-outbreak.pdf | 200 | STRONG (rule) | 42 d = 2 × max incubation |
-| <a id="qe-13"></a>QE-13 | Djaafara et al. 2021, *Am J Epidemiol*, PMC8024054 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8024054/ | 200 | PARTIAL (critique) | Premature declarations |
-| <a id="qe-14"></a>QE-14 | WHA77.17 (2024 IHR amendments); WHO news 19 Sep 2025 entry into force | https://apps.who.int/gb/ebwha/pdf_files/WHA77/A77_R17-en.pdf ; https://www.who.int/news/item/19-09-2025-amended-international-health-regulations-enter-into-force | 200 / 200 | STRONG (State-level) | Complements WH- family IHR (2005) |
-| <a id="qe-15"></a>QE-15 | WHO fact sheet — Rabies | https://www.who.int/news-room/fact-sheets/detail/rabies | 200 | STRONG | Incubation 1 wk to 1 yr |
-| <a id="qe-16"></a>QE-16 | WHO fact sheet — Tuberculosis | https://www.who.int/news-room/fact-sheets/detail/tuberculosis | 200 | STRONG | Latency; 5–10% lifetime disease |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L283 | applies:  | skip: 0 -->
+<a id="n-quarantine--public-health-ethics--incubation-method-u6-gap-fill"></a>
+<a id="qe-01"></a>
+<a id="qe-02"></a>
+<a id="qe-03"></a>
+<a id="qe-04"></a>
+<a id="qe-05"></a>
+<a id="qe-06"></a>
+<a id="qe-07"></a>
+<a id="qe-08"></a>
+<a id="qe-09"></a>
+<a id="qe-10"></a>
+<a id="qe-11"></a>
+<a id="qe-12"></a>
+<a id="qe-13"></a>
+<a id="qe-14"></a>
+<a id="qe-15"></a>
+<a id="qe-16"></a>
 <a id="src-phase3-research-appendix-starter-l283"></a>
-
-### O. Planetary protection / unknown biosphere (U6 gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="pp-01"></a>PP-01 | COSPAR Policy on Planetary Protection, *Space Research Today* No. 220 (Jul 2024) | https://cosparhq.cnes.fr/assets/uploads/2024/07/PP-Policy_SRT_220-July-2024.pdf | 200 | SPECULATIVE (no human-crew data) | Category V restricted Earth return |
-| <a id="pp-02"></a>PP-02 | Meltzer, *When Biospheres Collide*, NASA SP-2011-4234 | https://www.nasa.gov/history/history-publications-and-resources/nasa-history-series/when-biospheres-collide/ | 200 | PARTIAL (history) | Page + PDF reachable |
-| <a id="pp-03"></a>PP-03 | Johnston et al., "The lunar quarantine program," *Biomedical Results of Apollo*, NASA SP-368 (1975), NTRS 19760005600 | https://ntrs.nasa.gov/citations/19760005600 | 200 | PARTIAL (one program) | 21-day logic; step-down read · *2026-10-09:* crew release (21-day minimum + tests; daily temp/pulse/interview), sample release by tests or dry-heat sterilisation, critically-ill break-quarantine text read (TH gap-fill §4) |
-| <a id="pp-04"></a>PP-04 | NASA History — Lunar Receiving Laboratory; "50 Years Ago: Apollo 14 crew leaves quarantine" | https://www.nasa.gov/history/building-on-a-mission-the-lunar-receiving-laboratory/ ; https://www.nasa.gov/history/50-years-ago-apollo-14-crew-leaves-quarantine/ | 200 / 200 | PARTIAL | Crew quarantine ended after Apollo 14 |
-| <a id="pp-05"></a>PP-05 | NRC 2009, *Assessment of Planetary Protection Requirements for Mars Sample Return Missions*, DOI 10.17226/12576 | https://doi.org/10.17226/12576 | 200 | not read | Title/DOI only; content not read |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L293 | applies:  | skip: 0 -->
+<a id="o-planetary-protection--unknown-biosphere-u6-gap-fill"></a>
+<a id="pp-01"></a>
+<a id="pp-02"></a>
+<a id="pp-03"></a>
+<a id="pp-04"></a>
+<a id="pp-05"></a>
 <a id="src-phase3-research-appendix-starter-l293"></a>
-
-### P. Population genetics / minimum population (P7-a gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="pg-01"></a>PG-01 | Franklin 1980; Soulé 1980, in Soulé & Wilcox (eds), *Conservation Biology* (Sinauer) | — | n/a | STRONG (history) | **Secondary-cited** via PG-02/PG-09; not retrieved |
-| <a id="pg-02"></a>PG-02 | Frankham, Bradshaw & Brook 2014, *Biol Conserv* 170:56–63, DOI 10.1016/j.biocon.2013.12.036 | http://library.iucn-isg.org/documents/2014/Frankham_2014_Biological_Conservation.pdf | 200 | STRONG | Revised 100/1000 |
-| <a id="pg-03"></a>PG-03 | Jamieson & Allendorf 2012, *Trends Ecol Evol* 27:578–84, PMID 22868005 | https://pubmed.ncbi.nlm.nih.gov/22868005/ | 203 | STRONG (critique) | Abstract read |
-| <a id="pg-04"></a>PG-04 | Traill, Bradshaw & Brook 2007, *Biol Conserv* 139:159, DOI 10.1016/j.biocon.2007.06.011 | https://conservationbytes.com/wp-content/uploads/2011/03/traill-et-al-2007-biol-conserv.pdf | 200 | PARTIAL (wildlife) | MVP median ≈4,169 |
-| <a id="pg-05"></a>PG-05 | Frankham 1995, *Genet Res* 66:95–107, DOI 10.1017/S0016672300034455 | https://www.cambridge.org/core/journals/genetics-research/article/effective-populationsizeadultpopulation-size-ratios-in-wildlife-a-review/59D48CF3CCD19ECE47163795F6EEA89E | 200 | STRONG (wildlife) | PDF timed out; read via public mirror; cite DOI |
-| <a id="pg-06"></a>PG-06 | Charlesworth & Willis 2009, *Nat Rev Genet* 10:783–96, DOI 10.1038/nrg2664 | https://pubmed.ncbi.nlm.nih.gov/19834483/ | 203 | STRONG | Abstract read |
-| <a id="pg-07"></a>PG-07 | Bittles & Black 2010, *PNAS* 107 Suppl 1:1779, PMC2868287 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2868287/ | 200 | STRONG (human data) | 3.5% / 10.4% read |
-| <a id="pg-08"></a>PG-08 | Marin & Beluffi 2018, arXiv:1806.03856 | https://arxiv.org/abs/1806.03856 | 200 | SPECULATIVE | 98 crew; relies on breeding constraints |
-| <a id="pg-09"></a>PG-09 | Smith 2014, *Acta Astronautica* 97:16–29, DOI 10.1016/j.actaastro.2013.12.013 | https://doi.org/10.1016/j.actaastro.2013.12.013 | 200 | SPECULATIVE | Accepted manuscript read; screened founders |
-| <a id="pg-10"></a>PG-10 | Moore, "Kin-Based Crews for Interstellar Multi-Generational Space Travel" (Apogee) | — | n/a | SPECULATIVE | **Secondary-cited** via PG-09 (80–150) |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L308 | applies:  | skip: 0 -->
+<a id="p-population-genetics--minimum-population-p7-a-gap-fill"></a>
+<a id="pg-01"></a>
+<a id="pg-02"></a>
+<a id="pg-03"></a>
+<a id="pg-04"></a>
+<a id="pg-05"></a>
+<a id="pg-06"></a>
+<a id="pg-07"></a>
+<a id="pg-08"></a>
+<a id="pg-09"></a>
+<a id="pg-10"></a>
 <a id="src-phase3-research-appendix-starter-l308"></a>
-
-### Q. Human genetics ethics / cryobank (P7-a gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="ge-01"></a>GE-01 | UNESCO Universal Declaration on the Human Genome and Human Rights (1997) | https://www.unesco.org/en/legal-affairs/universal-declaration-human-genome-and-human-rights | 200 | STRONG (instrument) | Also OHCHR page 200 |
-| <a id="ge-02"></a>GE-02 | UNESCO International Declaration on Human Genetic Data (2003) | https://www.unesco.org/en/legal-affairs/international-declaration-human-genetic-data | 200 | STRONG (instrument) | Confidentiality |
-| <a id="ge-03"></a>GE-03 | Council of Europe Oviedo Convention, ETS No. 164 | https://rm.coe.int/168007cf98 | 200 | STRONG (instrument) | Arts 11, 13 |
-| <a id="ge-04"></a>GE-04 | WHO *Human genome editing*: framework for governance + recommendations (2021) | https://www.who.int/publications/i/item/9789240030060 ; https://www.who.int/publications/i/item/9789240030381 | 200 / 200 | STRONG | Governance only |
-| <a id="ge-05"></a>GE-05 | *Eliminating forced, coercive and otherwise involuntary sterilization*: interagency statement (2014) | https://www.who.int/publications/i/item/9789241507325 | 200 | STRONG | Anti-coercion floor |
-| <a id="ge-06"></a>GE-06 | Resta et al. 2006, NSGC definition of genetic counseling, PMID 16761103 | https://pubmed.ncbi.nlm.nih.gov/16761103/ | 203 | STRONG | Definition |
-| <a id="ge-07"></a>GE-07 | WHO/HGN/ETH/00.4, *Review of Ethical Issues in Medical Genetics* (2003) | https://sph.med.kyoto-u.ac.jp/gccrc/pdf/090918_b05_medical_genetics.pdf | 200 | PARTIAL (mirror only) | WHO IRIS copy not located |
-| <a id="ge-08"></a>GE-08 | Pomeroy et al. 2019, cryostorage tank failure, PMC6885466 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6885466/ | 200 | STRONG (incident physics) | Full text read |
-| <a id="ge-09"></a>GE-09 | Schiewe et al. 2019, *J Assist Reprod Genet*, DOI 10.1007/s10815-018-1310-6 | https://doi.org/10.1007/s10815-018-1310-6 | 200 | PARTIAL | Cryostorage risk |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L322 | applies:  | skip: 0 -->
+<a id="q-human-genetics-ethics--cryobank-p7-a-gap-fill"></a>
+<a id="ge-01"></a>
+<a id="ge-02"></a>
+<a id="ge-03"></a>
+<a id="ge-04"></a>
+<a id="ge-05"></a>
+<a id="ge-06"></a>
+<a id="ge-07"></a>
+<a id="ge-08"></a>
+<a id="ge-09"></a>
 <a id="src-phase3-research-appendix-starter-l322"></a>
-
-### R. Seed genebanks (P7-a gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="sb-01"></a>SB-01 | FAO *Genebank Standards for Plant Genetic Resources for Food and Agriculture* (2014) | https://www.fao.org/4/i3704e/i3704e.pdf | 200 | STRONG (prescriptive) | Standards text read |
-| <a id="sb-02"></a>SB-02 | Svalbard Global Seed Vault facility page; NordGen Seed Vault annual progress report 2025 | https://www.seedvault.no/about/the-facility/ ; https://www.nordgen.org/media/02aixrvi/seedvault-annualprogressreport2025.pdf | 200 / 200 | STRONG (operating example) | ≈1.38M samples (report gives two totals) |
-| <a id="sb-03"></a>SB-03 | Ellis & Roberts 1980, *Ann Bot* — seed viability equation, DOI 10.1093/oxfordjournals.aob.a085797 | https://doi.org/10.1093/oxfordjournals.aob.a085797 | 200 | STRONG (method) | Species constants needed |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L330 | applies:  | skip: 0 -->
+<a id="r-seed-genebanks-p7-a-gap-fill"></a>
+<a id="sb-01"></a>
+<a id="sb-02"></a>
+<a id="sb-03"></a>
 <a id="src-phase3-research-appendix-starter-l330"></a>
-
-### S. Disability inclusion / ICE exclusion (U7 gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="di-01"></a>DI-01 | UN Convention on the Rights of Persons with Disabilities (2006) | https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-persons-disabilities | 200 | STRONG (instrument) | Arts 2, 4(3), 23(1)(c), 25(f) checked |
-| <a id="di-02"></a>DI-02 | WHO *Global report on health equity for persons with disabilities* (2022) | https://www.who.int/publications/i/item/9789240063600 | 200 | STRONG | 1.3B / 16% |
-| <a id="di-03"></a>DI-03 | *Humanitarian Inclusion Standards for Older People and People with Disabilities* (ADCAP 2018) | https://www.helpage.org/silo/files/humanitarian-inclusion-standards-for-older-people-and-people-with-disabilities.pdf | 200 | STRONG (practice) | Sphere mirror 403 |
-| <a id="di-04"></a>DI-04 | IASC *Guidelines on Inclusion of Persons with Disabilities in Humanitarian Action* (2019) | https://reliefweb.int/attachments/ebc305c6-9252-3412-8ddd-2695ece185af/iasc_guidelines_on_the_inclusion_of_persons_with_disabilities_in_humanitarian_action_2019.pdf | 200 | STRONG (practice) | IASC page returns 202 |
-| <a id="di-05"></a>DI-05 | *The Principles of Universal Design*, v2.0 (NC State CUD, 1997) | https://web.stanford.edu/class/engr110/2007/PUD.pdf | 200 | STRONG (design) | 7 principles |
-| <a id="di-06"></a>DI-06 | ISO 21542:2021 — accessibility and usability of the built environment | https://www.iso.org/standard/71860.html | 200 | STRONG (standard) | Catalogue page only |
-| <a id="di-07"></a>DI-07 | WHO *Priority Assistive Products List* (2016) | https://www.who.int/publications/i/item/priority-assistive-products-list | 200 | STRONG | 50 products |
-| <a id="di-08"></a>DI-08 | WHO Model List of Essential Medicines, 24th list (2025) | https://www.who.int/publications/i/item/B09474 | 200 | STRONG | Re-check edition at print |
-| <a id="di-09"></a>DI-09 | WHO *Integrated care for older people* (ICOPE) guidelines (2017) | https://www.who.int/publications/i/item/9789241550109 | 200 | STRONG | Ageing in place |
-| <a id="di-10"></a>DI-10 | OHCHR *COVID-19 and the Rights of Persons with Disabilities: Guidance* (2020) | https://www.ohchr.org/sites/default/files/Documents/Issues/Disability/COVID-19_and_The_Rights_of_Persons_with_Disabilities.pdf | 200 | STRONG (UN floor) | Triage non-discrimination |
-| <a id="di-11"></a>DI-11 | OHCHR statement (Apr 2020), right to life of persons with disabilities and older persons | https://www.ohchr.org/en/statements-and-speeches/2020/04/right-life-persons-disabilities-and-older-persons-infected-covid-19 | 200 | STRONG (UN floor) |  |
-| <a id="di-12"></a>DI-12 | Solomon, Wynia & Gostin 2020, *N Engl J Med* 383:e27, DOI 10.1056/NEJMp2008300 | https://www.nejm.org/doi/full/10.1056/NEJMp2008300 | **READ (browser 2026-10-07)** (most of text) | STRONG (as statement of position) | Authors/title confirmed via Hastings Center page; No categorical exclusions; no QALY/DALY; no involuntary disconnection of stable long-term ventilated; longer trial for slow improvers; life-years tiebreaker only |
-| <a id="di-13"></a>DI-13 | ESA "Phases of Fly!"; UK Space Agency news 17 Feb 2025 | https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Fly/Phases_of_Fly ; https://www.gov.uk/government/news/first-astronaut-with-a-disability-cleared-for-space-station-mission | 200 / 200 | PARTIAL (one case) |  |
-| <a id="di-14"></a>DI-14 | AstroAccess press release, parabolic flight 17 Oct 2021 | https://astroaccess.org/astroaccess-successfully-completes-zero-g-parabolic-flight-with-crew-of-12-disability-ambassadors-3/ | 200 | PARTIAL (short flight) | 12 ambassadors |
-| <a id="di-15"></a>DI-15 | NASA, "How 11 Deaf Men Helped Shape NASA's Human Spaceflight Program" | https://www.nasa.gov/missions/project-mercury/how-11-deaf-men-helped-shape-nasas-human-spaceflight-program/ | 200 | PARTIAL (history) | Gallaudet Eleven |
-| <a id="di-16"></a>DI-16 | SCAR Code of Conduct (EDI) | https://scar.org/about-us/values/code-of-conduct | 200 | PARTIAL | "EDICa" label not verified |
-
-*Families T–Y added 2026-10-07 (gap-fill batch 3: P7-b, P7-c, P7-d, III.3.5, III.3.1 + U1–U3 housekeeping). HTTP re-checked 2026-10-07 EDT (curl, box egress). Reused rows (AN-04/05, PM-01..03, WH-01/02, CE-02, NS-08, DI-08) are not re-added.*
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L353 | applies:  | skip: 0 -->
+<a id="s-disability-inclusion--ice-exclusion-u7-gap-fill"></a>
+<a id="di-01"></a>
+<a id="di-02"></a>
+<a id="di-03"></a>
+<a id="di-04"></a>
+<a id="di-05"></a>
+<a id="di-06"></a>
+<a id="di-07"></a>
+<a id="di-08"></a>
+<a id="di-09"></a>
+<a id="di-10"></a>
+<a id="di-11"></a>
+<a id="di-12"></a>
+<a id="di-13"></a>
+<a id="di-14"></a>
+<a id="di-15"></a>
+<a id="di-16"></a>
 <a id="src-phase3-research-appendix-starter-l353"></a>
-
-### T. Intoxicants — hazards, fitness-for-duty, harm reduction (P7-b gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="ix-01"></a>IX-01 | WHO, *Methanol poisoning outbreaks* information note (Jul 2014) | https://methanol.org/uploads/publications/who-methanol-poisoning-outbreaks-information-note.pdf | 200 | STRONG | **Trade-body mirror** (Methanol Institute); original WHO URL retired |
-| <a id="ix-02"></a>IX-02 | PAHO/WHO public-health alert — risk of methanol poisoning (7 Oct 2025) | https://www.paho.org/en/documents/public-health-alert-risk-methanol-poisoning-7-october-2025 | 200 | STRONG | Outbreak + antidote framing |
-| <a id="ix-03"></a>IX-03 | Holstege et al. 2004, analysis of moonshine for contaminants, *J Toxicol Clin Toxicol* (PMID 15462151) | https://pubmed.ncbi.nlm.nih.gov/15462151/ | 203 | STRONG (n=48) | Lead in 43/48 |
-| <a id="ix-04"></a>IX-04 | Morgan, Parramore, Ethridge 2004, lead-contaminated moonshine, *Vet Hum Toxicol* 46(2):89–90 (PMID 15080213) | https://pubmed.ncbi.nlm.nih.gov/15080213/ | 203 | PARTIAL | Abstract via search |
-| <a id="ix-05"></a>IX-05 | Botelho et al. 2020, *Processes* 8:1609, DOI 10.3390/pr8121609 | https://www.mdpi.com/2227-9717/8/12/1609 | **READ (browser 2026-10-07)** (OA abstract) | PARTIAL | Levels match raw material; almost all studies within legal limits |
-| <a id="ix-06"></a>IX-06 | Perry et al., *Assessment of Ethanol Trends on the ISS*, ICES-2016 (NTRS 20160009722) | https://ntrs.nasa.gov/citations/20160009722 | 200 | STRONG | Ethanol = ECLSS load |
-| <a id="ix-07"></a>IX-07 | Dawson & Reid 1997, *Nature* 388:235, DOI 10.1038/40775 | https://www.nature.com/articles/40775 | 200 | STRONG | Fatigue ≈ BAC |
-| <a id="ix-08"></a>IX-08 | Yesavage & Leirer 1986, *Am J Psychiatry* 143:1546–50, DOI 10.1176/ajp.143.12.1546 | https://www.psychiatryonline.org/doi/10.1176/ajp.143.12.1546 | 200 (DOI resolver 403) | PARTIAL (n=10) | Abstract via search |
-| <a id="ix-09"></a>IX-09 | 14 CFR 91.17 (eCFR) | https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-A/section-91.17 | 200 | STRONG | 8 h / 0.04 |
-| <a id="ix-10"></a>IX-10 | IMO STCW Reg. VIII/1 via UK MGN 590 (M+F) Amendment 2 | https://www.gov.uk/government/publications/mgn-590-mf-amendment-2-stcw-convention-alcohol-limits | 200 | STRONG | IMO text not read |
-| <a id="ix-11"></a>IX-11 | ILO 1996, *Management of alcohol- and drug-related issues in the workplace* (ISBN 92-2-109455-3) | https://www.ilo.org/publications/management-alcohol-and-drug-related-issues-workplace | 200 | STRONG | Workplace code |
-| <a id="ix-12"></a>IX-12 | WHO SAFER initiative | https://www.who.int/initiatives/SAFER | 200 | STRONG | Population alcohol policy |
-| <a id="ix-13"></a>IX-13 | WHO 2014, *Community management of opioid overdose* (ISBN 9789241548816) | https://www.who.int/publications/i/item/9789241548816 | 200 | STRONG | Naloxone |
-| <a id="ix-14"></a>IX-14 | WHO eEML (antidotes) | https://list.essentialmeds.org/ | 200 | STRONG | Fomepizole, naloxone listed; core/complementary status check at print |
-| <a id="ix-15"></a>IX-15 | WHO fact sheet — Tobacco | https://www.who.int/news-room/fact-sheets/detail/tobacco | 200 | STRONG | No safe level |
-| <a id="ix-16"></a>IX-16 | California Poison Control System — Anticholinergic plants | https://calpoison.org/content/anticholinergic-plants | 200 | STRONG | Dose varies within/among plants |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L374 | applies:  | skip: 0 -->
+<a id="t-intoxicants--hazards-fitness-for-duty-harm-reduction-p7-b-gap-fill"></a>
+<a id="ix-01"></a>
+<a id="ix-02"></a>
+<a id="ix-03"></a>
+<a id="ix-04"></a>
+<a id="ix-05"></a>
+<a id="ix-06"></a>
+<a id="ix-07"></a>
+<a id="ix-08"></a>
+<a id="ix-09"></a>
+<a id="ix-10"></a>
+<a id="ix-11"></a>
+<a id="ix-12"></a>
+<a id="ix-13"></a>
+<a id="ix-14"></a>
+<a id="ix-15"></a>
+<a id="ix-16"></a>
 <a id="src-phase3-research-appendix-starter-l374"></a>
-
-### U. Media longevity & digital preservation (P7-c gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="ml-01"></a>ML-01 | **ISO 11798:2023** — permanence/durability of writing, printing and copying on paper | https://www.iso.org/standard/83118.html | 200 | STRONG | Paywalled |
-| <a id="ml-02"></a>ML-02 | **ISO 18901:2010** (confirmed 2025) — processed silver-gelatin B&W film stability | https://www.iso.org/standard/51029.html | 200 | STRONG | LE-500 polyester only; preview read |
-| <a id="ml-03"></a>ML-03 | **ISO 18911:2010** (confirmed 2025) — processed safety film storage practices | https://www.iso.org/standard/46602.html | 200 | STRONG | Values not read |
-| <a id="ml-04"></a>ML-04 | NARA Directive 1571 + Supplement 2 (archival storage tables) | https://www.archives.gov/files/about/policies/nara1571-s2.pdf ; https://www.archives.gov/foia/directives/nara1571.html | 200 / 200 | STRONG | 50–65 °F / 30–50% RH; no cold storage for electronic media |
-| <a id="ml-05"></a>ML-05 | IPI (RIT), *Understanding Preservation Metrics* (2007, rev. 2011) | https://s3.cad.rit.edu/ipi-assets/publications/understanding_preservation_metrics.pdf | 200 | STRONG (method) | TWPI |
-| <a id="ml-06"></a>ML-06 | Byers 2003, NIST SP 500-252, *Care and Handling of CDs and DVDs* | https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication500-252.pdf | 200 | STRONG | Reports vendor 100–200 yr claims |
-| <a id="ml-07"></a>ML-07 | NIST/Library of Congress, *Optical Disc Longevity Study* (Sep 2007) | https://www.loc.gov/preservation/resources/rt/NIST_LC_OpticalDiscLongevity.pdf | 200 | STRONG | Independent accelerated aging |
-| <a id="ml-08"></a>ML-08 | CCI Notes 19/1, longevity of recordable CDs/DVDs/Blu-rays | https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/longevity-recordable-cds-dvds.html | **READ (browser 2026-10-07)** | STRONG (source; lifetimes = estimates) | Full table: CD-R phthalocyanine/gold >100 y … BD-R dye/non-dye, DVD-RW, DVD+R DL 5–10 y |
-| <a id="ml-09"></a>ML-09 | Van Bogart 1995, *Magnetic Tape Storage and Handling* (CLIR pub54) | https://www.clir.org/pubs/reports/pub54/ | 200 | STRONG (older formats) | "at least 10 to 20 years" |
-| <a id="ml-10"></a>ML-10 | JEDEC JESD218 via SNIA *Endurance of NVMe, SAS, and SATA SSDs* white paper | https://www.snia.org/sites/default/files/SSSI/NVMe_SAS_SATA_Endurance_White_Paper.pdf ; JEDEC https://www.jedec.org/standards-documents/docs/jesd218b01 | 200 / login-gated | STRONG (spec floor) | Client 1 yr @30 °C; enterprise 3 mo @40 °C |
-| <a id="ml-11"></a>ML-11 | NDSA *Levels of Digital Preservation* v2.0 (2019; v2.1 2026) | https://ndsa.org/publications/levels-of-digital-preservation/ ; https://osf.io/2mkwx/ | 200 / 200 | STRONG (practice) | 4 levels; storage/integrity/content rows |
-| <a id="ml-12"></a>ML-12 | **ISO 14721:2025** OAIS reference model (2012 ed. withdrawn) | https://www.iso.org/standard/57284.html (2012 page → 2025) | 200 | STRONG | Cite 2025 |
-| <a id="ml-13"></a>ML-13 | Svrcek 2009, *Accelerated Life Cycle Comparison of Millenniata Archival DVD* (NAWC China Lake) | https://www.esystor.com/images/China_Lake_Full_Report.pdf | 200 | PARTIAL | **Distributor-hosted; vendor-linked**; stress comparison only |
-| <a id="ml-14"></a>ML-14 | Backblaze, *Drive Stats for 2025* | https://www.backblaze.com/blog/backblaze-drive-stats-for-2025/ | 200 | PARTIAL | Operator data; figures via search summary |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L393 | applies:  | skip: 0 -->
+<a id="u-media-longevity--digital-preservation-p7-c-gap-fill"></a>
+<a id="ml-01"></a>
+<a id="ml-02"></a>
+<a id="ml-03"></a>
+<a id="ml-04"></a>
+<a id="ml-05"></a>
+<a id="ml-06"></a>
+<a id="ml-07"></a>
+<a id="ml-08"></a>
+<a id="ml-09"></a>
+<a id="ml-10"></a>
+<a id="ml-11"></a>
+<a id="ml-12"></a>
+<a id="ml-13"></a>
+<a id="ml-14"></a>
 <a id="src-phase3-research-appendix-starter-l393"></a>
-
-### V. Recreation, exercise, arts & social time in ICE (P7-d gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="rp-01"></a>RP-01 | Stuster 2010, astronaut journals review (NTRS 20100026549) | https://ntrs.nasa.gov/citations/20100026549 | 200 | STRONG (descriptive) | Earth view 40%; recreation NPN 0.687 |
-| <a id="rp-02"></a>RP-02 | Basner et al. 2013, *PNAS*, Mars-500 sleep/activity (PMC3574912) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3574912/ | 200 | PARTIAL (n=6) | Hypokinesis; light ↓ |
-| <a id="rp-03"></a>RP-03 | Palinkas & Suedfeld 2008, *Lancet*, polar psychology (PMID 17655924) | https://pubmed.ncbi.nlm.nih.gov/17655924/ | 203 | PARTIAL | Screening tension with U7 |
-| <a id="rp-04"></a>RP-04 | Martin-Krumm et al. 2021, *Front Psychiatry*, SSBN (DOI 10.3389/fpsyt.2021.704981) | https://doi.org/10.3389/fpsyt.2021.704981 | 200 | PARTIAL (n=29) | PA did not prevent mood decline |
-| <a id="rp-05"></a>RP-05 | NASA, "Astronaut Exercise" | https://www.nasa.gov/missions/station/iss-research/astronaut-exercise/ | 200 | STRONG (operational) | ≈2 h/day |
-| <a id="rp-06"></a>RP-06 | Slack et al. 2016, BMed evidence report (NTRS 20160004365) | https://ntrs.nasa.gov/citations/20160004365 | 200 | STRONG (risk framing) | Abstract only read |
-| <a id="rp-07"></a>RP-07 | WHO 2020 guidelines on physical activity and sedentary behaviour (ISBN 9789240015128) | https://www.who.int/publications/i/item/9789240015128 | 200 | STRONG (general pop.) | Not an ICE dose |
-| <a id="rp-08"></a>RP-08 | Fancourt & Finn 2019, WHO Europe HEN 67 (NBK553773) | https://www.ncbi.nlm.nih.gov/books/NBK553773/ | 200 | PARTIAL | >900 publications; scoping |
-| <a id="rp-09"></a>RP-09 | Holt-Lunstad, Smith, Layton 2010, *PLoS Med* (PMC2910600) | https://pmc.ncbi.nlm.nih.gov/articles/PMC2910600/ | 200 | STRONG (assoc.) | OR 1.50 / 148 studies |
-| <a id="rp-10"></a>RP-10 | Odeh & Guy 2017, *Open Agriculture* (DOI 10.1515/opag-2017-0001) | https://doi.org/10.1515/opag-2017-0001 | 202 | PARTIAL | Calls for controlled ICE studies |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L408 | applies:  | skip: 0 -->
+<a id="v-recreation-exercise-arts--social-time-in-ice-p7-d-gap-fill"></a>
+<a id="rp-01"></a>
+<a id="rp-02"></a>
+<a id="rp-03"></a>
+<a id="rp-04"></a>
+<a id="rp-05"></a>
+<a id="rp-06"></a>
+<a id="rp-07"></a>
+<a id="rp-08"></a>
+<a id="rp-09"></a>
+<a id="rp-10"></a>
 <a id="src-phase3-research-appendix-starter-l408"></a>
-
-### W. Governance — deadlock, veto, emergency powers (III.3.5 gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="gv-01"></a>GV-01 | Ostrom 2009 Nobel lecture, "Beyond Markets and States" | https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf | 200 | STRONG (commons) | 8 principles; two-thirds of >100 studies |
-| <a id="gv-02"></a>GV-02 | Cox, Arnold, Villamayor Tomás 2010, *Ecology and Society* 15(4):38 | https://www.ecologyandsociety.org/vol15/iss4/art38/ | 200 | STRONG | 91 studies |
-| <a id="gv-03"></a>GV-03 | IETF RFC 7282 (2014), *On Consensus and Humming in the IETF* | https://www.rfc-editor.org/rfc/rfc7282 | 200 | PARTIAL | Rough consensus ≠ majority |
-| <a id="gv-04"></a>GV-04 | OECD 2020, *Innovative Citizen Participation and New Democratic Institutions* (DOI 10.1787/339306da-en) | https://doi.org/10.1787/339306da-en | 200 | PARTIAL | 289 cases / 763 panels |
-| <a id="gv-05"></a>GV-05 | Venice Commission CDL-AD(2020)014, states of emergency: reflections | https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-AD%282020%29014-e | 200 | STRONG (norm) | Sunset clauses |
-| <a id="gv-06"></a>GV-06 | UN HRC General Comment No. 29 (2001) | https://hrlibrary.umn.edu/gencomm/hrc29.html | 200 | STRONG (norm) | Exceptional + temporary |
-| <a id="gv-07"></a>GV-07 | Venice Commission CDL-AD(2019)005, Venice Principles (Ombudsman) | https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-AD%282019%29005-e | 200 | STRONG (norm) | Independence |
-| <a id="gv-08"></a>GV-08 | Freeman, "The Tyranny of Structurelessness" | https://www.jofreeman.com/joreen/tyranny.htm | 200 | PARTIAL (essay) | Informal elites |
-| <a id="gv-09"></a>GV-09 | Encyclopaedia Britannica, "liberum veto" | https://www.britannica.com/topic/liberum-veto | 200 | STRONG (tertiary) | Abolished 1791 |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L422 | applies:  | skip: 0 -->
+<a id="w-governance--deadlock-veto-emergency-powers-iii35-gap-fill"></a>
+<a id="gv-01"></a>
+<a id="gv-02"></a>
+<a id="gv-03"></a>
+<a id="gv-04"></a>
+<a id="gv-05"></a>
+<a id="gv-06"></a>
+<a id="gv-07"></a>
+<a id="gv-08"></a>
+<a id="gv-09"></a>
 <a id="src-phase3-research-appendix-starter-l422"></a>
-
-### X. Remains-to-nutrient — regulation, residues, consent (III.3.1 gap-fill)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="rn-01"></a>RN-01 | RCW 68.04.310 (Washington) — NOR definition | https://app.leg.wa.gov/rcw/default.aspx?cite=68.04.310 | 200 | STRONG | Statute |
-| <a id="rn-02"></a>RN-02 | RCW 68.50.110 — dispositions within reasonable time | https://app.leg.wa.gov/rcw/default.aspx?cite=68.50.110 | 200 | STRONG | Statute |
-| <a id="rn-03"></a>RN-03 | RCW 68.50.160 — right to control own disposition | https://app.leg.wa.gov/rcw/default.aspx?cite=68.50.160 | 200 | STRONG | Written, witnessed directive |
-| <a id="rn-04"></a>RN-04 | WAC 246-500-055 (eff. 2024-08-23) — NOR testing, Table 500-A | https://app.leg.wa.gov/wac/default.aspx?cite=246-500-055 | 200 | STRONG | Pathogen + 5 metals |
-| <a id="rn-05"></a>RN-05 | COMAR 09.34.13.09 (Maryland) — prohibited acts | https://regs.maryland.gov/us/md/exec/comar/09.34.13.09 | 200 | STRONG | Disease exclusions; **no food-crop use** |
-| <a id="rn-06"></a>RN-06 | Recompose / WSU, "Soil Research Pilot Study" executive summary | https://recompose.life/human-composting/soil-research-pilot-study/ | 200 | PARTIAL | **Vendor-hosted + vendor-sponsored**; n=6 |
-| <a id="rn-07"></a>RN-07 | AAAS news on the WSU study | https://www.aaas.org/news/study-provides-details-human-composting-process-set-begin-washington-state (browser read the AAAS/EurekAlert release, 17 Feb 2020; exact page URL not recorded in browser file) | **READ (browser 2026-10-07)** | PARTIAL (process facts only) | 6 bodies; skeleton in 4–7 weeks; 1.5–2 m³ compost; **no pathogen/temperature data** |
-| <a id="rn-08"></a>RN-08 | Youngquist, Mitchell, Cogger 2016, *J Environ Qual* 45:537–45 (PMID 27065401) | https://pubmed.ncbi.nlm.nih.gov/27065401/ | 203 | PARTIAL (manure) | Half-lives 0.9–16 d |
-| <a id="rn-09"></a>RN-09 | USCCB Committee on Doctrine, "On the Proper Disposition of Bodily Remains" (20 Mar 2023) | https://www.usccb.org/resources/On%20Proper%20Disposition%202023-03-20.pdf | 200 | STRONG (one body's position) | Other traditions not surveyed |
-| <a id="rn-10"></a>RN-10 | NFDA, "Natural Organic Reduction" (state list as of 2025-05-30) | https://www.nfda.org/your-business/business-resources/disposition-options/natural-organic-reduction/ | 200 | STRONG (trade-body list) | 13 states; changes |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L437 | applies:  | skip: 0 -->
+<a id="x-remains-to-nutrient--regulation-residues-consent-iii31-gap-fill"></a>
+<a id="rn-01"></a>
+<a id="rn-02"></a>
+<a id="rn-03"></a>
+<a id="rn-04"></a>
+<a id="rn-05"></a>
+<a id="rn-06"></a>
+<a id="rn-07"></a>
+<a id="rn-08"></a>
+<a id="rn-09"></a>
+<a id="rn-10"></a>
 <a id="src-phase3-research-appendix-starter-l437"></a>
-
-### Y. U1–U3 gap-fill primaries (housekeeping — previously in gap-fill files only)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="gf-01"></a>GF-01 | Clément, Bukley, Paloski 2015, AG as countermeasure, *Front Syst Neurosci* 9:92 (DOI 10.3389/fnsys.2015.00092) | https://doi.org/10.3389/fnsys.2015.00092 | 200 | PARTIAL | U2 |
-| <a id="gf-02"></a>GF-02 | Clément 2015, HRP HHC *Evidence Report — Artificial Gravity* (NTRS 20150009486) | https://ntrs.nasa.gov/citations/20150009486 | 200 | PARTIAL | U2; dose–response gap |
-| <a id="gf-03"></a>GF-03 | Clément & Pavy-Le Traon 2016, centrifugation during bed rest/dry immersion, *J Musculoskelet Neuronal Interact* (PMC5114351) | https://pmc.ncbi.nlm.nih.gov/articles/PMC5114351/ | 200 | PARTIAL | U2 |
-| <a id="gf-04"></a>GF-04 | Paloski & Charles (chairs) 2014 AG workshop, NASA/TM-2014-217394 | — | n/a | PARTIAL | **Secondary-cited** via NS-08; NTRS record not located |
-| <a id="gf-05"></a>GF-05 | Wagner et al. 2010, partial weight suspension murine model, *J Appl Physiol* (PMC3774184) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3774184/ | 200 | PARTIAL (mouse) | U2 |
-| <a id="gf-06"></a>GF-06 | Ellman et al. 2013, *J Bone Miner Res* 28:875–885 (PMC4118556) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4118556/ | 200 | PARTIAL (mouse) | U2 |
-| <a id="gf-07"></a>GF-07 | Swift et al. 2013, partial weight bearing, *Med Sci Sports Exerc* (PMID 23657172) | https://pubmed.ncbi.nlm.nih.gov/23657172/ | 203 | PARTIAL (mouse) | U2 |
-| <a id="gf-08"></a>GF-08 | Mortreux et al. 2019, muscle time course in PWB rats, *npj Microgravity* (PMC6706399) | https://pmc.ncbi.nlm.nih.gov/articles/PMC6706399/ | 200 | PARTIAL (rat) | U2 |
-| <a id="gf-09"></a>GF-09 | Semple et al. 2020, PWB in female rats (Martian analog), *Front Physiol* (PMC7145975) | https://pmc.ncbi.nlm.nih.gov/articles/PMC7145975/ | 200 | PARTIAL (rat) | First author corrected (was "Mortreux") |
-| <a id="gf-10"></a>GF-10 | Ko et al. 2020, dose-dependent skeletal deficits, *npj Microgravity* (PMC7235020) | https://pmc.ncbi.nlm.nih.gov/articles/PMC7235020/ | 200 | PARTIAL (rat) | First author corrected |
-| <a id="gf-11"></a>GF-11 | Jones 2019, "High Reliability Requires More than Providing Spares" (NTRS 20190027319) | https://ntrs.nasa.gov/citations/20190027319 | 200 | PARTIAL–STRONG | U3; gloss corrected |
-| <a id="gf-12"></a>GF-12 | Owens, Piontek, Cirillo 2020, "More Data Needed for Failure Rate Estimation, Validation, and Uncertainty Reduction" (NTRS 20205001029) | https://ntrs.nasa.gov/citations/20205001029 | 200 | STRONG (caution) | U3 |
-| <a id="gf-13"></a>GF-13 | Vega, Kulikowski, Drake 2024, "Modeling Logistics and Supportability for Crewed Missions Beyond LEO" (NTRS 20240005642) | https://ntrs.nasa.gov/citations/20240005642 | 200 | PARTIAL | U3 |
-| <a id="gf-14"></a>GF-14 | Owens & de Weck 2016, "Systems Analysis of In-Space Manufacturing Applications for the ISS and the Evolvable Mars Campaign" (NTRS 20160011570) | https://ntrs.nasa.gov/citations/20160011570 | 200 | PARTIAL | U3 representative "Owens-type" supportability locator |
-| <a id="gf-15"></a>GF-15 | Walford et al. 1992, calorically restricted diet in Biosphere 2, *PNAS* 89:11533 (PMC50586) | https://pmc.ncbi.nlm.nih.gov/articles/PMC50586/ | 200 | PARTIAL | U1 |
-
-*Families Z–AD added 2026-10-07 (gap-fill batch 4: P7-c radiation/caches, P7-d children, U4 international/faith, U5 small-band review). HTTP re-checked 2026-10-07 EDT (curl, box egress; "fetch" = read via fetch tool where curl was blocked). Reused rows (RN-09, GV-04/07/09, CE-02, PM-03, ML-02/06/10, RP-01/07/10) not re-added.*
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L459 | applies:  | skip: 0 -->
+<a id="y-u1u3-gap-fill-primaries-housekeeping--previously-in-gap-fill-files-only"></a>
+<a id="gf-01"></a>
+<a id="gf-02"></a>
+<a id="gf-03"></a>
+<a id="gf-04"></a>
+<a id="gf-05"></a>
+<a id="gf-06"></a>
+<a id="gf-07"></a>
+<a id="gf-08"></a>
+<a id="gf-09"></a>
+<a id="gf-10"></a>
+<a id="gf-11"></a>
+<a id="gf-12"></a>
+<a id="gf-13"></a>
+<a id="gf-14"></a>
+<a id="gf-15"></a>
 <a id="src-phase3-research-appendix-starter-l459"></a>
-
-### Z. Radiation effects on records media; sealed caches (P7-c follow-on, b4)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="mr-01"></a>MR-01 | IAEA 2017, *Uses of Ionizing Radiation for Tangible Cultural Heritage Conservation*, Radiation Technology Series No. 6 | https://www-pub.iaea.org/MTCD/Publications/PDF/16-17821_PUB1747_web.pdf | 200 | STRONG | 8 ± 2 kGy; books usable 10 yr later |
-| <a id="mr-02"></a>MR-02 | Moise et al. 2012, *Radiat Phys Chem* 81(8):1045–50, DOI 10.1016/j.radphyschem.2011.11.063 | https://inis.iaea.org/records/2khsf-va880 | 200 | STRONG (one lab) | <15 kGy loss below measurement uncertainty |
-| <a id="mr-03"></a>MR-03 | D'Orsi et al. 2024, *J Cultural Heritage* 70 (ENEA IRIS record) | https://iris.enea.it/handle/20.500.12079/80807 | 200 | PARTIAL | **Content via search only** |
-| <a id="mr-04"></a>MR-04 | Jeon, Lee, Park 2004, "The effects of irradiation on physicochemical characteristics of PET packaging film", *Radiat Phys Chem* 71(5):1059–1064, DOI 10.1016/j.radphyschem.2003.10.009 | https://www.sciencedirect.com/science/article/pii/S0969806X03005462 | **403** | PARTIAL | **b5: citation confirmed via Crossref metadata**; abstract figures still search only |
-| <a id="mr-05"></a>MR-05 | Corney 1960, gamma-ray exposure on camera films (OSTI 4015974) | https://www.osti.gov/biblio/4015974 | 200 | STRONG (mechanism) | Raw film fog |
-| <a id="mr-06"></a>MR-06 | Irom et al. (JPL) 2012, NAND flash TID update (NEPP) | https://nepp.nasa.gov/files/24269/12_168_JPL_Irom_Radiation%20Tests%20of%20Highly%20Scaled,%20High%20Density,%20Commercial,%20Nonvolatile%20NAND%20Flash%20Memories%20update%202012%20jpl%20pub%2012_19%2012_12%20rec%204_12_13.pdf | 200 | STRONG | Fails 55–75 krad(Si) |
-| <a id="mr-07"></a>MR-07 | NEPP, Total Dose Test Report, Micron 4G NAND (MT29F4G08AAAWP) | https://nepp.nasa.gov/files/19658/VdG08OCT_MT29F4G08AAAWP_LDC0748.pdf | 200 | STRONG (one part) | No errors to 65 krad |
-| <a id="mr-08"></a>MR-08 | Oldham et al. 2011, radiation and NAND retention (NEPP PDF) | https://nepp.nasa.gov/files/24060/TNS2011_Oldham_Retention.pdf | 200 | STRONG (direction) | |
-| <a id="mr-09"></a>MR-09 | CDC, *Acute Radiation Syndrome: Information for Clinicians* | https://www.cdc.gov/radiation-emergencies/hcp/clinical-guidance/ars.html | **READ (browser 2026-10-07)** | STRONG | Same order of magnitude via SI-25/SI-26 (ARS > 1 Gy; LD50/60 ≈ 3.5–4.0 Gy, 4.5–7 Gy with support); ARS >0.7 Gy (mild from 0.3); deaths possible at 1.2; LD50/60 2.5–5 Gy; LD100 ~10 Gy — differs from SI-25/26; cite both |
-| <a id="mr-10"></a>MR-10 | ECSS-Q-ST-60-15C Rev.1 (20 Mar 2025) | https://ecss.nl/standard/ecss-q-st-60-15c-rev-1-radiation-hardness-assurance-20-march-2025/ | 200 | STRONG (standard) | Catalogue reachable; content via search |
-| <a id="mr-11"></a>MR-11 | NASA GSFC EEE-INST-002 | https://nepp.nasa.gov/pages/EEE-INST-002.cfm | 200 | STRONG (standard) | Content via search |
-| <a id="mr-12"></a>MR-12 | MIL-PRF-131 barrier materials, water-vapour-proof | https://www.woodencrates.org/standards/MIL-PRF-131.pdf | 200 | STRONG | Secondary host |
-| <a id="mr-13"></a>MR-13 | MIL-D-3464E desiccants, activated, bagged | https://wisesorbent.com/wp-content/uploads/2022/12/MIL-D-3464E-Standard.pdf | 200 | STRONG | **Vendor-hosted** |
-| <a id="mr-14"></a>MR-14 | MIL-STD-2073-1 Method 50 (code-lookup page) | https://camphill.leidos.com/code_lookup.nsf/methods?OpenPage= | 200 | PARTIAL | **Contractor host**; standard itself not read |
-| <a id="mr-15"></a>MR-15 | Völkel, Prohaska, Potthast et al. 2020, *npj Heritage Science* 8:86 | https://www.nature.com/articles/s40494-020-00428-6 | 200 | STRONG (hazard) | Iron-gall ink acidic/oxidative |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L479 | applies:  | skip: 0 -->
+<a id="z-radiation-effects-on-records-media-sealed-caches-p7-c-follow-on-b4"></a>
+<a id="mr-01"></a>
+<a id="mr-02"></a>
+<a id="mr-03"></a>
+<a id="mr-04"></a>
+<a id="mr-05"></a>
+<a id="mr-06"></a>
+<a id="mr-07"></a>
+<a id="mr-08"></a>
+<a id="mr-09"></a>
+<a id="mr-10"></a>
+<a id="mr-11"></a>
+<a id="mr-12"></a>
+<a id="mr-13"></a>
+<a id="mr-14"></a>
+<a id="mr-15"></a>
 <a id="src-phase3-research-appendix-starter-l479"></a>
-
-### AA. Children in isolated/confined settings; play; nature substitutes (P7-d follow-on, b4)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="cp-01"></a>CP-01 | Argentina Cancillería, "Esperanza" base page | https://www.cancilleria.gob.ar/es/iniciativas/dna/antartida-argentina/bases/esperanza | 200 | STRONG (descriptive) | Families, school 1978, births |
-| <a id="cp-02"></a>CP-02 | Fisher 2018, BBC Future, Villa Las Estrellas | https://www.bbc.com/future/article/20180810-villas-las-estrellas-antarctica-base-residents-surgery | 200 | PARTIAL (journalism) | Appendix removal incl. children |
-| <a id="cp-03"></a>CP-03 | Churchill Northern Studies Centre blog, "Four in the Far North" | https://churchillscience.ca/four-in-the-far-north/ | **403** | SPECULATIVE | Not read (b5 retry 403); anecdotal |
-| <a id="cp-04"></a>CP-04 | Sprang & Silman 2013, *Disaster Med Public Health Prep* 7(1):105–10 (PMID 24618142) | https://pubmed.ncbi.nlm.nih.gov/24618142/ | 203 | PARTIAL | 30% PTSD criteria (parent report) |
-| <a id="cp-05"></a>CP-05 | Graber et al. 2021, *Child Care Health Dev* 47(2):143–153 (PMC7753247) | https://pmc.ncbi.nlm.nih.gov/articles/PMC7753247/ | 200 | PARTIAL | Rapid review, 15 studies |
-| <a id="cp-06"></a>CP-06 | Moore et al. 2020, *IJBNPA* 17:85 (PMID 32631350) | https://pubmed.ncbi.nlm.nih.gov/32631350/ | 203 | PARTIAL | n=1,472 |
-| <a id="cp-07"></a>CP-07 | UN CRC General Comment No. 17 (2013), CRC/C/GC/17 | https://archive.crin.org/docs/CRC-C-GC-17_en.pdf | 200 | STRONG (instrument) | Refworld 403 |
-| <a id="cp-08"></a>CP-08 | Gray 2011, *Am J Play* 3(4):443–463 | https://cdn2.psychologytoday.com/assets/attachments/1195/ajp-decline-play-published.pdf ; https://www.museumofplay.org/journalofplay/issues/volume-3-number-4/ | 200 / 200 | PARTIAL (argument) | Author-distributed PDF |
-| <a id="cp-09"></a>CP-09 | Brussoni et al. 2015, *IJERPH* 12(6):6423–54 (PMID 26062038) | https://pubmed.ncbi.nlm.nih.gov/26062038/ | 203 | PARTIAL | Risky outdoor play review |
-| <a id="cp-10"></a>CP-10 | WHO 2019 under-5 PA / sedentary / sleep guidelines (ISBN 9789241550536) — news release | https://www.who.int/en/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more | 200 | STRONG (guideline) | ≥180 min/day |
-| <a id="cp-11"></a>CP-11 | Ulrich 1984, *Science* 224:420–1 (PMID 6143402) | https://pubmed.ncbi.nlm.nih.gov/6143402/ | 203 | PARTIAL (n=46) | Window view |
-| <a id="cp-12"></a>CP-12 | Dadvand et al. 2015, *PNAS* 112:7937–42 (PMC4491800) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4491800/ | 200 | PARTIAL (observational) | n=2,593 |
-| <a id="cp-13"></a>CP-13 | Browning et al. 2020, *Front Psychol* 10:2667 (PMC6974516) | https://pmc.ncbi.nlm.nih.gov/articles/PMC6974516/ | 200 | PARTIAL (adults) | VR held mood steady |
-| <a id="cp-14"></a>CP-14 | Chan et al. 2026, Horticulture-based interventions on students' well-being: SR, *Education Sciences* 16(5):723 | https://www.mdpi.com/2227-7102/16/5/723 | 403 curl / 200 fetch | PARTIAL | **b5: read** (15 studies, > 2,000 pupils; mostly non-randomised) |
-| <a id="cp-15"></a>CP-15 | Terrapin Bright Green, *14 Patterns of Biophilic Design* | https://www.terrapinbrightgreen.com/reports/14-patterns/ | 200 | SPECULATIVE | **Consultancy**; not read |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L515 | applies:  | skip: 0 -->
+<a id="aa-children-in-isolatedconfined-settings-play-nature-substitutes-p7-d-follow-on-b4"></a>
+<a id="cp-01"></a>
+<a id="cp-02"></a>
+<a id="cp-03"></a>
+<a id="cp-04"></a>
+<a id="cp-05"></a>
+<a id="cp-06"></a>
+<a id="cp-07"></a>
+<a id="cp-08"></a>
+<a id="cp-09"></a>
+<a id="cp-10"></a>
+<a id="cp-11"></a>
+<a id="cp-12"></a>
+<a id="cp-13"></a>
+<a id="cp-14"></a>
+<a id="cp-15"></a>
 <a id="src-phase3-research-appendix-starter-l515"></a>
-
-### AC. Faith & non-religious positions on disposal (alphabetical, unranked; b4)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="fp-01"></a>FP-01 | Kitáb-i-Aqdas, notes on burial law (Bahá'í Reference Library) | https://reference.bahai.org/en/t/b/KA/ka-166.html | 200 | STRONG | Precludes cremation; one-hour journey |
-| <a id="fp-02"></a>FP-02 | Kitáb-i-Aqdas text (bahai.org library) | https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/6 | 200 | STRONG | Burial-ring verse |
-| <a id="fp-03"></a>FP-03 | The Buddhist Society (UK), "Buddhist Funerals" | https://www.thebuddhistsociety.org/page/buddhist-funerals | 200 | STRONG / PARTIAL | Diverse; ≥3.5 days in some traditions |
-| <a id="fp-04"></a>FP-04 | CDF, *Ad resurgendum cum Christo* (15 Aug 2016) | https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20160815_ad-resurgendum-cum-christo_en.html | 200 | STRONG | With RN-09 (USCCB on AH/NOR) |
-| <a id="fp-05"></a>FP-05 | Greek Orthodox Metropolis of Boston, Official Archpastoral Guidelines (2012) | https://boston.goarch.org/news/metropolis_news/2012/867.html | 200 | STRONG | Reproduces GOARCH guideline |
-| <a id="fp-06"></a>FP-06 | GOARCH, "Regarding Suicides and Cremation" | https://www.goarch.org/-/regarding-suicides-and-cremation | **403** | — | **Not read** (b5 retry 403) |
-| <a id="fp-07"></a>FP-07 | Pāraskara Gṛhya Sūtra III.10, tr. Oldenberg, SBE 29 | https://sacred-texts.com/hin/sbe29/sbe29200.htm | 200 | STRONG (classical) | Child <2 buried |
-| <a id="fp-08"></a>FP-08 | *Final Rites — Antyeshti* guide (hinduspeakers.org PDF) | https://www.hinduspeakers.org/wp-content/uploads/2023/05/Final-rites-Antyeshti-Book-022709.pdf | 200 | PARTIAL | **Community guide; publisher unclear** |
-| <a id="fp-09"></a>FP-09 | Humanists UK, non-religious funerals FAQ | https://humanists.uk/ceremonies/non-religious-funerals/faqs/ | 200 | STRONG | No doctrinal method |
-| <a id="fp-10"></a>FP-10 | General Iftaa' Department (Jordan), Fatwa 4482 (15 Jun 2026) | https://aliftaa.jo/en-fatwas/4482/It-Is-Forbidden-to-Cremate-the-Body-of-the-Deceased- | 200 | STRONG (one body) | Cremation forbidden even under pressure |
-| <a id="fp-11"></a>FP-11 | Ṣaḥīḥ al-Bukhārī 1315 | https://sunnah.com/bukhari:1315 | 200 | STRONG | "Hurry up" |
-| <a id="fp-12"></a>FP-12 | Damascus Univ. J. Legal Sciences, human composting in Islamic law | https://journal.damascusuniversity.edu.sy/index.php/legj/en/article/view/12806 | **000** | — | **Not read** (b5 retry 504/000) |
-| <a id="fp-13"></a>FP-13 | Rabbinical Assembly, *Guide to Jewish Funeral Practice* | https://www.rabbinicalassembly.org/guide-jewish-funeral-practice | 200 | STRONG | ≤24 h preferred |
-| <a id="fp-14"></a>FP-14 | Kalmanofsky 2017, *Alternative Kevura Methods* (RA) | https://www.rabbinicalassembly.org/sites/default/files/alternative-burial-jeremy-kalmanofsky.pdf | 200 | PARTIAL | CJLS status not verified |
-| <a id="fp-15"></a>FP-15 | CCAR Responsum 5786.1, "Alternatives to Traditional Burial" | https://www.ccarnet.org/ccar-responsa/5786-1-alternatives-to-traditional-burial/ | 200 | STRONG | NOR as initial interment + reburial |
-| <a id="fp-16"></a>FP-16 | Church of Jesus Christ of LDS, *General Handbook* §38.7.2 | https://www.churchofjesuschrist.org/study/manual/general-handbook/38-church-policies-and-guidelines?lang=eng | 200 | STRONG | Family decides |
-| <a id="fp-17"></a>FP-17 | SGPC, *Sikh Rehat Maryada* (English) | https://www.sandiegogurdwara.org/SikhRehat_SGPC_English.pdf | 200 | STRONG | **Gurdwara host** |
-| <a id="fp-18"></a>FP-18 | *Encyclopaedia Iranica*, "Corpse, disposal of, in Zoroastrianism" | https://www.iranicaonline.org/articles/corpse-disposal-of-in-zoroastrianism/ | 200 | STRONG (scholarly) | Internal disagreement |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L538 | applies:  | skip: 0 -->
+<a id="ac-faith--non-religious-positions-on-disposal-alphabetical-unranked-b4"></a>
+<a id="fp-01"></a>
+<a id="fp-02"></a>
+<a id="fp-03"></a>
+<a id="fp-04"></a>
+<a id="fp-05"></a>
+<a id="fp-06"></a>
+<a id="fp-07"></a>
+<a id="fp-08"></a>
+<a id="fp-09"></a>
+<a id="fp-10"></a>
+<a id="fp-11"></a>
+<a id="fp-12"></a>
+<a id="fp-13"></a>
+<a id="fp-14"></a>
+<a id="fp-15"></a>
+<a id="fp-16"></a>
+<a id="fp-17"></a>
+<a id="fp-18"></a>
 <a id="src-phase3-research-appendix-starter-l538"></a>
-
-### AD. Small-band review options (U5 / III.3.5 follow-on, b4)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="sr-01"></a>SR-01 | Leeson 2007, *J Polit Econ* 115(6):1049–94 | https://www.peterleeson.com/An-arrgh-chy.pdf | 200 | STRONG | Articles, quartermaster, recall |
-| <a id="sr-02"></a>SR-02 | AAD Station Leader duty statement | https://jobs.antarctica.gov.au/site/assets/files/1078/station_leader_-_job_description-1.pdf | 200 | STRONG | Inspector + Special Constable |
-| <a id="sr-03"></a>SR-03 | AAD magazine 3 (2002), laws of the AAT | https://www.antarctica.gov.au/magazine/issue-3-autumn-2002/feature/the-laws-of-the-australian-antarctic-territory/ | 200 | STRONG | |
-| <a id="sr-04"></a>SR-04 | USMS, "U.S. Marshals Make Legal Presence in Antarctica" | https://www.usmarshals.gov/who-we-are/history/historical-reading-room/us-marshals-make-legal-presence-antarctica | 403 curl / 200 fetch | STRONG | Special deputies since 1989 |
-| <a id="sr-05"></a>SR-05 | Antarctic Treaty (1959) Art. VII | https://documents.ats.aq/keydocs/vol_1/vol1_2_AT_Antarctic_Treaty_e.pdf | 200 | STRONG | Observer access |
-| <a id="sr-06"></a>SR-06 | Hutterites.org, "Organizational Structure" | https://hutterites.org/day-to-day/structure/ | 403 curl / 200 fetch | STRONG (community) | |
-| <a id="sr-07"></a>SR-07 | Hutterites.org, "Decision Making" | https://hutterites.org/day-to-day/structure/decision-making/ | 403 curl / 200 fetch | STRONG (community) | Tie → lot |
-| <a id="sr-08"></a>SR-08 | Alberti 2014, *PLoS ONE* 9:e91510 (PMC3953443) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3953443/ | 200 | PARTIAL (model) | 127 / 158 · *2026-10-09:* full text read — Johnson ≈6 decision units / nested hierarchies; Hutterite adult males at fission 16.4 vs 8.3 without (TH gap-fill §3, §8) |
-| <a id="sr-09"></a>SR-09 | Ben-Rafael 1997, *Communal Societies* 17(1) | https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1663&context=communalsocieties | 200 | PARTIAL | Assembly decay; rotation abolished |
-| <a id="sr-10"></a>SR-10 | *Britannica*, "dokimasia" | https://www.britannica.com/topic/dokimasia | 200 | PARTIAL | Excerpt only |
-| <a id="sr-11"></a>SR-11 | IOA *Standards of Practice* (Oct 2009) | https://www.ombudsassociation.org/assets/docs/IOA_Standards_of_Practice_Oct09.pdf | 200 | STRONG (standard) | Newer edition? check at print |
-| <a id="sr-12"></a>SR-12 | Well-being of Future Generations (Wales) Act 2015, s.18 | https://www.legislation.gov.uk/anaw/2015/2/section/18 | 200 | STRONG | |
-| <a id="sr-13"></a>SR-13 | Jefferson to Madison, 6 Sep 1789 (Founders Online) | https://founders.archives.gov/documents/Jefferson/01-15-02-0375-0003 | 202 curl / 200 fetch | STRONG (argument) | 19-yr expiry — do not reuse number |
-| <a id="sr-14"></a>SR-14 | *The Leader's Guide to After-Action Reviews* (Dec 2013) | https://fs-prod-nwcg.s3.us-gov-west-1.amazonaws.com/s3fs-public/2023-06/army-leaders-guide-to-aar.pdf | 200 | STRONG | NWCG-hosted copy |
-| <a id="sr-15"></a>SR-15 | Leviatan 1978, "Organizational Effects of Managerial Turnover in Kibbutz Production Branches", *Human Relations* 31(11):1001–1018, DOI 10.1177/001872677803101105 | https://journals.sagepub.com/doi/10.1177/001872677803101105 ; https://api.crossref.org/works/10.1177/001872677803101105 | 403 publisher / 200 Crossref | PARTIAL | **b5: abstract read**: rotation "not less (and maybe more) effective"; full text not read |
-
-*Families AE–AH added 2026-10-07 (gap-fill batch 5). HTTP re-checked 2026-10-07 EDT (curl, box egress; RG-23 000 on first pass → 200 on retry). "fetch" = read via fetch tool where curl was blocked. Strength ratings live in each gap-fill file's tables; this column gives the source-type flag only.*
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L602 | applies:  | skip: 0 -->
+<a id="ad-small-band-review-options-u5--iii35-follow-on-b4"></a>
+<a id="sr-01"></a>
+<a id="sr-02"></a>
+<a id="sr-03"></a>
+<a id="sr-04"></a>
+<a id="sr-05"></a>
+<a id="sr-06"></a>
+<a id="sr-07"></a>
+<a id="sr-08"></a>
+<a id="sr-09"></a>
+<a id="sr-10"></a>
+<a id="sr-11"></a>
+<a id="sr-12"></a>
+<a id="sr-13"></a>
+<a id="sr-14"></a>
+<a id="sr-15"></a>
 <a id="src-phase3-research-appendix-starter-l602"></a>
-
-### AF. Ageing of seals/desiccants, inks, microfilm; chronic low-dose radiation (P7-c follow-on, b5)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="si-01"></a>SI-01 | ASTM F1980-21, Accelerated Aging of Sterile Barrier Systems (store page with scope) | https://store.astm.org/f1980-21.html | 200 | per file | 200 (scope/sections; full text paywalled) |
-| <a id="si-02"></a>SI-02 | ASTM F88/F88M-21, Seal Strength of Flexible Barrier Materials | https://store.astm.org/f0088_f0088m-21.html | 200 | per file | 200 (preview) |
-| <a id="si-03"></a>SI-03 | SERDP-ESTCP, Nanotechnology for the Solid Waste Reduction of Military Food Packaging | https://serdp-estcp.mil/projects/details/29948418-47e8-46b8-beff-7e09fd569231 | 200 | per file | 200 |
-| <a id="si-04"></a>SI-04 | MIL-I-8835A w/ Notice 1, Indicator, Humidity, Card, Chemically Impregnated | https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-I/download.php?spec=MIL-I-8835A_NOTICE-1.010091.pdf | 200 | per file | 200 (secondary host) |
-| <a id="si-05"></a>SI-05 | MS20003C, Indicator Humidity Card Three Spot Impregnated (catalogue page) | https://everyspec.com/MS-Specs/MS2/MS20000-MS20999/MS20003C_7363/ | 200 | per file | 200 (**metadata only**) |
-| <a id="si-06"></a>SI-06 | ISO 11798:2023 (catalogue + abstract) | https://www.iso.org/standard/83118.html | 200 | per file | 200 |
-| <a id="si-07"></a>SI-07 | ISO 11798:2023 preview PDF | https://cdn.standards.iteh.ai/samples/83118/34a44948691a460b9cf688beb63644a1/ISO-11798-2023.pdf | 200 | per file | 200 (preview; reseller host) |
-| <a id="si-08"></a>SI-08 | Iron-gall inks: degradation mechanisms and conservation treatments, *npj Heritage Science* (2022) | https://www.nature.com/articles/s40494-022-00779-2 | 200 | per file | 200 |
-| <a id="si-09"></a>SI-09 | The Iron Gall Ink Website (RCE) | https://www.irongallink.org/ | 200 | per file | 200 |
-| <a id="si-10"></a>SI-10 | PSAP, Inks and Other Media | https://psap.library.illinois.edu/collection-id-guide/inkothermedia | 200 | per file | 200 |
-| <a id="si-11"></a>SI-11 | Lightfastness of modern fountain pen inks, *npj Heritage Science* (2025) | https://www.nature.com/articles/s40494-025-01923-4 | 200 | per file | 200 |
-| <a id="si-12"></a>SI-12 | ISO 18901:2010 preview PDF | https://cdn.standards.iteh.ai/samples/51029/98eeb0c2dc1944c8ad8ac647494eea22/ISO-18901-2010.pdf | 200 | per file | 200 (preview; reseller host) |
-| <a id="si-13"></a>SI-13 | ISO 18901:2010 catalogue | https://www.iso.org/standard/51029.html | 200 | per file | 200 |
-| <a id="si-14"></a>SI-14 | ISO 18911:2010 preview PDF | https://cdn.standards.iteh.ai/samples/46602/38383d2ebcb341d48d93a4b76d8498e0/ISO-18911-2010.pdf | 200 | per file | 200 (preview; reseller host) |
-| <a id="si-15"></a>SI-15 | Smithsonian Institution Archives, Published environmental standards (summary) | https://siarchives.si.edu/sites/default/files/pdfs/SummaryStorageStandards%5F0.pdf | 200 | per file | 200 |
-| <a id="si-16"></a>SI-16 | PSAP, Microforms | https://psap.library.illinois.edu/collection-id-guide/microform | 200 | per file | 200 |
-| <a id="si-17"></a>SI-17 | "A survey of blemishes on processed microfilm", J. Res. NBS (PMC6640547) | https://pmc.ncbi.nlm.nih.gov/articles/PMC6640547/ | 200 | per file | 200 |
-| <a id="si-18"></a>SI-18 | NARA Preservation Programs, Microfilm (emergency) | https://www.archives.gov/files/preservation/records-emergency/pdf/microfilm.pdf | 200 | per file | 200 |
-| <a id="si-19"></a>SI-19 | UNSCEAR 2024 Report Vol. I | https://www.unscear.org/unscear/uploads/documents/unscear-reports/UNSCEAR_2024_Report_Vol.I.pdf | 200 | per file | 200 |
-| <a id="si-20"></a>SI-20 | UNSCEAR 2000 Report Vol. I | https://www.unscear.org/unscear/uploads/documents/unscear-reports/UNSCEAR_2000_Report_Vol.I.pdf | 200 | per file | 200 |
-| <a id="si-21"></a>SI-21 | Kniffin 2002, Terrestrial Sources of X-Ray Radiation and Their Effects on NASA Flight Hardware (NEPP) | https://nepp.nasa.gov/files/26937/2002-561-Kniffin-final-paper-x-ray-TID-TN37002.pdf | 200 | per file | 200 |
-| <a id="si-22"></a>SI-22 | ENEA, Gamma irradiation for Cultural Heritage conservation: new vs old paper | https://iris.enea.it/retrieve/80b332c2-d2e8-443f-b317-d604c1e94047/Gamma%20irradiation%20for%20Cultural%20Heritage%20conservation_%20Comparison%20of%20the%20side%20effects%20on%20new%20and%20old%20paper.pdf | 200 | per file | 200 |
-| <a id="si-23"></a>SI-23 | Krstić et al. 2025, Radiation disinfection of library books (chapter, Sapienza IRIS) | https://iris.uniroma1.it/retrieve/6d56a789-fdd6-4085-b4c7-498de20aed67/Krstic_Radiation_2025.pdf | 200 | per file | 200 |
-| <a id="si-24"></a>SI-24 | Nozawa, Ikoma, Okano 2002, Damage to High Speed Color Negative Films from Natural Background Radiation, JIST 46(3):270–276 | https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/jist/46/3/art00011 | 200 | per file | 200 |
-| <a id="si-25"></a>SI-25 | Medical management of the acute radiation syndrome (PMC3863169) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3863169/ | 200 | per file | 200 (MR-09 alternate) |
-| <a id="si-26"></a>SI-26 | ORISE REAC/TS Fact Sheet for Medical Providers (ARS) | https://orise.orau.gov/reacts/resources/documents/factsheet.pdf | 200 | per file | 200 (MR-09 alternate) |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L633 | applies:  | skip: 0 -->
+<a id="af-ageing-of-sealsdesiccants-inks-microfilm-chronic-low-dose-radiation-p7-c-follow-on-b5"></a>
+<a id="si-01"></a>
+<a id="si-02"></a>
+<a id="si-03"></a>
+<a id="si-04"></a>
+<a id="si-05"></a>
+<a id="si-06"></a>
+<a id="si-07"></a>
+<a id="si-08"></a>
+<a id="si-09"></a>
+<a id="si-10"></a>
+<a id="si-11"></a>
+<a id="si-12"></a>
+<a id="si-13"></a>
+<a id="si-14"></a>
+<a id="si-15"></a>
+<a id="si-16"></a>
+<a id="si-17"></a>
+<a id="si-18"></a>
+<a id="si-19"></a>
+<a id="si-20"></a>
+<a id="si-21"></a>
+<a id="si-22"></a>
+<a id="si-23"></a>
+<a id="si-24"></a>
+<a id="si-25"></a>
+<a id="si-26"></a>
 <a id="src-phase3-research-appendix-starter-l633"></a>
-
-### AG. Child outcomes in isolation/remoteness; homeschooling; green substitutes (P7-d follow-on, b5)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="co-01"></a>CO-01 | Clarín (2022), "Un año en la Antártida: cómo viven las 9 familias de la Base Esperanza" | https://www.clarin.com/familias/ano-antartida-viven-9-familias-base-esperanza_0_yliXSSgerL.html | 200 | per file | 200 |
-| <a id="co-02"></a>CO-02 | Diario Río Negro, "Se graduaron en la Antártida…" | https://www.rionegro.com.ar/sociedad/se-graduaron-en-la-antartida-y-cuentan-sus-experiencias-educativas-de-ciencia-y-soberania-3331425/ | 200 | per file | 200 |
-| <a id="co-03"></a>CO-03 | "Psychological Hibernation in Antarctica", *Front Psychol* 2018 | https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.02235/full | 200 | per file | 200 |
-| <a id="co-04"></a>CO-04 | Alcon et al. 2024, Effects of the COVID-19 Pandemic on Early Childhood Development and Mental Health: SR & MA, *Psychol Int* 6(4):62 | https://www.mdpi.com/2813-9844/6/4/62 | 403 | per file | **fetch tool** (curl 403) |
-| <a id="co-05"></a>CO-05 | Mental health and quality of life in children and adolescents during COVID-19: SR of longitudinal studies, *Front Public Health* 2023 | https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2023.1275917/full | 200 | per file | 200 |
-| <a id="co-06"></a>CO-06 | Cadime et al. 2024, "Living the first years in a pandemic…", *J Child Lang* | https://www.cambridge.org/core/journals/journal-of-child-language/article/living-the-first-years-in-a-pandemic-childrens-linguistic-development-and-related-factors-in-and-out-of-the-covid19-lockdowns/B717081D061524665FD570C710C97335 | 200 | — | 200 (abstract not parsed; findings search only) |
-| <a id="co-07"></a>CO-07 | Ching et al. 2025, *JCPP* review (pre-existing conditions) | https://acamh.onlinelibrary.wiley.com/doi/full/10.1111/jcpp.14117 | **READ (browser 2026-10-07)** (OA) | STRONG (SR/MA) | No significant pooled change; high heterogeneity; varies by individual |
-| <a id="co-08"></a>CO-08 | "Prolonged COVID-19 related effects on early language development", *Early Hum Dev* 2024 | https://www.sciencedirect.com/science/article/pii/S0378378224001506 | 403 | — | **403, search only** |
-| <a id="co-09"></a>CO-09 | Centre for Community Child Health (2017), *Reporting the Health and Development of Children in Rural and Remote Australia* | https://www.ccch.org.au/media/k3rltxgw/reporting-health-development-children-rural-remote-aus-2017.pdf | 200 | per file | 200 |
-| <a id="co-10"></a>CO-10 | LSIC Early Childhood Report, Summary (Mar 2026), QUT ePrints | https://eprints.qut.edu.au/259312/751/LSIC_ECR_SummaryReport_March2026.pdf | 200 | per file | 200 |
-| <a id="co-11"></a>CO-11 | AIHW, *Australia's welfare 2017*, ch. 7.4 | https://web.archive.org/web/2025id_/https://www.aihw.gov.au/getmedia/7cf04a07-1544-43d0-a694-026c8a959b3c/aihw-australias-welfare-2017-chapter7-4.pdf.aspx | **READ (browser 2026-10-07)** (Wayback; live 403) | PARTIAL (confounded) | 66% Indigenous Very-remote vulnerable; non-Indigenous remote = lowest vulnerability |
-| <a id="co-12"></a>CO-12 | SPERA *AIJRE* article 576 (School of the Air) | https://journal.spera.asn.au/index.php/AIJRE/article/view/576/659 | 200 | — | 200 (content not matched; search only) |
-| <a id="co-13"></a>CO-13 | ABC News (6 Mar 2025), School of the Air in-school week, Alice Springs | https://www.abc.net.au/news/2025-03-06/remote-kids-school-of-the-air-in-school-week-alice-springs/105002082 | 403 | — | **403, search only** |
-| <a id="co-14"></a>CO-14 | Medlin 2013, "Homeschooling and the Question of Socialization Revisited", *Peabody J Educ* | https://www.stetson.edu/artsci/psychology/media/medlin-socialization-2013.pdf | 200 | per file | 200 |
-| <a id="co-15"></a>CO-15 | Ray 2017, SR of empirical research on homeschooling, *J School Choice* | https://www.tandfonline.com/doi/full/10.1080/15582159.2017.1395638 | **ABSTRACT READ (browser 2026-10-07)** | PARTIAL — bias flag (NHERI advocate author) | Mostly positive outcomes reported |
-| <a id="co-16"></a>CO-16 | ERIC ED573489, Social Skills and Satisfaction with Social Relationships in Home-, Private- and Public-Schooled Children | https://files.eric.ed.gov/fulltext/ED573489.pdf | 200 | per file | 200 |
-| <a id="co-17"></a>CO-17 | Michinobu 2017, The Wellbeing of Children Living on a Remote Japanese Island, *J Jpn Soc Dev Psychol* 28(4):202–209 | https://www.jstage.jst.go.jp/article/jjdp/28/4/28_202/_article/-char/en | 200 | per file | 200 |
-| <a id="co-18"></a>CO-18 | "Living on a Rural Island: Children Identify Assets…", *Children, Youth and Environments* | https://journals.uc.edu/index.php/cye/en/article/view/6530 | 200 | per file | 200 (content via search) |
-| <a id="co-19"></a>CO-19 | Ohly et al. 2016, SR of school gardening, *BMC Public Health* 16:286 | https://knowledge.lancashire.ac.uk/id/eprint/15513/1/ohly.pdf | 200 | per file | 200 |
-| <a id="co-20"></a>CO-20 | Vella-Brodrick & Gilowska 2022, Effects of Nature (Greenspace) on Cognitive Functioning in School Children and Adolescents, *Educ Psychol Rev* | https://link.springer.com/article/10.1007/s10648-022-09658-5 | 200 | per file | **fetch tool** (curl 200, short page) |
-| <a id="co-21"></a>CO-21 | Horticultural curriculum RCT (SSRN 5092341) | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5092341 | **ABSTRACT READ (browser 2026-10-07)** | PARTIAL (preprint RCT) | 120 pupils; improved school subjective well-being; hope interaction |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L659 | applies:  | skip: 0 -->
+<a id="ag-child-outcomes-in-isolationremoteness-homeschooling-green-substitutes-p7-d-follow-on-b5"></a>
+<a id="co-01"></a>
+<a id="co-02"></a>
+<a id="co-03"></a>
+<a id="co-04"></a>
+<a id="co-05"></a>
+<a id="co-06"></a>
+<a id="co-07"></a>
+<a id="co-08"></a>
+<a id="co-09"></a>
+<a id="co-10"></a>
+<a id="co-11"></a>
+<a id="co-12"></a>
+<a id="co-13"></a>
+<a id="co-14"></a>
+<a id="co-15"></a>
+<a id="co-16"></a>
+<a id="co-17"></a>
+<a id="co-18"></a>
+<a id="co-19"></a>
+<a id="co-20"></a>
+<a id="co-21"></a>
 <a id="src-phase3-research-appendix-starter-l659"></a>
-
-### AH. Faith positions on new disposal methods (alphabetical, unranked; b5)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="fa-01"></a>FA-01 | Research Dept. of the Universal House of Justice (comp. 2020), *Bahá'í Burial and Related Laws* (Bahá'í Publications Australia) | https://bahai-library.com/pdf/compilations/compilation_bahai_burial_laws.pdf | 200 | per file | 200 (secondary host of official compilation) |
-| <a id="fa-02"></a>FA-02 | Shurpin, Y., "Is Human Composting Permitted in Judaism?", Chabad.org | https://www.chabad.org/library/article_cdo/aid/6067395/jewish/Is-Human-Composting-Permitted-in-Judaism.htm | 403 (curl 403) → **READ (browser 2026-10-07)** confirms | per file | **fetch tool** (curl 403); "intentionally composting a body for utilitarian purposes is prohibited" |
-| <a id="fa-03"></a>FA-03 | The Forward (9 Dec 2022), "Jewish law forbids human composting, but for some Jews it's the way to go" | https://forward.com/news/527817/jewish-human-composting-rabbis-halacha-burial-cremation/ | 200 | per file | 200 |
-| <a id="fa-04"></a>FA-04 | Rabbinical Assembly, "Alternate Kevurah Methods" source sheet | https://www.rabbinicalassembly.org/sites/default/files/teshuvot/alternate-kevurah-methods-source-sheet.pdf | 200 | per file | 200 |
-| <a id="fa-05"></a>FA-05 | IslamWeb fatwa 84867, "Cremation in Islam" (2002) | https://islamweb.net/en/fatwa/84867/ | 200 | per file | 200 |
-| <a id="fa-06"></a>FA-06 | Dar al-Ifta al-Misriyyah, "Does Islam permit the cremation of the dead?" | https://www.dar-alifta.org/en/article/details/179/does-islam-permit-the-cremation-of-the-dead | 200 | per file | 200 |
-| <a id="fa-07"></a>FA-07 | IslamQA 398094, "What is the ruling on environmentally-friendly burial ("tree-pod burial")?" | https://islamqa.info/en/answers/398094 | 200 | per file | 200 |
-| <a id="fa-08"></a>FA-08 | AboutIslam, "Coronavirus: North American Fiqh Council's Statements on Prayers and Funerals" (COVID) | https://aboutislam.net/counseling/ask-the-scholar/prayer/coronavirus-north-american-fiqh-councils-statements-on-prayers-and-funerals/ | 200 | per file | 200 (republished) |
-| <a id="fa-09"></a>FA-09 | McNeill, Buckley, Pouwhare 2024, "Decolonizing Indigenous Burial Practices in Aotearoa, New Zealand: A Tribal Case Study", *OMEGA* (PMC11017688) | https://pmc.ncbi.nlm.nih.gov/articles/PMC11017688/ | 200 | per file | 200 |
-| <a id="fa-10"></a>FA-10 | LINK 2022 Conference Proceedings, "Urupā Tautaiao: Revitalising ancient customs and practices for the modern world" | https://ojs.aut.ac.nz/linksymposium/article/view/178 | 200 | per file | 200 |
-| <a id="fa-11"></a>FA-11 | The Spinoff (8 Aug 2023), "Inside the rise of eco-friendly deaths" | https://thespinoff.co.nz/business/08-08-2023/inside-the-rise-of-eco-friendly-deaths | 200 | per file | 200 (news; status may have changed) |
-| <a id="fa-12"></a>FA-12 | Kokugakuin University Digital Museum, "Shinsōsai (Shinto Funeral Rites)" | https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8905 | 200 | per file | 200 |
-| <a id="fa-13"></a>FA-13 | Kenney, E. 2000, "Shinto Funerals in the Edo Period", *Japanese Journal of Religious Studies* 27(3–4) | https://nirc.nanzan-u.ac.jp/journal/6/article/1037/pdf/download | 200 | per file | 200 |
-
-*Family AI added 2026-10-07 (flag resolutions — user instruction: settle decisions from research). HTTP checked 2026-10-07 EDT (curl, box egress; PubMed 203 pages read via NCBI E-utilities). Strength ratings live in [`phase3-flag-resolutions.md`](../06-project-log/research-log/phase3-flag-resolutions.md); this column gives the source-type flag only.*
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L679 | applies:  | skip: 0 -->
+<a id="ah-faith-positions-on-new-disposal-methods-alphabetical-unranked-b5"></a>
+<a id="fa-01"></a>
+<a id="fa-02"></a>
+<a id="fa-03"></a>
+<a id="fa-04"></a>
+<a id="fa-05"></a>
+<a id="fa-06"></a>
+<a id="fa-07"></a>
+<a id="fa-08"></a>
+<a id="fa-09"></a>
+<a id="fa-10"></a>
+<a id="fa-11"></a>
+<a id="fa-12"></a>
+<a id="fa-13"></a>
 <a id="src-phase3-research-appendix-starter-l679"></a>
-
-### AI. Flag resolutions — band genetics (FR-01..21) + Revision Board tie (FR-22..36)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="fr-01"></a>FR-01 | Mills LS, Allendorf FW 1996, "The one-migrant-per-generation rule in conservation and management", *Conserv Biol* 10(6):1509–1518, DOI 10.1046/j.1523-1739.1996.10061509.x | https://umimpact.umt.edu/en/publications/la-regla-de-un-migrante-por-generacion-en-conservacion-y-manejo/ | 200 (abstract; Wiley 403) | per file | Flag 1 genetics |
-| <a id="fr-02"></a>FR-02 | Frankham R 2015, "Genetic rescue of small inbred populations: meta-analysis reveals large and consistent benefits of gene flow", *Mol Ecol* 24:2610–2618, DOI 10.1111/mec.13139 | https://publications.australian.museum/genetic-rescue-of-small-inbred-populations-meta-analysis-reveals-large-and-consistent-benefits-of-gene-flow/ | 200 | per file | Flag 1 genetics |
-| <a id="fr-03"></a>FR-03 | Frankham R et al. 2011, "Predicting the probability of outbreeding depression", *Conserv Biol* 25:465–475, DOI 10.1111/j.1523-1739.2011.01662.x | https://researchers.mq.edu.au/en/publications/predicting-the-probability-of-outbreeding-depression/ ; https://science.umd.edu/biology/fensterlab/PDF/Frankham%20et%20al%202011%20Predicting%20OD%20CB.pdf | 200 / 200 | per file | Flag 1 genetics |
-| <a id="fr-04"></a>FR-04 | FAO 2013, *In vivo conservation of animal genetic resources*, FAO Animal Production and Health Guidelines No. 14 | https://www.fao.org/4/i3327e/i3327e.pdf | 200 | per file | Flag 1 genetics |
-| <a id="fr-05"></a>FR-05 | FAO/UNEP Expert Consultation (1980), *Conservation of the Genetic Resources of Fish: Problems and Recommendations*, FAO Fisheries Technical Paper 217 | https://www.fao.org/4/AD013E/AD013E04.htm | 200 | per file | Flag 1 genetics |
-| <a id="fr-06"></a>FR-06 | FAO 2012, *Cryoconservation of animal genetic resources*, FAO Animal Production and Health Guidelines No. 12 | https://www.fao.org/4/i3017e/i3017e.pdf | 200 (text read) | per file | Flag 1 genetics |
-| <a id="fr-07"></a>FR-07 | WAZA Magazine Vol 12 (2011), *Towards Sustainable Population Management* | https://www.waza.org/wp-content/uploads/2019/02/WAZA_Magazine12.pdf | 200 | per file | Flag 1 genetics |
-| <a id="fr-08"></a>FR-08 | Lacy RC 2013, "Achieving true sustainability of zoo populations", *Zoo Biol* 32(1):19–26, DOI 10.1002/zoo.21029, PMID 22753040 | https://pubmed.ncbi.nlm.nih.gov/22753040/ | 203 PubMed; abstract read via NCBI E-utilities | per file | Flag 1 genetics |
-| <a id="fr-09"></a>FR-09 | Che-Castaldo JP et al. 2019, "Patterns in the long-term viability of North American zoo populations", *Zoo Biol* 38(1):78–94, DOI 10.1002/zoo.21471, PMID 30609112 | https://pubmed.ncbi.nlm.nih.gov/30609112/ | 203 PubMed; abstract read via E-utilities | per file | Flag 1 genetics |
-| <a id="fr-10"></a>FR-10 | Wang RJ, Al-Saffar SI, Rogers J, Hahn MW 2023, "Human generation times across the past 250,000 years", *Sci Adv* 9:eabm7047 (PMC9821931) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9821931/ | 200 | per file | Flag 1 genetics |
-| <a id="fr-11"></a>FR-11 | Storz JF, Ramakrishnan U, Alberts SC 2001, "Determinants of effective population size for loci with different modes of inheritance", *J Hered* 92(6):497–502, DOI 10.1093/jhered/92.6.497 | https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1034&context=bioscistorz | 200 (text read) | per file | Flag 1 genetics |
-| <a id="fr-12"></a>FR-12 | Ober C, Hyslop T, Hauck WW 1999, "Inbreeding effects on fertility in humans: evidence for reproductive compensation", *Am J Hum Genet* 64(1):225–231, PMID 9915962 (PMC1377721) | https://pubmed.ncbi.nlm.nih.gov/9915962/ | 203 PubMed; abstract read via E-utilities | per file | Flag 1 genetics |
-| <a id="fr-13"></a>FR-13 | Soodyall H et al. 2003, *Eur J Hum Genet* 11(9):705–709, PMID 12939658 (Tristan da Cunha Y-chromosome / mtDNA study) | https://pubmed.ncbi.nlm.nih.gov/12939658/ | 203 PubMed; abstract read via E-utilities | per file | Flag 1 genetics |
-| <a id="fr-14"></a>FR-14 | Bennett RL et al. 2002, "Genetic counseling and screening of consanguineous couples and their offspring" (NSGC), *J Genet Couns* 11(2):97–119, PMID 26141656 | https://pubmed.ncbi.nlm.nih.gov/26141656/ ; full text https://d.docksci.com/genetic-counseling-and-screening-of-consanguineous-couples-and-their-offspring-r_5a384996d64ab20e61ae7aba.html | Abstract via E-utilities; full text on **secondary host (flagged)** | per file | Flag 1 genetics |
-| <a id="fr-15"></a>FR-15 | Széll AZ, Bierbaum RC, Hazelrigg WB 2013, "Live births from frozen human semen stored for 40 years", *J Assist Reprod Genet* 30:743–744 (PMC3696447) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3696447/ | 200 | per file | Flag 1 genetics |
-| <a id="fr-16"></a>FR-16 | Guinness World Records, "Oldest human embryo used in a successful pregnancy" | https://www.guinnessworldrecords.com/world-records/641719-oldest-human-embryo-used-in-a-successful-pregnancy | 200 | per file | Flag 1 genetics |
-| <a id="fr-17"></a>FR-17 | BBC News 2025, embryo frozen > 30 years | https://www.bbc.com/news/articles/c3wne86ex9qo | 200 (news, flagged) | per file | Flag 1 genetics |
-| <a id="fr-18"></a>FR-18 | Li X et al. 2023, "Storage duration of vitrified embryos does not affect pregnancy and neonatal outcomes after frozen-thawed embryo transfer", *Front Endocrinol* (PMC10043480) | https://pmc.ncbi.nlm.nih.gov/articles/PMC10043480/ | 200 | per file | Flag 1 genetics |
-| <a id="fr-19"></a>FR-19 | *Hum Reprod* 2025, 40 Suppl 1, abstract O-283 (Danish register, storage duration) | https://academic.oup.com/humrep/article/40/Supplement_1/deaf097.283/8170527 | 200 (abstract only, flagged) | per file | Flag 1 genetics |
-| <a id="fr-20"></a>FR-20 | Smithsonian NZCBI, black-footed ferret diversity improved using frozen sperm (reports Howard et al. 2016, *Anim Conserv*, DOI 10.1111/acv.12229 — publisher 403) | https://nationalzoo.si.edu/news/critically-endangered-black-footed-ferret-diversity-improved-using-frozen-sperm-for-assisted | 200 | per file | Flag 1 genetics |
-| <a id="fr-21"></a>FR-21 | CNN 2018, Cleveland fertility clinic: eggs and embryos lost | https://www.cnn.com/2018/03/27/health/cleveland-fertility-clinic-eggs-embryos-lost | 200 (news, flagged) | per file | Flag 1 genetics |
-| <a id="fr-22"></a>FR-22 | *Stanford Encyclopedia of Philosophy*, "Social Choice Theory" (May's theorem) | https://plato.stanford.edu/entries/social-choice/ | 200 | per file | Flag 2 Board tie |
-| <a id="fr-23"></a>FR-23 | *SEP*, "Jury Theorems" + notes | https://plato.stanford.edu/entries/jury-theorems/ ; https://plato.stanford.edu/entries/jury-theorems/notes.html | 200 / 200 | per file | Flag 2 Board tie |
-| <a id="fr-24"></a>FR-24 | Erskine May, para 20.89, "Casting vote of Speaker" | https://erskinemay.parliament.uk/section/4829/casting-vote-of-speaker | 200 | per file | Flag 2 Board tie |
-| <a id="fr-25"></a>FR-25 | Erskine May, para 20.90, "Principles on which Speaker gives casting vote" | https://erskinemay.parliament.uk/section/4830/principles-on-which-speaker-gives-casting-vote | 200 | per file | Flag 2 Board tie |
-| <a id="fr-26"></a>FR-26 | CRS IF13166 (10 Feb 2026), *Supreme Court Decisions Without a Majority* | https://www.everycrsreport.com/reports/IF13166.html | 200 (mirror of CRS) | per file | Flag 2 Board tie |
-| <a id="fr-27"></a>FR-27 | CRS R44400 (25 Feb 2016), *The Death of Justice Scalia: Procedural Issues Arising on an Eight-Member Supreme Court* | https://www.everycrsreport.com/reports/R44400.html | 200 (mirror of CRS) | per file | Flag 2 Board tie |
-| <a id="fr-28"></a>FR-28 | Robert's Rules of Order (official site), FAQ (tie votes; chair's vote) | https://robertsrules.com/frequently-asked-questions/ | 200 | per file | Flag 2 Board tie |
-| <a id="fr-29"></a>FR-29 | Representation of the People Act 1983, Sch 1 r 49 (equality of votes → lot) | https://www.legislation.gov.uk/ukpga/1983/2/schedule/1/part/III/chapter/n4 | 200 | per file | Flag 2 Board tie |
-| <a id="fr-30"></a>FR-30 | Companies (Model Articles) Regulations 2008, Sch 1 art 13 (chair's casting vote) | https://www.legislation.gov.uk/uksi/2008/3229/schedule/1/paragraph/13 | 200 | per file | Flag 2 Board tie |
-| <a id="fr-31"></a>FR-31 | US Constitution, Art I §3 cl 4 (Constitution Annotated) | https://constitution.congress.gov/browse/article-1/section-3/ | 200 | per file | Flag 2 Board tie |
-| <a id="fr-32"></a>FR-32 | US Senate, "Votes to Break Ties in the Senate" | https://www.senate.gov/legislative/TieVotes.htm | 200 | per file | Flag 2 Board tie |
-| <a id="fr-33"></a>FR-33 | *Ballew v. Georgia*, 435 U.S. 223 (1978) (LII) | https://www.law.cornell.edu/supremecourt/text/435/223 | 200 | per file | Flag 2 Board tie |
-| <a id="fr-34"></a>FR-34 | He & Luo 2018, "Agency problems in firms with an even number of directors: Evidence from China", *J Banking & Finance* 93:139–150, DOI 10.1016/j.jbankfin.2018.06.006 | https://ideas.repec.org/a/eee/jbfina/v93y2018icp139-150.html | 200 | per file | Flag 2 Board tie |
-| <a id="fr-35"></a>FR-35 | Deng, Gao & Liu 2012, "Does Board Voting Efficiency Affect Corporate Performance and Governance? Evidence from the Even-Odd Effects of Corporate Board", SSRN 2112880, DOI 10.2139/ssrn.2112880 | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2112880 | **ABSTRACT READ (browser 2026-10-07)** | PARTIAL (analogy only) | Flag 2 Board tie; Odd boards perform better; effect diminishes with board size; P0-9a unchanged |
-| <a id="fr-36"></a>FR-36 | Chen, Kalelkar & Xu 2025, "Audit committee composition and effectiveness: The role of odd-numbered committees", *Advances in Accounting* 69:100845, DOI 10.1016/j.adiac.2025.100845 | https://ideas.repec.org/a/eee/advacc/v69y2025ics0882611025000409.html | 200 | per file | Flag 2 Board tie |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L721 | applies: Prep 22; Crisis 22 | skip: 0 -->
+<a id="ai-flag-resolutions--band-genetics-fr-0121--revision-board-tie-fr-2236"></a>
+<a id="fr-01"></a>
+<a id="fr-02"></a>
+<a id="fr-03"></a>
+<a id="fr-04"></a>
+<a id="fr-05"></a>
+<a id="fr-06"></a>
+<a id="fr-07"></a>
+<a id="fr-08"></a>
+<a id="fr-09"></a>
+<a id="fr-10"></a>
+<a id="fr-11"></a>
+<a id="fr-12"></a>
+<a id="fr-13"></a>
+<a id="fr-14"></a>
+<a id="fr-15"></a>
+<a id="fr-16"></a>
+<a id="fr-17"></a>
+<a id="fr-18"></a>
+<a id="fr-19"></a>
+<a id="fr-20"></a>
+<a id="fr-21"></a>
+<a id="fr-22"></a>
+<a id="fr-23"></a>
+<a id="fr-24"></a>
+<a id="fr-25"></a>
+<a id="fr-26"></a>
+<a id="fr-27"></a>
+<a id="fr-28"></a>
+<a id="fr-29"></a>
+<a id="fr-30"></a>
+<a id="fr-31"></a>
+<a id="fr-32"></a>
+<a id="fr-33"></a>
+<a id="fr-34"></a>
+<a id="fr-35"></a>
+<a id="fr-36"></a>
 <a id="src-phase3-research-appendix-starter-l721"></a>
-
-### AJ. Training path, certification, drills & after-action (Prep 22 / Crisis 22 deepen)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="td-01"></a>TD-01 | Arthur W Jr, Bennett W Jr, Stanush PL, McNelly TL 1998, "Factors that influence skill decay and retention: a quantitative review and analysis", *Human Performance* 11(1):57–101 | https://gwern.net/doc/psychology/spaced-repetition/1998-arthur.pdf | 200 | STRONG | per file |
-| <a id="td-02"></a>TD-02 | AHA 2020 Guidelines, Resuscitation Education Science (web page) | https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/resuscitation-education-science | 200 | STRONG | per file |
-| <a id="td-03"></a>TD-03 | AHA, *Highlights of the 2020 AHA Guidelines for CPR and ECC* | https://cpr.heart.org/-/media/cpr-files/cpr-guidelines-files/highlights/hghlghts_2020_ecc_guidelines_english.pdf | 200 | STRONG | per file |
-| <a id="td-04"></a>TD-04 | Cheng A et al. 2020, "Part 6: Resuscitation Education Science", *Circulation* 142(16 Suppl 2):S551–S579 (PMID 33081527) | https://pubmed.ncbi.nlm.nih.gov/33081527/ | 203 | STRONG | per file |
-| <a id="td-05"></a>TD-05 | Yang C-W et al. 2012, "A systematic review of retention of adult advanced life support knowledge and skills in healthcare providers", *Resuscitation* 83(9):1055–1060 (PMID 22391016) | https://pubmed.ncbi.nlm.nih.gov/22391016/ | 203 | STRONG | per file |
-| <a id="td-06"></a>TD-06 | 14 CFR 61.57 Recent flight experience (LII) | https://www.law.cornell.edu/cfr/text/14/61.57 | 200 | STRONG | per file |
-| <a id="td-07"></a>TD-07 | 14 CFR 61.56 Flight review (LII) | https://www.law.cornell.edu/cfr/text/14/61.56 | 200 | STRONG | per file |
-| <a id="td-08"></a>TD-08 | 14 CFR 121.433 Training required (LII) | https://www.law.cornell.edu/cfr/text/14/121.433 | 200 | STRONG | per file |
-| <a id="td-09"></a>TD-09 | OPNAVINST 3500.34H, *Personnel Qualification Standards Program* (1 Nov 2021) | https://www.secnav.navy.mil/doni/Directives/03000%20Naval%20Operations%20and%20Readiness/03-500%20Training%20and%20Readiness%20Services/3500.34H.pdf | 401 curl / 200 fetch | STRONG | per file |
-| <a id="td-10"></a>TD-10 | NWCG, "About PTBs" (Position Task Books) | https://www.nwcg.gov/publications/positions/about-ptbs | 403 curl / 200 fetch | STRONG | per file |
-| <a id="td-11"></a>TD-11 | NWCG Position Task Book example, ICT5 (PMS 311-116) | https://fs-prod-nwcg.s3.us-gov-west-1.amazonaws.com/taskbook/pms311-116.pdf | 200 | STRONG (form shows separate Final Evaluator and Certifying Official signature blocks) | per file |
-| <a id="td-12"></a>TD-12 | AMSA, "Revalidate (renew) a Certificate of Safety Training (CoST)" | https://www.amsa.gov.au/qualifications-training/international-qualifications/basic-safety-training/revalidate-cost | 200 | STRONG | per file |
-| <a id="td-13"></a>TD-13 | Pearce J et al. 2012, "The most effective way of delivering a Train-the-Trainers program: a systematic review", *J Contin Educ Health Prof* 32(3):215–226 (PMID 23173243) | https://pubmed.ncbi.nlm.nih.gov/23173243/ | 203 | PARTIAL | per file |
-| <a id="td-14"></a>TD-14 | Marks MA, Sabella MJ, Burke CS, Zaccaro SJ 2002, "The impact of cross-training on team effectiveness", *J Appl Psychol* 87(1):3–13 (PMID 11916213) | https://pubmed.ncbi.nlm.nih.gov/11916213/ | 203 | PARTIAL | per file |
-| <a id="td-15"></a>TD-15 | FEMA, *Homeland Security Exercise and Evaluation Program (HSEEP)*, Jan 2020 (mi.train.org copy; fema.gov 403) | http://courses.mi.train.org/PHEPUpdate/2-13-20/HSEEP%202020%20Manual.pdf | 200 | STRONG | per file |
-| <a id="td-16"></a>TD-16 | 46 CFR 199.180 Training and drills (LII) | https://www.law.cornell.edu/cfr/text/46/199.180 | 200 | STRONG | per file |
-| <a id="td-17"></a>TD-17 | Hutt (NASA), NTRS 20120002562, ISS crew training / emergency drills | https://ntrs.nasa.gov/api/citations/20120002562/downloads/20120002562.pdf | 200 | STRONG | per file |
-| <a id="td-18"></a>TD-18 | LaBuff 2015, NTRS 20150002997, ISS on-board emergency training scenarios | https://ntrs.nasa.gov/citations/20150002997 | 200 | STRONG | per file |
-| <a id="td-19"></a>TD-19 | Tannenbaum SI, Cerasoli CP 2013, "Do team and individual debriefs enhance performance? A meta-analysis", *Human Factors* 55(1):231–245 (PMID 23516804) | https://pubmed.ncbi.nlm.nih.gov/23516804/ | 203 | STRONG | per file |
-| <a id="td-20"></a>TD-20 | Keiser NL, Arthur W Jr 2021, "A meta-analysis of the effectiveness of the after-action review (or debrief) and factors that influence its effectiveness", *J Appl Psychol* 106(7):1007–1032 (PMID 32852990) | https://pubmed.ncbi.nlm.nih.gov/32852990/ | 203 | STRONG | per file |
-| <a id="td-21"></a>TD-21 | Australian Antarctic Program, "Fire prevention" | https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/amenities-and-operations/fire-prevention/ | 200 | STRONG (practice) | per file |
-| <a id="td-22"></a>TD-22 | Ghazali DA et al. 2019, *PLOS ONE* 14(7):e0220111 (repeated simulation and stress) | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220111 | 200 | PARTIAL | per file |
-| <a id="td-23"></a>TD-23 | Reason J 2000, "Human error: models and management", *BMJ* 320:768–770 (PMC1117770) | https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770/ | 200 | STRONG | per file |
-| <a id="td-24"></a>TD-24 | NASA ASRS, "Immunity Policies" | https://asrs.arc.nasa.gov/overview/immunity.html | 200 | STRONG | per file |
-| <a id="td-25"></a>TD-25 | FAA Advisory Circular 00-46F, Aviation Safety Reporting Program | https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_00-46F.pdf | 200 | STRONG | per file |
-| <a id="td-26"></a>TD-26 | 14 CFR 91.25 ASRS: prohibition against use of reports for enforcement purposes (LII) | https://www.law.cornell.edu/cfr/text/14/91.25 | 200 | STRONG | per file |
-| <a id="td-27"></a>TD-27 | Columbia Accident Investigation Board, *Report* Vol 1 (2003), ch. 8 | https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf | 200 | STRONG | per file |
-| <a id="td-28"></a>TD-28 | Vaughan D 1996, *The Challenger Launch Decision: Risky Technology, Culture, and Deviance at NASA* (Univ. of Chicago Press; publisher page = enlarged ed.) | https://press.uchicago.edu/ucp/books/book/chicago/C/bo22781921.html | 200 | STRONG (concept; book not read in full) | per file |
-| <a id="td-29"></a>TD-29 | NZSEE 2016, Johnston et al., ShakeOut drill paper (checked for fatigue data: **none**) | https://www.nzsee.org.nz/db/2016/Papers/P-24%20Johnston.pdf | 200 | — (negative check) | per file |
-| <a id="td-30"></a>TD-30 | FEMA HSEEP official page (403 to curl; listed for the record) | https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep | **READ (browser 2026-10-07)** | STRONG (doctrine date) | per file; Doctrine Feb 2020; page updated 27 Jan 2025; exercise types via TD-15 |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L756 | applies: Crisis 12 | skip: 0 -->
+<a id="aj-training-path-certification-drills--after-action-prep-22--crisis-22-deepen"></a>
+<a id="td-01"></a>
+<a id="td-02"></a>
+<a id="td-03"></a>
+<a id="td-04"></a>
+<a id="td-05"></a>
+<a id="td-06"></a>
+<a id="td-07"></a>
+<a id="td-08"></a>
+<a id="td-09"></a>
+<a id="td-10"></a>
+<a id="td-11"></a>
+<a id="td-12"></a>
+<a id="td-13"></a>
+<a id="td-14"></a>
+<a id="td-15"></a>
+<a id="td-16"></a>
+<a id="td-17"></a>
+<a id="td-18"></a>
+<a id="td-19"></a>
+<a id="td-20"></a>
+<a id="td-21"></a>
+<a id="td-22"></a>
+<a id="td-23"></a>
+<a id="td-24"></a>
+<a id="td-25"></a>
+<a id="td-26"></a>
+<a id="td-27"></a>
+<a id="td-28"></a>
+<a id="td-29"></a>
+<a id="td-30"></a>
 <a id="src-phase3-research-appendix-starter-l756"></a>
-
-### AK. Crisis 12 / 13 addendum — LTC staffing, child safeguarding
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="cc-01"></a>CC-01 | Alliance for Child Protection in Humanitarian Action 2019, *Minimum Standards for Child Protection in Humanitarian Action* (CPMS) | https://alliancecpha.org/sites/default/files/technical/attachments/cpms_2019_final_en.pdf | 200 | STRONG | per file |
-| <a id="cc-02"></a>CC-02 | CMS, "Medicare and Medicaid Programs; Repeal of Minimum Staffing Standards for Long-Term Care Facilities", 90 FR 55687 (3 Dec 2025) | https://www.federalregister.gov/documents/2025/12/03/2025-21792/medicare-and-medicaid-programs-repeal-of-minimum-staffing-standards-for-long-term-care-facilities | 200 | STRONG | per file |
-| <a id="cc-03"></a>CC-03 | Same, GPO govinfo HTML | https://www.govinfo.gov/content/pkg/FR-2025-12-03/html/2025-21792.htm | 200 | STRONG | per file |
-| <a id="cc-04"></a>CC-04 | Harrington C et al. 2016, "The Need for Higher Minimum Staffing Standards in U.S. Nursing Homes", *Health Serv Insights* 9:13–19 (PMC4833431) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4833431/ | 200 | PARTIAL | per file |
-| <a id="cc-05"></a>CC-05 | Australian Government Dept of Health, "Care minutes" (aged care; updated 1 Apr 2026) | https://www.health.gov.au/our-work/care-minutes-registered-nurses-aged-care/care-minutes | 403 curl / 200 fetch | STRONG | per file |
-| <a id="cc-06"></a>CC-06 | CBC News, 13 Aug 2025, "Ontario narrowly misses target of 4 hours direct care for long-term care residents" | https://www.cbc.ca/news/canada/toronto/ontario-long-term-care-residents-care-target-1.7607561 | 200 | PARTIAL (news) | per file |
-| <a id="cc-07"></a>CC-07 | UN Convention on the Rights of the Child (1989), Arts 19, 32 (OHCHR) | https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child | 200 | STRONG | per file |
-| <a id="cc-08"></a>CC-08 | Ontario statute page (Fixing Long-Term Care Act, 2021): JS-only, not read | https://www.ontario.ca/laws/statute/21f39 (prior …/21f39/v2 JS-only) | **READ (browser 2026-10-07)** | STRONG | per file; ss 8–9: 4 h direct care/resident/day by 31 Mar 2025 + 36 min allied health |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L769 | applies: Crisis 12 | skip: 0 -->
+<a id="ak-crisis-12--13-addendum--ltc-staffing-child-safeguarding"></a>
+<a id="cc-01"></a>
+<a id="cc-02"></a>
+<a id="cc-03"></a>
+<a id="cc-04"></a>
+<a id="cc-05"></a>
+<a id="cc-06"></a>
+<a id="cc-07"></a>
+<a id="cc-08"></a>
 <a id="src-phase3-research-appendix-starter-l769"></a>
-
-### AL. Hard ethics scenarios (III.3 queued: force/detention/GBV; asylum/trade; privacy override; FoRB)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="es-01"></a>ES-01 | UN Basic Principles on the Use of Force and Firearms by Law Enforcement Officials (1990) (OHCHR) | https://www.ohchr.org/en/instruments-mechanisms/instruments/basic-principles-use-force-and-firearms-law-enforcement | 200 | STRONG | per file |
-| <a id="es-02"></a>ES-02 | UN Code of Conduct for Law Enforcement Officials (1979), Art 3 (OHCHR) | https://www.ohchr.org/en/instruments-mechanisms/instruments/code-conduct-law-enforcement-officials | 200 | STRONG | per file |
-| <a id="es-03"></a>ES-03 | UN Standard Minimum Rules for the Treatment of Prisoners (Nelson Mandela Rules), A/RES/70/175 (UNODC e-book) | https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf | 200 | STRONG | per file |
-| <a id="es-04"></a>ES-04 | UN Rules for the Treatment of Women Prisoners and Non-custodial Measures for Women Offenders (Bangkok Rules), A/RES/65/229 (OHCHR) | https://www.ohchr.org/en/instruments-mechanisms/instruments/united-nations-rules-treatment-women-prisoners-and-non-custodial | 200 | STRONG | per file |
-| <a id="es-05"></a>ES-05 | International Covenant on Civil and Political Rights (1966), Arts 4, 9, 17, 18 (OHCHR) | https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights | 200 | STRONG | per file |
-| <a id="es-06"></a>ES-06 | OHCHR press release, Oct 2014, "Liberty and security: Human Rights Committee clarifies limits on detention" (GC35) | https://www.ohchr.org/en/press-releases/2014/10/liberty-and-security-human-rights-committee-clarifies-limits-detention | 200 | STRONG | per file |
-| <a id="es-07"></a>ES-07 | UK Merchant Shipping Act 1995 s105, "General power to detain" | https://www.legislation.gov.uk/ukpga/1995/21/section/105 | 200 | STRONG | per file |
-| <a id="es-08"></a>ES-08 | WHO/UNHCR/UNFPA 2020, *Clinical management of rape and intimate partner violence survivors: developing protocols for use in humanitarian settings* (ISBN 9789240001411) | https://www.un.org/sexualviolenceinconflict/wp-content/uploads/2020/04/9789240001411-eng.pdf | 200 | STRONG | per file |
-| <a id="es-09"></a>ES-09 | IASC 2015, *Guidelines for Integrating Gender-Based Violence Interventions in Humanitarian Action* (landing page; PDFs blocked) | https://gbvguidelines.org/en/ | 200 | STRONG (existence/purpose only) | per file; PDF now read → ES-30 (2026-10-07) |
-| <a id="es-10"></a>ES-10 | Convention relating to the Status of Refugees (1951), Art 33 (OHCHR) | https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-relating-status-refugees | 200 | STRONG | per file |
-| <a id="es-11"></a>ES-11 | UNHCR, *Key Legal Considerations on access to territory for persons in need of international protection in the context of the COVID-19 response* (16 Mar 2020) (UNHCR data portal) | https://data.unhcr.org/en/documents/details/75349 | 200 | STRONG | per file |
-| <a id="es-12"></a>ES-12 | Same, ReliefWeb copy | https://reliefweb.int/report/world/key-legal-considerations-access-territory-persons-need-international-protection-context | 200 | STRONG | per file |
-| <a id="es-13"></a>ES-13 | UNCLOS (1982) Part VII, Art 98, Duty to render assistance | https://www.un.org/depts/los/convention_agreements/texts/unclos/part7.htm | 200 | STRONG | per file |
-| <a id="es-14"></a>ES-14 | 46 U.S.C. § 2304, Duty to provide assistance at sea (LII) | https://www.law.cornell.edu/uscode/text/46/2304 | 200 | STRONG | per file |
-| <a id="es-15"></a>ES-15 | IMO, International Convention on Maritime Search and Rescue (SAR), 1979 (overview page) | https://www.imo.org/en/About/Conventions/Pages/International-Convention-on-Maritime-Search-and-Rescue-(SAR).aspx | 200 | STRONG (overview) | per file |
-| <a id="es-16"></a>ES-16 | GATT 1947, Art XI:2(a) (WTO legal text) | https://www.wto.org/english/docs_e/legal_e/gatt47_01_e.htm | 200 | STRONG | per file |
-| <a id="es-17"></a>ES-17 | Sphere Association 2018, *The Sphere Handbook* (UNHCR-hosted PDF; spherestandards.org 403) | https://emergency.unhcr.org/sites/default/files/Sphere%20Handbook%20%282018%29_7.pdf | 200 | STRONG | per file |
-| <a id="es-18"></a>ES-18 | GDPR (EU) 2016/679, Art 9 (gdpr-info.eu) | https://gdpr-info.eu/art-9-gdpr/ | 200 | STRONG | per file |
-| <a id="es-19"></a>ES-19 | GDPR Art 6 (gdpr-info.eu) | https://gdpr-info.eu/art-6-gdpr/ | 200 | STRONG | per file |
-| <a id="es-20"></a>ES-20 | GDPR Recital 46 (gdpr-info.eu) | https://gdpr-info.eu/recitals/no-46/ | 200 | STRONG | per file |
-| <a id="es-21"></a>ES-21 | WHO 2020, *Ethical considerations to guide the use of digital proximity tracking technologies for COVID-19 contact tracing* (WHO/2019-nCoV/Ethics_Contact_tracing_apps/2020.1) | https://www.who.int/publications/i/item/WHO-2019-nCoV-Ethics_Contact_tracing_apps-2020.1 | 200 | STRONG | per file |
-| <a id="es-22"></a>ES-22 | Same, WHO IRIS record | https://iris.who.int/handle/10665/332200 | 200 | STRONG | per file |
-| <a id="es-23"></a>ES-23 | UN HRC General Comment No. 22 (1993), Art 18 (UMN Human Rights Library) | https://hrlibrary.umn.edu/gencomm/hrcom22.htm | 200 | STRONG | per file |
-| <a id="es-24"></a>ES-24 | *Groff v. DeJoy*, 600 U.S. 447 (2023), slip opinion | https://www.supremecourt.gov/opinions/22pdf/22-174_k536.pdf | 200 | STRONG | per file |
-| <a id="es-25"></a>ES-25 | ECtHR press release, *Eweida and Others v. the United Kingdom* (15 Jan 2013) (HUDOC PDF) | https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=003-4221189-5014359&filename=003-4221189-5014359.pdf | 200 | STRONG | per file |
-| <a id="es-26"></a>ES-26 | *Eweida and Others v. UK* (2013), BAILII mirror page (short page; not relied on for content) | http://mansfield.bailii.org/eu/cases/ECHR/2013/285.html | 200 | — (locator; cite ES-25) | per file |
-| <a id="es-27"></a>ES-27 | Supreme Court of Canada, case 30322, *Multani v. Commission scolaire Marguerite-Bourgeoys* (2006 SCC 6), case summary + docket | https://www.scc-csc.ca/cases-dossiers/search-recherche/30322/ | 200 | STRONG (outcome; reasons not read) | per file; reasons now read → ES-28 (2026-10-07) |
-| <a id="es-28"></a>ES-28 | *Multani*, SCC Lexum decision page (title only via fetch; body not extracted) | https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/15/index.do | **READ (browser 2026-10-07)** | STRONG | per file; Reasons read: paras 2, 7, 58, 59, 67, 77 |
-| <a id="es-29"></a>ES-29 | *Multani*, CanLII | https://www.canlii.org/en/ca/scc/doc/2006/2006scc6/2006scc6.html | 403 | — (blocked) | per file; Not reached by browser pass; superseded by ES-28 (2026-10-07) |
-| <a id="es-30"></a>ES-30 | IASC GBV Guidelines PDF (refworld / gbvguidelines PDF) | https://gbvguidelines.org/wp/wp-content/uploads/2015/09/2015-IASC-Gender-based-Violence-Guidelines_lo-res.pdf | **READ (browser 2026-10-07)** (PDF) | STRONG | per file; Four guiding principles, printed pp. 46–47 |
-
-*Families AJ–AL added 2026-10-07 (thin-chapter deepen + III.3 scenarios; user instruction: settle defaults from research). HTTP checked 2026-10-07 EDT (curl, box egress; PubMed 203 = reachable; "fetch" = read via fetch tool where curl was blocked). Strength ratings and full notes live in [`phase3-deepen-training-drills.md`](../06-project-log/research-log/phase3-deepen-training-drills.md) and [`phase3-ethics-scenarios.md`](../06-project-log/research-log/phase3-ethics-scenarios.md). Reused rows not re-added: DR-02, DR-03, SR-02, SR-04, SR-14, IL-01..03, DI-01, DI-04, DI-09, QE-01, GV-06, WH-05, FA-01, FA-08, FP-10, FP-16, FP-17.*
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L806 | applies: Crisis 12 | skip: 0 -->
+<a id="al-hard-ethics-scenarios-iii3-queued-forcedetentiongbv-asylumtrade-privacy-override-forb"></a>
+<a id="es-01"></a>
+<a id="es-02"></a>
+<a id="es-03"></a>
+<a id="es-04"></a>
+<a id="es-05"></a>
+<a id="es-06"></a>
+<a id="es-07"></a>
+<a id="es-08"></a>
+<a id="es-09"></a>
+<a id="es-10"></a>
+<a id="es-11"></a>
+<a id="es-12"></a>
+<a id="es-13"></a>
+<a id="es-14"></a>
+<a id="es-15"></a>
+<a id="es-16"></a>
+<a id="es-17"></a>
+<a id="es-18"></a>
+<a id="es-19"></a>
+<a id="es-20"></a>
+<a id="es-21"></a>
+<a id="es-22"></a>
+<a id="es-23"></a>
+<a id="es-24"></a>
+<a id="es-25"></a>
+<a id="es-26"></a>
+<a id="es-27"></a>
+<a id="es-28"></a>
+<a id="es-29"></a>
+<a id="es-30"></a>
 <a id="src-phase3-research-appendix-starter-l806"></a>
-
-### AM. Custody, evaluator-loss rebuild, isolated-crew discipline, submarine cadence, rescue/accommodation margins (CU)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="cu-01"></a>CU-01 | RIA Novosti, 8 Feb 2019, Bellingshausen stabbing case dismissed on reconciliation (web.archive copy) | https://web.archive.org/web/20200106175309/https://ria.ru/20190208/1550592240.html | 200 (read; 000 at final audit = archive timeout) | STRONG | per file |
-| <a id="cu-02"></a>CU-02 | The Telegraph, 24 Oct 2018, Russian researcher arrested for stabbing colleague in Antarctica | https://www.telegraph.co.uk/news/2018/10/24/russian-researcher-arrested-stabbing-colleague-remote-antarctic/ | 402 | — (blocked) | per file; Browser ERR_ABORTED (2026-10-07); content via CU-36 |
-| <a id="cu-03"></a>CU-03 | Sky News, Antarctic base stabbing | https://news.sky.com/story/man-stabs-colleague-at-antarctic-base-after-suffering-emotional-breakdown-11533893 | 403 | — (blocked) | per file; Live URL still 403; archived copy read → CU-36 (2026-10-07) |
-| <a id="cu-04"></a>CU-04 | Chess StackExchange thread on the Vostok "chess murder" (locator only) | https://chess.stackexchange.com/questions/37367/is-anything-known-about-the-chess-game-at-the-vostok-station-that-resulted-in-mu | 403 | — (blocked; legend) | per file |
-| <a id="cu-05"></a>CU-05 | 46 U.S.C. § 11501, Penalties for offenses (LII) | https://www.law.cornell.edu/uscode/text/46/11501 | 200 | STRONG | per file |
-| <a id="cu-06"></a>CU-06 | Nunavut Court of Justice, About the Court | https://www.nunavutcourts.ca/nunavut-court-justice/about-court | 200 | STRONG | per file |
-| <a id="cu-07"></a>CU-07 | Justice Canada, Canada's court system: Nunavut Court of Justice | https://www.justice.gc.ca/eng/csj-sjc/ccs-ajc/02.html | 200 | STRONG | per file |
-| <a id="cu-08"></a>CU-08 | *R v Taylor (W.B.)* (1997), 163 Sask R 29 (CA), 1997 CanLII 9813, MLB headnote (vLex; read via fetch tool) | https://ca.vlex.com/vid/r-v-taylor-w-681729121 | 200 (text via fetch tool) | STRONG (holding) | per file |
-| <a id="cu-09"></a>CU-09 | P. Dawn Mills, "The Myth of Swan: Sentencing Circles", Can J Native Studies XVIII(2) 1998 (Gladue Rights Research Database PDF) | https://gladue.drc.usask.ca/sites/gladue.drc.usask.ca/files/2022-11/Myth%20of%20Swan_SENTENCING%20CIRCLES.pdf | 200 | PARTIAL (commentary) | per file |
-| <a id="cu-10"></a>CU-10 | The Guardian, 29 Oct 2004, Pitcairn sentences | https://www.theguardian.com/world/2004/oct/29/1 | 200 | STRONG | per file |
-| <a id="cu-11"></a>CU-11 | NZ Herald, "NZ staff will guard Pitcairn rapists" | https://www.nzherald.co.nz/nz/nz-staff-will-guard-pitcairn-rapists/ED5EVJOCQOCPE3GCI4HRJJQWBE/ | 200 | STRONG | per file |
-| <a id="cu-12"></a>CU-12 | Scoop, Jul 2017, Corrections recognises staff service in Pitcairn Island | https://www.scoop.co.nz/stories/PA1707/S00437/corrections-recognises-staff-service-in-pitcairn-island.htm | 200 | STRONG | per file |
-| <a id="cu-13"></a>CU-13 | Reuters, "Her Majesty's tiniest jail set for island rapists" | https://www.reuters.com/article/world/her-majestys-tiniest-jail-set-for-island-rapists-idUSL3082963/ | **READ (browser 2026-10-07)** | STRONG | per file; 7 NZ prison officers; ~£500,000/yr |
-| <a id="cu-14"></a>CU-14 | Department of Health, *Mental Health Act 1983: Code of Practice* (2015), ch 26 | https://assets.publishing.service.gov.uk/media/5a80a774e5274a2e87dbb0f0/MHA_Code_of_Practice.PDF | 200 | STRONG | per file |
-| <a id="cu-15"></a>CU-15 | Trust seclusion/LTS policy (Dec 2015) reproducing the Code clock (Lampard Inquiry exhibit) | https://lampardinquiry.org.uk/wp-content/uploads/2025/05/AC40-Ch-29-Seclusion-Longer-Term-Segregation-Dec-2015_FINAL.pdf | 200 | STRONG (as copy of Code) | per file |
-| <a id="cu-16"></a>CU-16 | Center for Arms Control and Non-Proliferation, reproduction of NNSA FAQ on Fogbank | https://armscontrolcenter.org/nnsa-faq-on-fogbank/ | 200 | STRONG (positions) | per file |
-| <a id="cu-17"></a>CU-17 | Ars Technica, 14 Apr 2013, "How NASA brought the monstrous F-1 'moon rocket' engine back to life" | https://arstechnica.com/science/2013/04/how-nasa-brought-the-monstrous-f-1-moon-rocket-back-to-life/ | 200 | STRONG (reported case) | per file |
-| <a id="cu-18"></a>CU-18 | FAA, Initial Cadre Check Pilots (pre-application checklist doc 2d-12) | https://www.faa.gov/sites/faa.gov/files/licenses_certificates/airline_certification/air_carrier/pre_app_checklist/2d-12.pdf | 200 | STRONG | per file |
-| <a id="cu-19"></a>CU-19 | Falchikov N, Goldfinch J (2000) Student peer assessment in higher education: a meta-analysis comparing peer and teacher marks. Rev Educ Res 70(3):287–322 (ERIC EJ630369) | https://eric.ed.gov/?id=EJ630369 | 200 | STRONG | per file |
-| <a id="cu-20"></a>CU-20 | The Joint Commission, Standards FAQ: disaster privileges / volunteer verification | https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001080 | 200 | STRONG | per file |
-| <a id="cu-21"></a>CU-21 | 14 CFR § 1214.403, Code of Conduct for the International Space Station Crew (LII) | https://www.law.cornell.edu/cfr/text/14/1214.403 | 200 | STRONG | per file |
-| <a id="cu-22"></a>CU-22 | ESA/ECSL, ISS Crew Code of Conduct (PDF) | https://download.esa.int/docs/ECSL/ISS_Crew_Code_of_Conduct.pdf | 200 | STRONG | per file |
-| <a id="cu-23"></a>CU-23 | ISS Intergovernmental Agreement (1998), Art 22 (McGill IASL PDF) | https://www.mcgill.ca/iasl/files/iasl/07-iss_intergovernmental_agreement_15_states_parties.pdf | 200 | STRONG | per file |
-| <a id="cu-24"></a>CU-24 | ESA/ECSL, ISS Crew Disciplinary Policy (PDF) | https://download.esa.int/docs/ECSL/ISS_Crew_Disciplinary_Policy.pdf | 200 | STRONG | per file |
-| <a id="cu-25"></a>CU-25 | The Atlantic, Jun 2018, "When a Mars Simulation Goes Wrong" (HI-SEAS VI) | https://www.theatlantic.com/science/archive/2018/06/mars-simulation-hi-seas-nasa-hawaii/553532/ | 200 | STRONG (incident) | per file |
-| <a id="cu-26"></a>CU-26 | OPNAVINST 3541.1H (22 May 2025), Navy Shipboard Firefighting Training (read via fetch tool; curl returned stub) | https://www.secnav.navy.mil/doni/Directives/03000%20Naval%20Operations%20and%20Readiness/03-500%20Training%20and%20Readiness%20Services/3541.1H.pdf | 200 (fetch) | STRONG | per file |
-| <a id="cu-27"></a>CU-27 | IMO Resolution MSC.167(78), Guidelines on the treatment of persons rescued at sea (2004) | https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.167%2878%29.pdf | 200 | STRONG | per file |
-| <a id="cu-28"></a>CU-28 | Ontario Human Rights Commission, Policy on ableism and discrimination based on disability, §9 Undue hardship | http://www.ohrc.on.ca/en/policy-ableism-and-discrimination-based-disability/9-undue-hardship | 200 | STRONG (Ontario) | per file |
-| <a id="cu-29"></a>CU-29 | Supreme Court of Canada, docket 26274 (*Meiorin*, BC (PSERC) v BCGSEU, 1999) | https://www.scc-csc.ca/cases-dossiers/search-recherche/26274/ | 200 | STRONG (outcome) | per file |
-| <a id="cu-30"></a>CU-30 | *Meiorin*, SCC Lexum decision page (title only) | https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/1724/index.do | **READ (browser 2026-10-07)** | STRONG | per file; Para 54 (three-step test); para 63 factors |
-| <a id="cu-31"></a>CU-31 | *Central Alberta Dairy Pool v Alberta (HRC)* 1990, SCC Lexum decision page (title only) | https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/641/index.do (**fix 2026-10-07:** prior …/item/671 = *Lacroix v. Valois*, wrong case) | **READ (browser 2026-10-07)** | STRONG | per file; Lists "problems of morale of other employees" among factors |
-| <a id="cu-32"></a>CU-32 | NASA NTRS 20170009401, ISS consumables / logistics planning (skip cycle) | https://ntrs.nasa.gov/api/citations/20170009401/downloads/20170009401.pdf | 200 | STRONG | per file |
-| <a id="cu-33"></a>CU-33 | Seattle Times / AP, Russian researcher stabs colleague in Antarctica | https://www.seattletimes.com/nation-world/report-russian-researcher-stabs-colleague-in-antarctica/ | 202 empty | — (blocked) | per file; AP stub only in browser pass (2026-10-07); content via CU-36 |
-| <a id="cu-34"></a>CU-34 | BAILII, *Christian & Ors v The Queen* [2006] UKPC 47 (Pitcairn) | https://www.bailii.org/uk/cases/UKPC/2006/47.html | 200 (short page) | — (locator) | per file |
-| <a id="cu-35"></a>CU-35 | New Scientist, Mars 500 crew share thoughts on their mission | https://www.newscientist.com/article/1965572-mars-500-crew-share-thoughts-on-their-mission/ | **READ (browser 2026-10-07)** | PARTIAL (self-report; selection effect) | per file; No formal rules/discipline described |
-| <a id="cu-36"></a>CU-36 | Sky News, Antarctic base stabbing (archived copy of CU-03, Wayback 10 Jan 2026) | https://web.archive.org/web/20260110092506/https://news.sky.com/story/man-stabs-colleague-at-antarctic-base-after-suffering-emotional-breakdown-11533893 | **READ (browser 2026-10-07)** | STRONG (news, reported facts) | Added 2026-10-07: surrendered to station chief; house arrest; flown to St Petersburg, arrested, charged; victim flown to Chile |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L847 | applies: Crisis 12 | skip: 0 -->
+<a id="am-custody-evaluator-loss-rebuild-isolated-crew-discipline-submarine-cadence-rescueaccommodation-margins-cu"></a>
+<a id="cu-01"></a>
+<a id="cu-02"></a>
+<a id="cu-03"></a>
+<a id="cu-04"></a>
+<a id="cu-05"></a>
+<a id="cu-06"></a>
+<a id="cu-07"></a>
+<a id="cu-08"></a>
+<a id="cu-09"></a>
+<a id="cu-10"></a>
+<a id="cu-11"></a>
+<a id="cu-12"></a>
+<a id="cu-13"></a>
+<a id="cu-14"></a>
+<a id="cu-15"></a>
+<a id="cu-16"></a>
+<a id="cu-17"></a>
+<a id="cu-18"></a>
+<a id="cu-19"></a>
+<a id="cu-20"></a>
+<a id="cu-21"></a>
+<a id="cu-22"></a>
+<a id="cu-23"></a>
+<a id="cu-24"></a>
+<a id="cu-25"></a>
+<a id="cu-26"></a>
+<a id="cu-27"></a>
+<a id="cu-28"></a>
+<a id="cu-29"></a>
+<a id="cu-30"></a>
+<a id="cu-31"></a>
+<a id="cu-32"></a>
+<a id="cu-33"></a>
+<a id="cu-34"></a>
+<a id="cu-35"></a>
+<a id="cu-36"></a>
 <a id="src-phase3-research-appendix-starter-l847"></a>
-
-### AN. Remains & faith, third pass (named AH rulings; missing traditions and jurisdictions) (RF)
-
-| ID | Citation (durable first) | URL / locator | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="rf-01"></a>RF-01 | Church Times, 7 Jul 2023, "Co-op Funeralcare to offer aquamation in the UK" (Synod written answer, Bishop of Lichfield) | https://www.churchtimes.co.uk/articles/2023/7-july/news/uk/co-op-funeralcare-to-offer-aquamation-in-the-uk | 200 | STRONG | per file |
-| <a id="rf-02"></a>RF-02 | The Guardian, 6 Feb 2023, "Church of England to consider greener alternatives to burial" | https://www.theguardian.com/world/2023/feb/06/church-of-england-to-consider-greener-alternatives-to-burial | 200 | STRONG | per file |
-| <a id="rf-03"></a>RF-03 | Church Times, 4–5 Jun 2026, "Regulate new funerary methods, Law Commission recommends" | https://www.churchtimes.co.uk/articles/2026/5-june/news/uk/regulate-new-funerary-methods-law-commission-recommends | 200 | STRONG | per file |
-| <a id="rf-04"></a>RF-04 | USCCB news, 2023, "U.S. Bishops' Doctrine Committee issues statement on the proper disposition of bodily remains" | https://www.usccb.org/news/2023/us-bishops-doctrine-committee-issues-statement-proper-disposition-bodily-remains | 200 | STRONG (statement = RN-09) | per file |
-| <a id="rf-05"></a>RF-05 | Native News Online, Mar 2026, "Picayune Rancheria of the Chukchansi Indians condemns use of composted human remains along San Joaquin River" | https://nativenewsonline.net/sovereignty/picayune-rancheria-of-the-chukchansi-indians-condemns-use-of-composted-human-remains-along-san-joaquin-river | 200 | STRONG (tribal statement as reported) | per file |
-| <a id="rf-06"></a>RF-06 | GV Wire, 5 Mar 2026, "San Joaquin River Trust suspends use of composted humans on ranch" | https://gvwire.com/2026/03/05/san-joaquin-river-trust-suspends-use-of-composted-humans-on-ranch/ | 200 | PARTIAL (headline/metadata read) | per file |
-| <a id="rf-07"></a>RF-07 | Navajo Nation Human Rights Commission, *Mortuary Services and Funeral Planning: Advocating for the return of Navajo Traditional Burial* (2025) | http://www.nnhrc.navajo-nsn.gov/Portals/0/Files/Homepage%20Announcements/2025/NNHRC_MortuaryServicesandFuneralPlanningReport-opt.pdf | **READ (browser 2026-10-07)** (PDF via curl; keyword search) | PARTIAL | per file; Cremation traditionally not accepted, many now choose it; burial = "replanting"; no composting mention |
-| <a id="rf-08"></a>RF-08 | Rabbinical Assembly, concurrence on "Alternative Kevurah" (Nevins, Bickart, Heller, 7 Jun 2017) | https://www.rabbinicalassembly.org/sites/default/files/public/halakhah/teshuvot/2011-2020/concurrence_on_rjk_alternative_kevurah_2017.pdf | 200 | STRONG | per file |
-| <a id="rf-09"></a>RF-09 | Chabad.org, "Why Does Judaism Forbid Cremation?" | https://www.chabad.org/library/article_cdo/aid/510874/jewish/Why-Does-Judaism-Forbid-Cremation.htm | **READ (browser 2026-10-07)** | STRONG (Chabad position) | per file; Burial in earth mandatory; cremated remains not interred |
-| <a id="rf-10"></a>RF-10 | CCAR Responsum 5774.6, "Resomation" | https://www.ccarnet.org/ccar-responsa/5774-6/ | 200 | STRONG | per file |
-| <a id="rf-11"></a>RF-11 | CCAR responsa topic page, "Resomation: The Liquid Disposal of Remains" | https://www.ccarnet.org/responsa-topics/resomation-the-liquid-disposal-of-remains/ | 200 | STRONG (locator) | per file |
-| <a id="rf-12"></a>RF-12 | ELCA Worship, "How do Lutherans regard organ donation and cremation?" | https://cdn.elca.org/cdn/wp-content/uploads/How_do_Lutherans_regard_organ_donation_and_cremation.pdf | 200 | STRONG | per file |
-| <a id="rf-13"></a>RF-13 | *Sikh Rehat Maryada* PDF (Guru Nanak Darbar host; text layer lacked the funeral article) | https://www.gurunanakdarbar.net/sikhrehatmaryada.pdf | 200 (text not found) | — (use FP-17) | per file |
-| <a id="rf-14"></a>RF-14 | Tasmania, *Burial and Cremation Regulations 2015* (SR 2015 No. 33), authorised 7 Feb 2024, regs 3, 48AA | https://www.legislation.tas.gov.au/view/pdf/authorised/2024-02-07%202024-02-07/sr-2015-033 | 200 | STRONG | per file |
-| <a id="rf-15"></a>RF-15 | NSW Health, "Final arrangements of the deceased" | https://www.health.nsw.gov.au/environment/dotd/Pages/default.aspx | 200 | STRONG (page) | per file |
-| <a id="rf-16"></a>RF-16 | NSW *Public Health Regulation 2022* (whole, in force) | https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2022-0502 | **READ (browser 2026-10-07)** | STRONG (primary) | per file; Sch 7 includes AH → lawful in NSW |
-| <a id="rf-17"></a>RF-17 | Cemeteries & Crematoria NSW, *Pathways towards sustainable burial and cremation options for NSW* (2023) | https://www.cemeteries.nsw.gov.au/sites/default/files/2023-01/Pathways-towards-sustainable-burial-and-cremation-options-for-NSW.pdf | 200 | PARTIAL | per file |
-| <a id="rf-18"></a>RF-18 | Victoria, *Cemeteries and Crematoria Act 2003* (in-force page) | https://www.legislation.vic.gov.au/in-force/acts/cemeteries-and-crematoria-act-2003 | 200 (term not found) | — (not verified) | per file |
-| <a id="rf-19"></a>RF-19 | Schleswig-Holsteinischer Landtag, Drucksache 20/4398 (bill amending BestattG; Art 2 in-force clause) | https://www.landtag.ltsh.de/infothek/wahl20/drucks/04300/drucksache-20-04398.pdf | 200 | STRONG | per file |
-| <a id="rf-20"></a>RF-20 | Schleswig-Holsteinischer Landtag, Drucksache 20/4546 (committee report, 12 Jun 2026) | https://www.landtag.ltsh.de/infothek/wahl20/drucks/04500/drucksache-20-04546.pdf | 200 | STRONG | per file |
-| <a id="rf-21"></a>RF-21 | Indonesia, Peraturan Pemerintah No. 9 Tahun 1987 (BPK database PDF), Pasal 9 | https://peraturan.bpk.go.id/Download/54259/PP%20NO%209%20TH%201987.pdf | 200 | STRONG | per file |
-| <a id="rf-22"></a>RF-22 | Dawn, "CII says no religious, constitutional constraints against temple in capital, allows building of crematorium" | https://pass.dawn.com/news/1587472 | 200 | PARTIAL (news) | per file |
-| <a id="rf-23"></a>RF-23 | Russian Federation, Federal Law 8-FZ "On burial and funeral business" (kremlin.ru acts bank) | http://www.kremlin.ru/acts/bank/8741 | 200 | STRONG | per file |
-| <a id="rf-24"></a>RF-24 | Same, Ministry of Labour (Mintrud) copy | https://mintrud.gov.ru/docs/laws/73 | 200 | STRONG | per file |
-| <a id="rf-25"></a>RF-25 | Embassy of India, Riyadh, "Disposal / transportation of mortal remains" | https://www.eoiriyadh.gov.in/page/disposal-transportation-of-mortal-remains/ | 200 | PARTIAL | per file |
-| <a id="rf-26"></a>RF-26 | UAE Federal Law No. 10 of 2021 (cemeteries and burial), English text mirror of uaelegislation.gov.ae (LITT database) | https://littdb.sfo2.cdn.digitaloceanspaces.com/litt/AE/UAELegislation/healthcare/federal_law/1505.html | 200 | STRONG (text; mirror) | per file |
-| <a id="rf-27"></a>RF-27 | Same, official UAE Legislation portal (JS-only; text not extracted) | https://uaelegislation.gov.ae/en/legislations/1505 | 200 (JS) | — (locator) | per file |
-| <a id="rf-28"></a>RF-28 | Dubai Administrative Resolution No. 263 of 2024 (Public Health and Community Safety), Art 68 | https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Administrative%20Resolution%20No.%20%28263%29%20of%202024%20Public%20Health%20and%20Community%20Safety.pdf | 200 | STRONG | per file |
-| <a id="rf-29"></a>RF-29 | Punjab Shehr-e-Khamoshan Authority Act 2017 (citylaws.pk PDF) | https://citylaws.pk/wp-content/uploads/2022/03/Punjab-Shehr-E-Khamoshan-Authority-Act-2017.pdf | 000 | — (blocked) | per file; Browser 2026-10-07: blank PDF, no Wayback copy — still blocked |
-| <a id="rf-30"></a>RF-30 | US Embassy Riyadh, "Death of a U.S. citizen" | https://sa.usembassy.gov/death-of-a-u-s-citizen/ | **READ (browser 2026-10-07)** | STRONG | per file; "Cremation is contrary to Islamic law and is forbidden in Saudi Arabia" |
-| <a id="rf-31"></a>RF-31 | *Gesetz- und Verordnungsblatt für Schleswig-Holstein* 2026 Nr. 73 (5 Aug 2026): Gesetz zur Änderung des Bestattungsgesetzes vom 28. Juli 2026 | https://verkuendungsportal.schleswig-holstein.de/home/gvobl/veroeffentlichungen/2026/2026_08/2026-73_august05 | **READ (browser 2026-10-07)**; PDF checked locally ("Kiel, 5. August 2026"; Art 2: in force the day after promulgation) | STRONG (primary) | Added 2026-10-07 → S-H NOR in force **6 Aug 2026** |
-| <a id="rf-32"></a>RF-32 | juris Schleswig-Holstein, Bestattungsgesetz consolidated (change history; "Gültig ab: 06.08.2026") | https://www.gesetze-rechtsprechung.sh.juris.de/perma?d=jlr-NNLSH00002BB7 | **READ (browser 2026-10-07)** | STRONG (official consolidation) | Added 2026-10-07; corroborates RF-31 |
-
-*Families AM–AN added 2026-10-07 (gap-fill: [`phase3-gapfill-custody-training-rebuild.md`](../06-project-log/research-log/phase3-gapfill-custody-training-rebuild.md), [`phase3-gapfill-remains-faith-pass3.md`](../06-project-log/research-log/phase3-gapfill-remains-faith-pass3.md)). HTTP checked 2026-10-07 EDT (curl, box egress; "fetch tool" = read via fetch tool where curl failed). Rows marked — are locators only: not counted as verified and not used for content.*
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L886 | applies: Crisis 12 | skip: 0 -->
+<a id="an-remains--faith-third-pass-named-ah-rulings-missing-traditions-and-jurisdictions-rf"></a>
+<a id="rf-01"></a>
+<a id="rf-02"></a>
+<a id="rf-03"></a>
+<a id="rf-04"></a>
+<a id="rf-05"></a>
+<a id="rf-06"></a>
+<a id="rf-07"></a>
+<a id="rf-08"></a>
+<a id="rf-09"></a>
+<a id="rf-10"></a>
+<a id="rf-11"></a>
+<a id="rf-12"></a>
+<a id="rf-13"></a>
+<a id="rf-14"></a>
+<a id="rf-15"></a>
+<a id="rf-16"></a>
+<a id="rf-17"></a>
+<a id="rf-18"></a>
+<a id="rf-19"></a>
+<a id="rf-20"></a>
+<a id="rf-21"></a>
+<a id="rf-22"></a>
+<a id="rf-23"></a>
+<a id="rf-24"></a>
+<a id="rf-25"></a>
+<a id="rf-26"></a>
+<a id="rf-27"></a>
+<a id="rf-28"></a>
+<a id="rf-29"></a>
+<a id="rf-30"></a>
+<a id="rf-31"></a>
+<a id="rf-32"></a>
 <a id="src-phase3-research-appendix-starter-l886"></a>
-
-### AO. Phase 4 gap-fill — NIMS/ICS, Annex II + animal welfare, fission, reopen, entry screening, sanitation/damp, labour, group size (TH; 2026-10-09)
-
-*Source file:* [`phase4-gapfill-thin-chapters.md`](../06-project-log/research-log/phase4-gapfill-thin-chapters.md) (quotes there).
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="th-01"></a>TH-01 | FEMA, *National Incident Management System*, 3rd ed., Oct 2017 | https://opencommons.org/images/b/bc/Fema_nims_doctrine-2017.pdf (official https://www.fema.gov/sites/default/files/2020-07/fema_nims_doctrine-2017.pdf = 403 from box) | 200 (mirror) | STRONG (doctrine) | Yes — full PDF, quotes above |
-| <a id="th-02"></a>TH-02 | FEMA EMI, *IS-0100.c: An Introduction to the Incident Command System, ICS 100 — Student Manual* (Nov 2018) | https://opencommons.org/images/9/90/Is0100c_sm.pdf (official course zip: https://training.fema.gov/is/coursematerials.aspx?code=IS-100.c) | 200 (mirror) | STRONG (doctrine) | Yes |
-| <a id="th-03"></a>TH-03 | FEMA EMI, *ICS Review Document* (extracted from E/L/G 0300, Mar 2018) | https://training.fema.gov/emiweb/is/icsresource/assets/ics%20review%20document.pdf | 200 | STRONG (doctrine) | Yes |
-| <a id="th-04"></a>TH-04 | Antarctic Treaty, Protocol on Environmental Protection, **Annex II** (Conservation of Antarctic Fauna and Flora) — ATS text, Measure 16 (2009) attachment | https://documents.ats.aq/recatt/Att432_e.pdf | 200 | STRONG (treaty) | Yes — Art 4 |
-| <a id="th-05"></a>TH-05 | WOAH, *Terrestrial Animal Health Code*, Ch. 7.1 Introduction to the recommendations for animal welfare (2022 PDF) | https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/chapitre_aw_introduction.pdf | 200 | STRONG (standard) | Yes — Art 7.1.2 |
-| <a id="th-06"></a>TH-06 | WOAH, "Animal welfare" page | https://www.woah.org/en/what-we-do/animal-health-and-welfare/animal-welfare/ | 200 | STRONG | Yes |
-| <a id="th-07"></a>TH-07 | FAO, "Biosecurity in terrestrial animal value chains" | https://www.fao.org/animal-health/areas-of-work/biosecurity/en | 200 | STRONG (agency) | Yes |
-| <a id="th-08"></a>TH-08 | Hutterian Brethren (hutterites.org), "Daughter Colony" | https://hutterites.org/day-to-day/structure/daughter-colony/ | 200 | PARTIAL (self-description) | Yes |
-| <a id="th-09"></a>TH-09 | hutterites.org, "Structure" | https://hutterites.org/day-to-day/structure/ | 200 | PARTIAL (self-description) | Yes |
-| <a id="th-10"></a>TH-10 | hutterites.org, "Decision Making" | https://hutterites.org/day-to-day/structure/decision-making/ | 200 | PARTIAL (self-description) | Yes |
-| <a id="th-11"></a>TH-11 | Hostetler JA 1985, "History and relevance of the Hutterite population for genetic studies," *Am J Med Genet* 22(3):453–62, PMID 3904447 | https://pubmed.ncbi.nlm.nih.gov/3904447/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="th-12"></a>TH-12 | SDSU Agricultural Experiment Station, *The Hutterites and Their Agriculture: 100 years in South Dakota* | https://openprairie.sdstate.edu/cgi/viewcontent.cgi?article=1673&context=agexperimentsta_bulletins | **403** | — (not read) | **No** — worklist; not used |
-| <a id="th-13"></a>TH-13 | *Encyclopaedia Judaica*, "Kibbutz Movement" (Jewish Virtual Library) | https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0012_0_11103.html | 200 | PARTIAL | Yes |
-| <a id="th-14"></a>TH-14 | WHO, *Recommended criteria for declaring the end of the Ebola virus disease outbreak* | https://cdn.who.int/media/docs/default-source/inaugural-who-partners-forum/who-recommended-criteria-for-declaring-the-end-of-the-ebola-virus-disease-outbreak66f84945-16d5-4141-872a-15508a6eb0de.pdf | 200 | STRONG | Yes |
-| <a id="th-15"></a>TH-15 | WHO, "WHO announces end of Ebola outbreak in southern Sudan" (7 Aug 2004) | https://www.who.int/emergencies/disease-outbreak-news/item/2004_08_07-en | 200 | STRONG | Yes |
-| <a id="th-16"></a>TH-16 | SCAR & COMNAP, *Inter-continental Checklists for supply chain managers … reduction in risk of transfer of non-native species* (May 2019; ATCM XLII Att 068) | https://documents.ats.aq/ATCM42/att/ATCM42_att068_e.pdf | 200 | STRONG | Yes |
-| <a id="th-17"></a>TH-17 | CEP, *Non-Native Species Manual*, rev. 2019 | https://documents.ats.aq/atcm42/ww/atcm42_ww008_e.pdf | 200 | STRONG | Yes — objective + principles |
-| <a id="th-18"></a>TH-18 | IOM, *The Migration Health Assessment Programme* info sheet (May 2025) | https://www.iom.int/sites/g/files/tmzbdl2616/files/hap-2_pager_info-sheet_may-2025.pdf | **403** | — (not read) | **No** — worklist |
-| <a id="th-19"></a>TH-19 | IOM, *Migration Health Assessments and Travel Health Assistance* | https://publications.iom.int/system/files/pdf/migration-health-assessments.pdf | **403** | — (not read) | **No** — worklist |
-| <a id="th-20"></a>TH-20 | WHO, *Guidelines on sanitation and health* (2018), ISBN 978-92-4-151470-5 | https://www.who.int/publications/i/item/9789241514705 (landing 200); PDF read from Eawag mirror https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/schwerpunkte/sesp/ConCad/resource_package_new/06_uncategorised/12_guidelines_sanitation_health.pdf | 200 | STRONG | Yes — Recs 1–4 |
-| <a id="th-21"></a>TH-21 | WHO Regional Office for Europe, *WHO guidelines for indoor air quality: dampness and mould* (2009), executive summary, ISBN 978-92-890-4168-3 | https://iris.who.int/server/api/core/bitstreams/f9aff79a-8357-4e04-9e3d-08928686899a/content | 200 | STRONG | Yes — guideline bullets |
-| <a id="th-22"></a>TH-22 | Abramitzky R 2011, "Lessons from the Kibbutz on the Equality-Incentives Trade-Off," *J Econ Perspect* 25(1):185–208, DOI 10.1257/jep.25.1.185 | https://www.aeaweb.org/articles?id=10.1257/jep.25.1.185 | 200 (abstract; full PDF 403) | PARTIAL | Abstract |
-| <a id="th-23"></a>TH-23 | Lasker J et al. 2011, "Time banking and health," *Health Promot Pract* 12(1):102–15, PMID 20685912 | https://pubmed.ncbi.nlm.nih.gov/20685912/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="th-24"></a>TH-24 | Azizan NS et al. 2026, "Willingness, motivators and barriers to time bank participation: A scoping review," *PLoS One* 21(4):e0322760, PMID 41920919 | https://pubmed.ncbi.nlm.nih.gov/41920919/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="th-25"></a>TH-25 | Zhou WX, Sornette D, Hill RA, Dunbar RIM 2005, "Discrete hierarchical organization of social group sizes," *Proc R Soc B* 272:439–44, PMID 15734699 | https://pubmed.ncbi.nlm.nih.gov/15734699/ | 200 (E-utilities) | PARTIAL | Abstract |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L918 | applies: Crisis 12 | skip: 0 -->
+<a id="ao-phase-4-gap-fill--nimsics-annex-ii--animal-welfare-fission-reopen-entry-screening-sanitationdamp-labour-group-size-th-2026-10-09"></a>
+<a id="th-01"></a>
+<a id="th-02"></a>
+<a id="th-03"></a>
+<a id="th-04"></a>
+<a id="th-05"></a>
+<a id="th-06"></a>
+<a id="th-07"></a>
+<a id="th-08"></a>
+<a id="th-09"></a>
+<a id="th-10"></a>
+<a id="th-11"></a>
+<a id="th-12"></a>
+<a id="th-13"></a>
+<a id="th-14"></a>
+<a id="th-15"></a>
+<a id="th-16"></a>
+<a id="th-17"></a>
+<a id="th-18"></a>
+<a id="th-19"></a>
+<a id="th-20"></a>
+<a id="th-21"></a>
+<a id="th-22"></a>
+<a id="th-23"></a>
+<a id="th-24"></a>
+<a id="th-25"></a>
 <a id="src-phase3-research-appendix-starter-l918"></a>
-
-### AP. Phase 5 evidence re-base — outcome sources replacing legal bases (EB; 2026-10-09)
-
-*Source file:* [`phase5-evidence-rebase.md`](../06-project-log/research-log/phase5-evidence-rebase.md) (quotes there). Solitary/detention harm; de-escalation; starvation physiology; SV response (EC, PEP); triage scores; youth work; monitoring; leadership; contact/population size; energy and water need; remains pathogen risk; funeral rites; faith practice and discrimination; quarantine adherence.
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="eb-01"></a>EB-01 | Brinkley-Rubinstein L et al. 2019, "Association of restrictive housing during incarceration with mortality after release", *JAMA Netw Open* 2:e1912516, PMID 31584680 | https://pubmed.ncbi.nlm.nih.gov/31584680/ | 200 (E-utilities) | STRONG (assoc.) | Abstract |
-| <a id="eb-02"></a>EB-02 | Kaba F et al. 2014, "Solitary confinement and risk of self-harm among jail inmates", *Am J Public Health* 104:442–7, PMID 24521238 | https://pubmed.ncbi.nlm.nih.gov/24521238/ | 200 (E-utilities) | STRONG (assoc.) | Abstract |
-| <a id="eb-03"></a>EB-03 | Luigi M et al. 2020, "Shedding light on 'the hole'…", *Front Psychiatry* 11:840, PMID 32973582 | https://pubmed.ncbi.nlm.nih.gov/32973582/ | 200 (E-utilities) | STRONG | Abstract |
-| <a id="eb-04"></a>EB-04 | Wildeman C, Andersen LH 2020, "Solitary confinement placement and post-release mortality risk…", *Lancet Public Health* 5:e107–13, PMID 32032555 | https://pubmed.ncbi.nlm.nih.gov/32032555/ | 200 (E-utilities) | STRONG (assoc.) | Abstract |
-| <a id="eb-05"></a>EB-05 | Andersen HS et al. 2000, "A longitudinal study of prisoners on remand…", *Acta Psychiatr Scand* 102:19–25, PMID 10892605 | https://pubmed.ncbi.nlm.nih.gov/10892605/ | 200 (E-utilities) | STRONG | Abstract |
-| <a id="eb-06"></a>EB-06 | Lowenkamp CT, VanNostrand M, Holsinger A 2013, *The Hidden Costs of Pretrial Detention* (Laura and John Arnold Foundation) | https://static.prisonpolicy.org/scans/ljaf/LJAF_Report_hidden-costs_FNL.pdf | 200 | PARTIAL (observational; foundation report) | Full PDF |
-| <a id="eb-07"></a>EB-07 | Engel RS, Corsaro N, Isaza GT, McManus HD 2022, "Assessing the impact of de-escalation training on police behavior…", *Criminology & Public Policy* 21(2):199–233; read in National Policing Institute supplemental findings report (Dec 2022) | https://www.policinginstitute.org/wp-content/uploads/2022/12/LMPD_ICAT-Evaluation-Supplemental-Findings_FINAL_12.9.22-Reissue.pdf (journal page https://onlinelibrary.wiley.com/doi/10.1111/1745-9133.12574 = bot wall) | 200 (report) | PARTIAL (one site, RCT) | Report text |
-| <a id="eb-08"></a>EB-08 | Kalm LM, Semba RD 2005, "They starved so that others be better fed…", *J Nutr* 135:1347–52, PMID 15930436 | https://pubmed.ncbi.nlm.nih.gov/15930436/ | 200 (E-utilities) | STRONG (physiology) | Abstract |
-| <a id="eb-09"></a>EB-09 | Dworkin ER et al. 2019, "Social reactions to disclosure of interpersonal violence and psychopathology…", *Clin Psychol Rev* 72:101750, PMID 31260816 | https://pubmed.ncbi.nlm.nih.gov/31260816/ | 200 (E-utilities) | STRONG (assoc.) | Abstract |
-| <a id="eb-10"></a>EB-10 | Glasier AF et al. 2010, "Ulipristal acetate versus levonorgestrel for emergency contraception…", *Lancet* 375:555–62, PMID 20116841 | https://pubmed.ncbi.nlm.nih.gov/20116841/ | 200 (E-utilities) | STRONG | Abstract |
-| <a id="eb-11"></a>EB-11 | Cardo DM et al. 1997, "A case-control study of HIV seroconversion in health care workers after percutaneous exposure", *N Engl J Med* 337:1485–90, PMID 9366579 | https://pubmed.ncbi.nlm.nih.gov/9366579/ | 200 (E-utilities) | STRONG | Abstract |
-| <a id="eb-12"></a>EB-12 | Emau P et al. 2006, "Post-exposure prophylaxis for SIV revisited…", *AIDS Res Ther* 3:29, PMID 17132170 | https://pubmed.ncbi.nlm.nih.gov/17132170/ | 200 (E-utilities) | PARTIAL (animal) | Abstract |
-| <a id="eb-13"></a>EB-13 | Keller MB et al. 2022, "Preintubation SOFA score for predicting COVID-19 mortality…", *Crit Care Med* 50:1051–62, PMID 35302957 | https://pubmed.ncbi.nlm.nih.gov/35302957/ | 200 (E-utilities) | STRONG | Abstract |
-| <a id="eb-14"></a>EB-14 | Iezzoni LI et al. 2021, "Physicians' perceptions of people with disability and their health care", *Health Aff* 40:297–306, PMID 33523739 | https://pubmed.ncbi.nlm.nih.gov/33523739/ | 200 (E-utilities) | STRONG (survey) | Abstract |
-| <a id="eb-15"></a>EB-15 | Staff J et al. 2010, "Adolescent work intensity, school performance, and academic engagement", *Sociol Educ* 83:183–200, PMID 20802795 | https://pubmed.ncbi.nlm.nih.gov/20802795/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="eb-16"></a>EB-16 | Bachman JG et al. 2011, "Twelfth-grade student work intensity linked to later educational attainment and substance use…", *Dev Psychol* 47:344–63, PMID 21171751 | https://pubmed.ncbi.nlm.nih.gov/21171751/ | 200 (E-utilities) | PARTIAL–STRONG | Abstract |
-| <a id="eb-17"></a>EB-17 | Apel R et al. 2008, "Using state child labor laws to identify the causal effect of youth employment…", *J Quant Criminol* 24:337–62, PMID 23825897 | https://pubmed.ncbi.nlm.nih.gov/23825897/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="eb-18"></a>EB-18 | Layne LA et al. 1994, "Adolescent occupational injuries requiring hospital emergency department treatment…", *Am J Public Health* 84:657–60, PMID 8154574 | https://pubmed.ncbi.nlm.nih.gov/8154574/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="eb-19"></a>EB-19 | CDC 2010, "Occupational injuries and deaths among younger workers — United States, 1998–2007", *MMWR* 59(15):449–55, PMID 20414187 | https://pubmed.ncbi.nlm.nih.gov/20414187/ | 200 (E-utilities) | STRONG (surveillance data) | Abstract |
-| <a id="eb-20"></a>EB-20 | Ravid DM et al. 2023, "A meta-analysis of the effects of electronic performance monitoring on work outcomes", *Personnel Psychology* 76(1), DOI 10.1111/peps.12514 | https://gwern.net/doc/sociology/technology/2022-ravid.pdf (mirror; publisher https://onlinelibrary.wiley.com/doi/10.1111/peps.12514) | 200 (mirror) | STRONG (workplace) | Full PDF |
-| <a id="eb-21"></a>EB-21 | Siegel R, König CJ, Lazar V 2022, "The impact of electronic monitoring on employees' job satisfaction, stress, performance, and counterproductive work behavior: A meta-analysis", *Comput Hum Behav Rep* 8:100227 | https://scidoc.sulb.uni-saarland.de/bitstream/20.500.11880/34042/1/1-s2.0-S2451958822000616-main.pdf | **403** (sciencedirect also 403; Crossref metadata 200, no abstract) | — | **No** — not used |
-| <a id="eb-22"></a>EB-22 | Jensen J, Thompson S 2016, "The Incident Command System: a literature review", *Disasters* 40:158–82, PMID 26271932 | https://pubmed.ncbi.nlm.nih.gov/26271932/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="eb-23"></a>EB-23 | Hunziker S et al. 2010, "Brief leadership instructions improve cardiopulmonary resuscitation in a high-fidelity simulation: a randomized controlled trial", *Crit Care Med* 38:1086–91, PMID 20124886 | https://pubmed.ncbi.nlm.nih.gov/20124886/ | 200 (E-utilities) | STRONG (simulation) | Abstract |
-| <a id="eb-24"></a>EB-24 | Hunziker S et al. 2018, "Effects of designated leadership and team-size on cardiopulmonary resuscitation: the BaWaSim trial", *J Crit Care* 48:72–7, PMID 30172964 | https://pubmed.ncbi.nlm.nih.gov/30172964/ | 200 (E-utilities) | STRONG (simulation) | Abstract |
-| <a id="eb-25"></a>EB-25 | Kline MA, Boyd R 2010, "Population size predicts technological complexity in Oceania", *Proc R Soc B* 277:2559–64, PMID 20392733 | https://pubmed.ncbi.nlm.nih.gov/20392733/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="eb-26"></a>EB-26 | Pontzer H et al. 2021, "Daily energy expenditure through the human life course", *Science* 373:808–12, PMID 34385400 | https://pubmed.ncbi.nlm.nih.gov/34385400/ | 200 (E-utilities) | STRONG | Abstract |
-| <a id="eb-27"></a>EB-27 | Howard G, Bartram J, Williams A, Overbo A, Fuente D, Geere J-A 2020, *Domestic water quantity, service level and health*, 2nd ed. (WHO), ISBN 978-92-4-001524-1 | https://iris.who.int/server/api/core/bitstreams/ca623971-c9ee-4a72-9f60-f2a389ffb5c7/content (landing https://www.who.int/publications/i/item/9789240015241) | 200 | PARTIAL (evidence review; hygiene minimum = expert opinion) | Full PDF |
-| <a id="eb-28"></a>EB-28 | Morgan O 2004, "Infectious disease risks from dead bodies following natural disasters", *Rev Panam Salud Publica* 15:307–12, PMID 15231077 | https://pubmed.ncbi.nlm.nih.gov/15231077/ | 200 (E-utilities) | PARTIAL–STRONG | Abstract |
-| <a id="eb-29"></a>EB-29 | Burrell A, Selman LE 2022, "How do funeral practices impact bereaved relatives' mental health, grief and bereavement?…", *Omega* 85:345–83, PMID 32640878 | https://pubmed.ncbi.nlm.nih.gov/32640878/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="eb-30"></a>EB-30 | Mitima-Verloop HB et al. 2022, "Restricted mourning…", *Front Psychiatry* 13:878818, PMID 35711586 | https://pubmed.ncbi.nlm.nih.gov/35711586/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="eb-31"></a>EB-31 | Li S et al. 2016, "Association of religious service attendance with mortality among women", *JAMA Intern Med* 176:777–85, PMID 27183175 | https://pubmed.ncbi.nlm.nih.gov/27183175/ | 200 (E-utilities) | STRONG (assoc.) | Abstract |
-| <a id="eb-32"></a>EB-32 | Pascoe EA, Smart Richman L 2009, "Perceived discrimination and health: a meta-analytic review", *Psychol Bull* 135:531–54, PMID 19586161 | https://pubmed.ncbi.nlm.nih.gov/19586161/ | 200 (E-utilities) | STRONG | Abstract |
-| <a id="eb-33"></a>EB-33 | Murrar S et al. 2024, "Relationships between religious commitment, workplace experiences, and professional and psychological outcomes among U.S. Muslim physicians", *Acad Med* 99:1423–31, PMID 38442193 | https://pubmed.ncbi.nlm.nih.gov/38442193/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="eb-34"></a>EB-34 | Dunbar RIM, Sosis R 2018, "Optimising human community sizes", *Evol Hum Behav* 39:106–11, PMID 29333060 | https://pubmed.ncbi.nlm.nih.gov/29333060/ | 200 (E-utilities) | PARTIAL | Abstract |
-| <a id="eb-35"></a>EB-35 | Brooks SK et al. 2020, "The psychological impact of quarantine and how to reduce it: rapid review of the evidence", *Lancet* 395:912–20, PMID 32112714 | https://pubmed.ncbi.nlm.nih.gov/32112714/ | 200 (E-utilities) | PARTIAL–STRONG | Abstract |
-| <a id="eb-36"></a>EB-36 | Webster RK et al. 2020, "How to improve adherence with quarantine: rapid review of the evidence", *Public Health* 182:163–9, PMID 32334182 | https://pubmed.ncbi.nlm.nih.gov/32334182/ | 200 (E-utilities) | PARTIAL | Abstract |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L961 | applies: Crisis 12 | skip: 0 -->
+<a id="ap-phase-5-evidence-re-base--outcome-sources-replacing-legal-bases-eb-2026-10-09"></a>
+<a id="eb-01"></a>
+<a id="eb-02"></a>
+<a id="eb-03"></a>
+<a id="eb-04"></a>
+<a id="eb-05"></a>
+<a id="eb-06"></a>
+<a id="eb-07"></a>
+<a id="eb-08"></a>
+<a id="eb-09"></a>
+<a id="eb-10"></a>
+<a id="eb-11"></a>
+<a id="eb-12"></a>
+<a id="eb-13"></a>
+<a id="eb-14"></a>
+<a id="eb-15"></a>
+<a id="eb-16"></a>
+<a id="eb-17"></a>
+<a id="eb-18"></a>
+<a id="eb-19"></a>
+<a id="eb-20"></a>
+<a id="eb-21"></a>
+<a id="eb-22"></a>
+<a id="eb-23"></a>
+<a id="eb-24"></a>
+<a id="eb-25"></a>
+<a id="eb-26"></a>
+<a id="eb-27"></a>
+<a id="eb-28"></a>
+<a id="eb-29"></a>
+<a id="eb-30"></a>
+<a id="eb-31"></a>
+<a id="eb-32"></a>
+<a id="eb-33"></a>
+<a id="eb-34"></a>
+<a id="eb-35"></a>
+<a id="eb-36"></a>
 <a id="src-phase3-research-appendix-starter-l961"></a>
-
-### AQ. Phase 5b — outcome sources for the GAP chapters (GO; 2026-10-09)
-
-*Source file:* [`phase5-gap-outcomes.md`](../06-project-log/research-log/phase5-gap-outcomes.md) (quotes there). Handover / checklists / shift length / counts / search; drill design + debriefing; force training + custody suicide; quarantine, screening, test-to-release, reopen, historical entry quarantine, contact, propagules, hand hygiene; burials, viewing, grief; privacy and care-seeking; staffing; PMV accuracy; victim identification. HTTP checked 2026-10-09 EDT (PubMed E-utilities unless noted).
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="go-01"></a>GO-01 | Starmer AJ et al. 2014, "Changes in medical errors after implementation of a handoff program", *N Engl J Med* 371(19):1803–12, PMID 25372088 | https://pubmed.ncbi.nlm.nih.gov/25372088/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-02"></a>GO-02 | Hughes AM et al. 2016, "Saving lives: A meta-analysis of team training in healthcare", *J Appl Psychol* 101(9):1266–304, PMID 27599089 | https://pubmed.ncbi.nlm.nih.gov/27599089/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-03"></a>GO-03 | Haynes AB et al. 2009, "A surgical safety checklist to reduce morbidity and mortality in a global population", *N Engl J Med* 360(5):491–9, PMID 19144931 | https://pubmed.ncbi.nlm.nih.gov/19144931/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-04"></a>GO-04 | Arriaga AF et al. 2013, "Simulation-based trial of surgical-crisis checklists", *N Engl J Med* 368(3):246–53, PMID 23323901 | https://pubmed.ncbi.nlm.nih.gov/23323901/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-05"></a>GO-05 | Landrigan CP et al. 2004, "Effect of reducing interns' work hours on serious medical errors in intensive care units", *N Engl J Med* 351(18):1838–48, PMID 15509817 | https://pubmed.ncbi.nlm.nih.gov/15509817/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-06"></a>GO-06 | Gawande AA et al. 2003, "Risk factors for retained instruments and sponges after surgery", *N Engl J Med* 348(3):229–35, PMID 12529464 | https://pubmed.ncbi.nlm.nih.gov/12529464/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-07"></a>GO-07 | Adams AL et al. 2007, "Search is a time-critical event: when search and rescue missions may become futile", *Wilderness Environ Med* 18(2):95–101, PMID 17590071 | https://pubmed.ncbi.nlm.nih.gov/17590071/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-08"></a>GO-08 | Macintyre AG et al. 2011, "Survival interval in earthquake entrapments…", *Disaster Med Public Health Prep* 5(1):13–22, PMID 21357474 | https://pubmed.ncbi.nlm.nih.gov/21357474/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-09"></a>GO-09 | Djalali A et al. 2012, "Hospital Incident Command System (HICS) performance in Iran; decision making during disasters", *Scand J Trauma Resusc Emerg Med* 20:14, PMID 22309772 | https://pubmed.ncbi.nlm.nih.gov/22309772/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-10"></a>GO-10 | Cook DA et al. 2011, "Technology-enhanced simulation for health professions education: a systematic review and meta-analysis", *JAMA* 306(9):978–88, PMID 21900138 | https://pubmed.ncbi.nlm.nih.gov/21900138/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-11"></a>GO-11 | Cook DA et al. 2013, "Comparative effectiveness of instructional design features in simulation-based education…", *Med Teach* 35(1):e867–98, PMID 22938677 | https://pubmed.ncbi.nlm.nih.gov/22938677/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-12"></a>GO-12 | Sutton RM et al. 2011, "Low-dose, high-frequency CPR training improves skill retention of in-hospital pediatric providers", *Pediatrics* 128(1):e145–51, PMID 21646262 | https://pubmed.ncbi.nlm.nih.gov/21646262/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-13"></a>GO-13 | Mileder LP et al. 2023, "Sustained decrease in latent safety threats through regular interprofessional in situ simulation training of neonatal emergencies", *BMJ Open Qual* 12(4):e002567, PMID 38154819 | https://pubmed.ncbi.nlm.nih.gov/38154819/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-14"></a>GO-14 | Tomas ME et al. 2015, "Contamination of Health Care Personnel During Removal of Personal Protective Equipment", *JAMA Intern Med* 175(12):1904–10, PMID 26457544 | https://pubmed.ncbi.nlm.nih.gov/26457544/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-15"></a>GO-15 | Rose S et al. 2002, "Psychological debriefing for preventing post traumatic stress disorder (PTSD)", *Cochrane Database Syst Rev* (2):CD000560, PMID 12076399 | https://pubmed.ncbi.nlm.nih.gov/12076399/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-16"></a>GO-16 | Tuckey MR, Scott JE 2014, "Group critical incident stress debriefing with emergency services personnel: a randomized controlled trial", *Anxiety Stress Coping* 27(1):38–54, PMID 23799773 | https://pubmed.ncbi.nlm.nih.gov/23799773/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-17"></a>GO-17 | Yokum D et al. 2019, "A randomized control trial evaluating the effects of police body-worn cameras", *PNAS* 116(21):10329–32, PMID 31064877 | https://pubmed.ncbi.nlm.nih.gov/31064877/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-18"></a>GO-18 | Wood G, Tyler TR, Papachristos AV 2020, "Procedural justice training reduces police use of force and complaints against officers", *PNAS* 117(18):9815–21, PMID 32312803 | https://pubmed.ncbi.nlm.nih.gov/32312803/ | 200 | PARTIAL (read with GO-19) | Abstract (verbatim quotes in source file) |
-| <a id="go-19"></a>GO-19 | "Correction for Wood et al. …", *PNAS* 2021 118(27):e2110138118, PMID 34183424 (text read on PMC8271802) | https://pmc.ncbi.nlm.nih.gov/articles/PMC8271802/ | 200 (PMC); pnas.org bot wall | PARTIAL | Correction text read on PMC |
-| <a id="go-20"></a>GO-20 | Pina-Sánchez J, Brunton-Smith I 2020, "Reassessing the relationship between procedural justice and police legitimacy", *Law Hum Behav* 44(5):377–93, PMID 33090865 | https://pubmed.ncbi.nlm.nih.gov/33090865/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-21"></a>GO-21 | Zhong S et al. 2021, "Risk factors for suicide in prisons: a systematic review and meta-analysis", *Lancet Public Health* 6(3):e164–74, PMID 33577780 | https://pubmed.ncbi.nlm.nih.gov/33577780/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-22"></a>GO-22 | Nussbaumer-Streit B et al. 2020, "Quarantine alone or in combination with other public health measures to control COVID-19: a rapid review", *Cochrane Database Syst Rev* 9:CD013574, PMID 33959956 | https://pubmed.ncbi.nlm.nih.gov/33959956/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-23"></a>GO-23 | Quilty BJ et al. 2021, "Quarantine and testing strategies in contact tracing for SARS-CoV-2: a modelling study", *Lancet Public Health* 6(3):e175–83, PMID 33484644 | https://pubmed.ncbi.nlm.nih.gov/33484644/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-24"></a>GO-24 | Li Y et al. 2021, "The temporal association of introducing and lifting non-pharmaceutical interventions with the time-varying reproduction number (R) of SARS-CoV-2…", *Lancet Infect Dis* 21(2):193–202, PMID 33729915 | https://pubmed.ncbi.nlm.nih.gov/33729915/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-25"></a>GO-25 | Rocklöv J et al. 2020, "COVID-19 outbreak on the Diamond Princess cruise ship…", *J Travel Med* 27(3):taaa030, PMID 32109273 | https://pubmed.ncbi.nlm.nih.gov/32109273/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-26"></a>GO-26 | Gostic K et al. 2020, "Estimated effectiveness of symptom and risk screening to prevent the spread of COVID-19", *eLife* 9:e55570, PMID 32091395 | https://pubmed.ncbi.nlm.nih.gov/32091395/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-27"></a>GO-27 | Allen TR et al. 1973, "An outbreak of common colds at an Antarctic base after seventeen weeks of complete isolation", *J Hyg (Lond)* 71(4):657–67, PMID 4520509 | https://pubmed.ncbi.nlm.nih.gov/4520509/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-28"></a>GO-28 | Warshauer DM et al. 1989, "Rhinovirus infections in an isolated antarctic station…", *Am J Epidemiol* 129(2):319–40, PMID 2536217 | https://pubmed.ncbi.nlm.nih.gov/2536217/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-29"></a>GO-29 | McLeod MA et al. 2008, "Protective effect of maritime quarantine in South Pacific jurisdictions, 1918-19 influenza pandemic", *Emerg Infect Dis* 14(3):468–70, PMID 18325264 | https://pubmed.ncbi.nlm.nih.gov/18325264/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-30"></a>GO-30 | Markel H et al. 2006, "Nonpharmaceutical influenza mitigation strategies, US communities, 1918-1920 pandemic", *Emerg Infect Dis* 12(12):1961–4, PMID 17326953 | https://pubmed.ncbi.nlm.nih.gov/17326953/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-31"></a>GO-31 | Walker RS, Sattenspiel L, Hill KR 2015, "Mortality from contact-related epidemics among indigenous populations in Greater Amazonia", *Sci Rep* 5:14032, PMID 26354026 | https://pubmed.ncbi.nlm.nih.gov/26354026/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-32"></a>GO-32 | Pettigrew TF, Tropp LR 2006, "A meta-analytic test of intergroup contact theory", *J Pers Soc Psychol* 90(5):751–83, PMID 16737372 | https://pubmed.ncbi.nlm.nih.gov/16737372/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-33"></a>GO-33 | Chown SL et al. 2012, "Continent-wide risk assessment for the establishment of nonindigenous species in Antarctica", *PNAS* 109(13):4938–43, PMID 22393003 | https://pubmed.ncbi.nlm.nih.gov/22393003/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-34"></a>GO-34 | Lee JE, Chown SL 2009, "Breaching the dispersal barrier to invasion: quantification and management", *Ecol Appl* 19(7):1944–59, PMID 19831082 | https://pubmed.ncbi.nlm.nih.gov/19831082/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-35"></a>GO-35 | Aiello AE et al. 2008, "Effect of hand hygiene on infectious disease risk in the community setting: a meta-analysis", *Am J Public Health* 98(8):1372–81, PMID 18556606 | https://pubmed.ncbi.nlm.nih.gov/18556606/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-36"></a>GO-36 | Tiffany A et al. 2017, "Estimating the number of secondary Ebola cases resulting from an unsafe burial…", *PLoS Negl Trop Dis* 11(6):e0005491, PMID 28640823 | https://pubmed.ncbi.nlm.nih.gov/28640823/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-37"></a>GO-37 | Omerov P et al. 2014, "Viewing the body after bereavement due to suicide: a population-based survey in Sweden", *PLoS One* 9(7):e101799, PMID 24999660 | https://pubmed.ncbi.nlm.nih.gov/24999660/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-38"></a>GO-38 | Hughes P et al. 2002, "Assessment of guidelines for good practice in psychosocial care of mothers after stillbirth: a cohort study", *Lancet* 360(9327):114–8, PMID 12126820 | https://pubmed.ncbi.nlm.nih.gov/12126820/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-39"></a>GO-39 | Lundorff M et al. 2017, "Prevalence of prolonged grief disorder in adult bereavement: A systematic review and meta-analysis", *J Affect Disord* 212:138–49, PMID 28167398 | https://pubmed.ncbi.nlm.nih.gov/28167398/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-40"></a>GO-40 | Wittouck C et al. 2011, "The prevention and treatment of complicated grief: a meta-analysis", *Clin Psychol Rev* 31(1):69–78, PMID 21130937 | https://pubmed.ncbi.nlm.nih.gov/21130937/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-41"></a>GO-41 | Aiken LH et al. 2002, "Hospital nurse staffing and patient mortality, nurse burnout, and job dissatisfaction", *JAMA* 288(16):1987–93, PMID 12387650 | https://pubmed.ncbi.nlm.nih.gov/12387650/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-42"></a>GO-42 | Needleman J et al. 2011, "Nurse staffing and inpatient hospital mortality", *N Engl J Med* 364(11):1037–45, PMID 21410372 | https://pubmed.ncbi.nlm.nih.gov/21410372/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-43"></a>GO-43 | Ford CA et al. 1997, "Influence of physician confidentiality assurances on adolescents' willingness to disclose information and seek future health care…", *JAMA* 278(12):1029–34, PMID 9307357 | https://pubmed.ncbi.nlm.nih.gov/9307357/ | 200 | STRONG | Abstract (verbatim quotes in source file) |
-| <a id="go-44"></a>GO-44 | Cheung T, Schiavon S, Parkinson T, Li P, Brager G 2019, "Analysis of the accuracy on PMV–PPD model using the ASHRAE Global Thermal Comfort Database II", *Build Environ* 153:205–17, DOI 10.1016/j.buildenv.2019.01.055 (abstract quoted in IEA EBC Annex 69 Deliverable 1) | https://iea-ebc.org/Data/publications/EBC_Annex_69_%20Deliverable_1.pdf | 200 (IEA PDF); escholarship 403 | STRONG | IEA PDF reproduces abstract |
-| <a id="go-45"></a>GO-45 | Bukoh MX, Siah CR 2020, "A systematic review on the structured handover interventions between nurses in improving patient safety outcomes", *J Nurs Manag* 28(3):744–55, PMID 31859377 | https://pubmed.ncbi.nlm.nih.gov/31859377/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-46"></a>GO-46 | Oyibo K et al. 2022, "Factors Influencing the Adoption of Contact Tracing Applications: Systematic Review and Recommendations", *Front Digit Health* 4:862466, PMID 35592459 | https://pubmed.ncbi.nlm.nih.gov/35592459/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-47"></a>GO-47 | Agaku IT et al. 2014, "Concern about security and privacy, and perceived control over collection and use of health information are related to withholding of health information from healthcare providers", *J Am Med Inform Assoc* 21(2):374–8, PMID 23975624 | https://pubmed.ncbi.nlm.nih.gov/23975624/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-48"></a>GO-48 | von der Forst M et al. 2026, "Improving preparedness for mass casualty incidents in hospitals: insights from a large-scale simulation exercise with geotracking…", *BMC Emerg Med* 26(1):97, PMID 41803710 | https://pubmed.ncbi.nlm.nih.gov/41803710/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-49"></a>GO-49 | Puntis S et al. 2018, "A systematic review of co-responder models of police mental health 'street' triage", *BMC Psychiatry* 18(1):256, PMID 30111302 | https://pubmed.ncbi.nlm.nih.gov/30111302/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-50"></a>GO-50 | Djaafara BA et al. 2021, "A Quantitative Framework for Defining the End of an Infectious Disease Outbreak: Application to Ebola Virus Disease", *Am J Epidemiol* 190(4):642–51, PMID 33511390 | https://pubmed.ncbi.nlm.nih.gov/33511390/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-51"></a>GO-51 | Morgan OW, Sribanditmongkol P, Perera C et al. 2006, "Mass fatality management following the South Asian tsunami disaster: case studies in Thailand, Indonesia, and Sri Lanka", *PLoS Med* 3(6):e195, PMID 16737348 | https://pubmed.ncbi.nlm.nih.gov/16737348/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-| <a id="go-52"></a>GO-52 | Schou MP, Knudsen PJ 2012, "The Danish Disaster Victim Identification effort in the Thai tsunami: organisation and results", *Forensic Sci Med Pathol* 8(2):125–30, PMID 22113326 | https://pubmed.ncbi.nlm.nih.gov/22113326/ | 200 | PARTIAL | Abstract (verbatim quotes in source file) |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L1020 | applies: Crisis 12 | skip: 0 -->
+<a id="aq-phase-5b--outcome-sources-for-the-gap-chapters-go-2026-10-09"></a>
+<a id="go-01"></a>
+<a id="go-02"></a>
+<a id="go-03"></a>
+<a id="go-04"></a>
+<a id="go-05"></a>
+<a id="go-06"></a>
+<a id="go-07"></a>
+<a id="go-08"></a>
+<a id="go-09"></a>
+<a id="go-10"></a>
+<a id="go-11"></a>
+<a id="go-12"></a>
+<a id="go-13"></a>
+<a id="go-14"></a>
+<a id="go-15"></a>
+<a id="go-16"></a>
+<a id="go-17"></a>
+<a id="go-18"></a>
+<a id="go-19"></a>
+<a id="go-20"></a>
+<a id="go-21"></a>
+<a id="go-22"></a>
+<a id="go-23"></a>
+<a id="go-24"></a>
+<a id="go-25"></a>
+<a id="go-26"></a>
+<a id="go-27"></a>
+<a id="go-28"></a>
+<a id="go-29"></a>
+<a id="go-30"></a>
+<a id="go-31"></a>
+<a id="go-32"></a>
+<a id="go-33"></a>
+<a id="go-34"></a>
+<a id="go-35"></a>
+<a id="go-36"></a>
+<a id="go-37"></a>
+<a id="go-38"></a>
+<a id="go-39"></a>
+<a id="go-40"></a>
+<a id="go-41"></a>
+<a id="go-42"></a>
+<a id="go-43"></a>
+<a id="go-44"></a>
+<a id="go-45"></a>
+<a id="go-46"></a>
+<a id="go-47"></a>
+<a id="go-48"></a>
+<a id="go-49"></a>
+<a id="go-50"></a>
+<a id="go-51"></a>
+<a id="go-52"></a>
 <a id="src-phase3-research-appendix-starter-l1020"></a>
-
-### AR. Phase 5c — near-READY outcome push (NR; 2026-10-09)
-
-*Source file:* [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) (quotes there). Drug shelf life; antibiotic stewardship; intoxicant hours and cost; group dissent; quarantine-system failures; earthquake time-to-rescue; team cohesion; firearm access and storage (process only); shift length and rest breaks; grief-screening timing; span of control (no optimum); cemetery leachate; alkaline hydrolysis; carcass composting; nursing-home evacuation; group privacy; trade, refugee and émigré outcomes; historical expulsions.
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="nr-01"></a>NR-01 | Lyon RC, Taylor JS, Porter DA et al. 2006, "Stability profiles of drug products extended beyond labeled expiration dates", *J Pharm Sci* 95(7):1549–60, PMID 16721796 | https://pubmed.ncbi.nlm.nih.gov/16721796/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-02"></a>NR-02 | Davey P, Marwick CA, Scott CL et al. 2017, "Interventions to improve antibiotic prescribing practices for hospital inpatients", *Cochrane Database Syst Rev* 2:CD003543, PMID 28178770 | https://pubmed.ncbi.nlm.nih.gov/28178770/ | 200 | STRONG | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-03"></a>NR-03 | Hahn RA, Kuzara JL, Elder R et al. 2010, "Effectiveness of policies restricting hours of alcohol sales in preventing excessive alcohol consumption and related harms", *Am J Prev Med* 39(6):590–604, PMID 21084080 | https://pubmed.ncbi.nlm.nih.gov/21084080/ | 200 | STRONG | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-04"></a>NR-04 | Wagenaar AC, Salois MJ, Komro KA 2009, "Effects of beverage alcohol price and tax levels on drinking: a meta-analysis of 1003 estimates from 112 studies", *Addiction* 104(2):179–90, PMID 19149811 | https://pubmed.ncbi.nlm.nih.gov/19149811/ | 200 | STRONG | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-05"></a>NR-05 | Schulz-Hardt S, Brodbeck FC, Mojzisch A et al. 2006, "Group decision making in hidden profile situations: dissent as a facilitator for decision quality", *J Pers Soc Psychol* 91(6):1080–93, PMID 17144766 | https://pubmed.ncbi.nlm.nih.gov/17144766/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-06"></a>NR-06 | Grout L, Katar A, Ait Ouakrim D et al. 2021, "Failures of quarantine systems for preventing COVID-19 outbreaks in Australia and New Zealand", *Med J Aust* 215(7):320–4, PMID 34472122 | https://pubmed.ncbi.nlm.nih.gov/34472122/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-07"></a>NR-07 | Macintyre AG, Barbera JA, Smith ER 2006, "Surviving collapsed structure entrapment after earthquakes: a 'time-to-rescue' analysis", *Prehosp Disaster Med* 21(1):4–17, PMID 16602260 | https://pubmed.ncbi.nlm.nih.gov/16602260/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-08"></a>NR-08 | Beal DJ, Cohen RR, Burke MJ et al. 2003, "Cohesion and performance in groups: a meta-analytic clarification of construct relations", *J Appl Psychol* 88(6):989–1004, PMID 14640811 | https://pubmed.ncbi.nlm.nih.gov/14640811/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-09"></a>NR-09 | Anglemyer A, Horvath T, Rutherford G 2014, "The accessibility of firearms and risk for suicide and homicide victimization among household members: a systematic review and meta-analysis", *Ann Intern Med* 160(2):101–10, PMID 24592495 | https://pubmed.ncbi.nlm.nih.gov/24592495/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-10"></a>NR-10 | Grossman DC, Mueller BA, Riedy C et al. 2005, "Gun storage practices and risk of youth suicide and unintentional firearm injuries", *JAMA* 293(6):707–14, PMID 15701912 | https://pubmed.ncbi.nlm.nih.gov/15701912/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-11"></a>NR-11 | Fischer D, Lombardi DA, Folkard S et al. 2017, "Updating the 'Risk Index': a systematic review and meta-analysis of occupational injuries and work schedule characteristics", *Chronobiol Int* 34(10):1423–38, PMID 29064297 | https://pubmed.ncbi.nlm.nih.gov/29064297/ | 200 | STRONG | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-12"></a>NR-12 | Tucker P, Lombardi D, Smith L et al. 2006, "The impact of rest breaks on temporal trends in injury risk", *Chronobiol Int* 23(6):1423–34, PMID 17190724 | https://pubmed.ncbi.nlm.nih.gov/17190724/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-13"></a>NR-13 | Prigerson HG, Horowitz MJ, Jacobs SC et al. 2009, "Prolonged grief disorder: psychometric validation of criteria proposed for DSM-V and ICD-11", *PLoS Med* 6(8):e1000121, PMID 19652695 | https://pubmed.ncbi.nlm.nih.gov/19652695/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-14"></a>NR-14 | Boned-Galán A, López-Ibort N, Gascón-Catalán A 2023, "Nurse manager span of control in hospital settings: an integrative review", *Nurs Rep* 13(4):1577–92, PMID 37987410 | https://pubmed.ncbi.nlm.nih.gov/37987410/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-15"></a>NR-15 | Żychowski J, Bryndal T 2015, "Impact of cemeteries on groundwater contamination by bacteria and viruses – a review", *J Water Health* 13(2):285–301, PMID 26042963 | https://pubmed.ncbi.nlm.nih.gov/26042963/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-16"></a>NR-16 | Denys GA 2019, "Validation of the Bio-Response Solutions Human-28 low-temperature alkaline hydrolysis system", *Appl Biosaf* 24(4):182–8, PMID 36032061 | https://pubmed.ncbi.nlm.nih.gov/36032061/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-17"></a>NR-17 | Carrau T, Malakauskas A, Masiulis M et al. 2023, "Composting of wild boar carcasses in Lithuania leads to inactivation of African swine fever virus in wintertime", *Pathogens* 12(2):285, PMID 36839556 | https://pubmed.ncbi.nlm.nih.gov/36839556/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-18"></a>NR-18 | Tkachuk VL, Krause DO, McAllister TA et al. 2013, "Assessing the inactivation of Mycobacterium avium subsp. paratuberculosis during composting of livestock carcasses", *Appl Environ Microbiol* 79(10):3215–24, PMID 23503307 | https://pubmed.ncbi.nlm.nih.gov/23503307/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-19"></a>NR-19 | Wilkinson KG 2007, "The biosecurity of on-farm mortality composting", *J Appl Microbiol* 102(3):609–18, PMID 17309609 | https://pubmed.ncbi.nlm.nih.gov/17309609/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-20"></a>NR-20 | Dosa D, Hyer K, Thomas K et al. 2012, "To evacuate or shelter in place: implications of universal hurricane evacuation policies on nursing home residents", *J Am Med Dir Assoc* 13(2):190.e1–7, PMID 21885350 | https://pubmed.ncbi.nlm.nih.gov/21885350/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-21"></a>NR-21 | Thomas KS, Dosa D, Hyer K et al. 2012, "Effect of forced transitions on the most functionally impaired nursing home residents", *J Am Geriatr Soc* 60(10):1895–900, PMID 23002792 | https://pubmed.ncbi.nlm.nih.gov/23002792/ | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-22"></a>NR-22 | Bernstein ES 2012, "The transparency paradox: a role for privacy in organizational learning and operational control", *Adm Sci Q* 57(2):181–216, DOI 10.1177/0001839212453028 (abstract via Crossref) | https://doi.org/10.1177/0001839212453028 | 200 (Crossref API) | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-23"></a>NR-23 | Frankel JA, Romer D 1996, "Trade and growth: an empirical investigation", NBER Working Paper 5476 (published as "Does trade cause growth?", *Am Econ Rev* 1999) | https://www.nber.org/papers/w5476 | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-24"></a>NR-24 | Evans WN, Fitzgerald D 2017, "The economic and social outcomes of refugees in the United States: evidence from the ACS", NBER Working Paper 23498 | https://www.nber.org/papers/w23498 | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-25"></a>NR-25 | Clemens MA, Hunt J 2017, "The labor market effects of refugee waves: reconciling conflicting results", NBER Working Paper 23433 | https://www.nber.org/papers/w23433 | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-26"></a>NR-26 | Moser P, Voena A, Waldinger F 2014, "German-Jewish émigrés and U.S. invention", NBER Working Paper 19962 (later *Am Econ Rev* 2014) | https://www.nber.org/papers/w19962 | 200 | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-27"></a>NR-27 | Hornung E 2011, "Immigration and the diffusion of technology: the Huguenot diaspora in Prussia", SSRN 1960616, DOI 10.2139/ssrn.1960616 (abstract via Crossref; later *Am Econ Rev* 2014) | https://doi.org/10.2139/ssrn.1960616 | 200 (Crossref API) | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-28"></a>NR-28 | Chaney E, Hornbeck R 2016, "Economic dynamics in the Malthusian era: evidence from the 1609 Spanish expulsion of the Moriscos", *Econ J* 126(594):1404–40, DOI 10.1111/ecoj.12309 | https://academic.oup.com/ej/article-abstract/126/594/1404/5078051 | abstract page (search-indexed) + author PDF | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-| <a id="nr-29"></a>NR-29 | Waldinger F 2010, "Quality matters: the expulsion of professors and the consequences for PhD student outcomes in Nazi Germany", *J Polit Econ* 118(4):787–831, DOI 10.1086/655976 | https://www.journals.uchicago.edu/doi/10.1086/655976 | abstract page (search-indexed) + RePEc | PARTIAL | Quotes in [`phase5-near-ready-push.md`](../06-project-log/research-log/phase5-near-ready-push.md) §2 |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L1056 | applies: Crisis 12 | skip: 0 -->
+<a id="ar-phase-5c--near-ready-outcome-push-nr-2026-10-09"></a>
+<a id="nr-01"></a>
+<a id="nr-02"></a>
+<a id="nr-03"></a>
+<a id="nr-04"></a>
+<a id="nr-05"></a>
+<a id="nr-06"></a>
+<a id="nr-07"></a>
+<a id="nr-08"></a>
+<a id="nr-09"></a>
+<a id="nr-10"></a>
+<a id="nr-11"></a>
+<a id="nr-12"></a>
+<a id="nr-13"></a>
+<a id="nr-14"></a>
+<a id="nr-15"></a>
+<a id="nr-16"></a>
+<a id="nr-17"></a>
+<a id="nr-18"></a>
+<a id="nr-19"></a>
+<a id="nr-20"></a>
+<a id="nr-21"></a>
+<a id="nr-22"></a>
+<a id="nr-23"></a>
+<a id="nr-24"></a>
+<a id="nr-25"></a>
+<a id="nr-26"></a>
+<a id="nr-27"></a>
+<a id="nr-28"></a>
+<a id="nr-29"></a>
 <a id="src-phase3-research-appendix-starter-l1056"></a>
-
-### AS. Phase 6 — long-term coverage gap analysis (LG; 2026-10-09)
-
-*Source file:* [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) (quotes there). Why-it-matters sources for multi-generational gaps: crop disease, Bio2 closure, pollination, seed ageing, material closure, iodine, PV degradation, ISS ageing, industrial bootstrapping, medicine stability / production / essential list, caesarean access, St Kilda, measles persistence, founding population, dementia, caries, mutation load, cultural transmission (pro and contra), language bursts, gut microbiota. Re-cited without new rows: PG-08, GO-28, GO-31, EB-25, NR-01.
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="lg-01"></a>LG-01 | Molina G, Weiser TG, Lipsitz SR et al. 2015, "Relationship between cesarean delivery rate and maternal and neonatal mortality", *JAMA* 314(21):2263–70, PMID 26624825 | https://pubmed.ncbi.nlm.nih.gov/26624825/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-02"></a>LG-02 | Savary S, Willocquet L, Pethybridge SJ et al. 2019, "The global burden of pathogens and pests on major food crops", *Nat Ecol Evol* 3(3):430–9, PMID 30718852 | https://pubmed.ncbi.nlm.nih.gov/30718852/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-03"></a>LG-03 | Allen JP, Nelson M, Alling A 2003, "The legacy of Biosphere 2 for the study of biospherics and closed ecological systems", *Adv Space Res* 31(7):1629–39, PMID 14503500 | https://pubmed.ncbi.nlm.nih.gov/14503500/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-04"></a>LG-04 | Klein AM, Vaissière BE, Cane JH et al. 2007, "Importance of pollinators in changing landscapes for world crops", *Proc Biol Sci* 274(1608):303–13, PMID 17164193 | https://pubmed.ncbi.nlm.nih.gov/17164193/ | 200 | STRONG | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-05"></a>LG-05 | Walters C, Heineman KD, Hill L et al. 2026, "Aging and longevity in decades-old genebanked seeds from U.S. endangered plant species", *Am J Bot* 113(3):e70169, PMID 41736378 | https://pubmed.ncbi.nlm.nih.gov/41736378/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-06"></a>LG-06 | Liu H, Yao Z, Fu Y, Feng J 2021, "Review of research into bioregenerative life support system(s) which can support humans living in space", *Life Sci Space Res* 31:113–20, PMID 34689943 | https://pubmed.ncbi.nlm.nih.gov/34689943/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-07"></a>LG-07 | Zimmermann MB, Jooste PL, Pandav CS 2008, "Iodine-deficiency disorders", *Lancet* 372(9645):1251–62, PMID 18676011 | https://pubmed.ncbi.nlm.nih.gov/18676011/ | 200 | STRONG | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-08"></a>LG-08 | Jordan DC, Kurtz SR 2013, "Photovoltaic degradation rates — an analytical review", *Prog Photovolt* 21(1):12–29, DOI 10.1002/pip.1182 (NREL preprint read via UNT Digital Library) | https://digital.library.unt.edu/ark:/67531/metadc829954/m2/1/high_res_d/1045052.pdf | 200 | STRONG | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-09"></a>LG-09 | NASA Office of Inspector General 2024, "NASA's Management of Risks to Sustaining ISS Operations through 2030", IG-24-020 (audit data) | https://oig.nasa.gov/wp-content/uploads/2024/09/ig-24-020.pdf | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-10"></a>LG-10 | Metzger PT, Muscatello A, Mueller RP, Mantovani J 2013, "Affordable, rapid bootstrapping of the space industry and solar system civilization", *J Aerosp Eng* 26(1):18–29, DOI 10.1061/(ASCE)AS.1943-5525.0000236; arXiv:1612.03238 | https://arxiv.org/abs/1612.03238 | 200 | SPECULATIVE | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-11"></a>LG-11 | Du B, Daniels VR, Vaksman Z et al. 2011, "Evaluation of physical and chemical changes in pharmaceuticals flown on space missions", *AAPS J* 13(2):299–308, PMID 21479701 | https://pubmed.ncbi.nlm.nih.gov/21479701/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-12"></a>LG-12 | World Health Organization 2023, news release "WHO endorses landmark public health decisions on Essential Medicines for Multiple Sclerosis" (26 Jul 2023; EML 502 / EMLc 361) | https://www.who.int/news/item/26-07-2023-who-endorses-landmark-public-health-decisions-on-essential-medicines-for-multiple-sclerosis | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-13"></a>LG-13 | Adamo A, Beingessner RL, Behnam M et al. 2016, "On-demand continuous-flow production of pharmaceuticals in a compact, reconfigurable system", *Science* 352(6281):61–7, PMID 27034366 | https://pubmed.ncbi.nlm.nih.gov/27034366/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-14"></a>LG-14 | Stride P 2008, "The St Kilda boat cough under the microscope", *J R Coll Physicians Edinb* 38(3):272–9, PMID 19227604 | https://pubmed.ncbi.nlm.nih.gov/19227604/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-15"></a>LG-15 | Smith CM 2014, "Estimation of a genetically viable population for multigenerational interstellar voyaging: review and data for Project Hyperion", *Acta Astronaut* 97:16–29, DOI 10.1016/j.actaastro.2013.12.013 (author copy read) | https://pdf.stafforini.com/smith-2014-estimation-of-genetically.pdf | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-16"></a>LG-16 | Prince M, Bryce R, Albanese E et al. 2013, "The global prevalence of dementia: a systematic review and metaanalysis", *Alzheimers Dement* 9(1):63–75, PMID 23305823 | https://pubmed.ncbi.nlm.nih.gov/23305823/ | 200 | STRONG | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-17"></a>LG-17 | Kassebaum NJ, Bernabé E, Dahiya M et al. 2015, "Global burden of untreated caries: a systematic review and metaregression", *J Dent Res* 94(5):650–8, PMID 25740856 | https://pubmed.ncbi.nlm.nih.gov/25740856/ | 200 | STRONG | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-18"></a>LG-18 | Lynch M 2016, "Mutation and human exceptionalism: our future genetic load", *Genetics* 202(3):869–75, PMID 26953265 | https://pubmed.ncbi.nlm.nih.gov/26953265/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-19"></a>LG-19 | Derex M, Beugin MP, Godelle B, Raymond M 2013, "Experimental evidence for the influence of group size on cultural complexity", *Nature* 503(7476):389–91, PMID 24226775 | https://pubmed.ncbi.nlm.nih.gov/24226775/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-20"></a>LG-20 | Vaesen K, Collard M, Cosgrove R, Roebroeks W 2016, "Population size does not explain past changes in cultural complexity", *PNAS* 113(16):E2241–7, PMID 27044082 | https://pubmed.ncbi.nlm.nih.gov/27044082/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-21"></a>LG-21 | Atkinson QD, Meade A, Venditti C et al. 2008, "Languages evolve in punctuational bursts", *Science* 319(5863):588, PMID 18239118 | https://pubmed.ncbi.nlm.nih.gov/18239118/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-22"></a>LG-22 | Klos B, Steinbach C, Ketel J et al. 2023, "Effects of isolation and confinement on gastrointestinal microbiota — a systematic review", *Front Nutr* 10:1214016, PMID 37492598 | https://pubmed.ncbi.nlm.nih.gov/37492598/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-| <a id="lg-23"></a>LG-23 | Keeling MJ, Grenfell BT 1997, "Disease extinction and community size: modeling the persistence of measles", *Science* 275(5296):65–7, PMID 8974392 | https://pubmed.ncbi.nlm.nih.gov/8974392/ | 200 | PARTIAL | Quotes in [`phase6-long-term-coverage-gaps.md`](../06-project-log/analyses/phase6-long-term-coverage-gaps.md) §2 |
-<!-- /src -->
-
-<!-- src: phase3-research-appendix-starter.md L1086 | applies: Crisis 12 | skip: 0 -->
+<a id="as-phase-6--long-term-coverage-gap-analysis-lg-2026-10-09"></a>
+<a id="lg-01"></a>
+<a id="lg-02"></a>
+<a id="lg-03"></a>
+<a id="lg-04"></a>
+<a id="lg-05"></a>
+<a id="lg-06"></a>
+<a id="lg-07"></a>
+<a id="lg-08"></a>
+<a id="lg-09"></a>
+<a id="lg-10"></a>
+<a id="lg-11"></a>
+<a id="lg-12"></a>
+<a id="lg-13"></a>
+<a id="lg-14"></a>
+<a id="lg-15"></a>
+<a id="lg-16"></a>
+<a id="lg-17"></a>
+<a id="lg-18"></a>
+<a id="lg-19"></a>
+<a id="lg-20"></a>
+<a id="lg-21"></a>
+<a id="lg-22"></a>
+<a id="lg-23"></a>
 <a id="src-phase3-research-appendix-starter-l1086"></a>
-
-### AT. Phase 6b — outcome sources for the new chapters (NX; 2026-10-09)
-
-*Source file:* [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) (quotes there). User decision 2026-10-09 "Add all suggestions" (register P0-28 / P0-28a): sources behind Prep 29–34, Crisis 27–31 and the new sections (crop variety mixtures, seed cleaning, slow sand filtration, caesarean task-sharing, newborn resuscitation, kangaroo care, tranexamic acid, oxytocin, wind/PV/battery ageing, urine nutrient recovery, iodine biofortification, selenium, 3D printing on ISS, insulin stability, drug-shortage mortality, fluoride toothpaste, dementia carer support, nanopore sequencing on ISS).
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="nx-01"></a>NX-01 | Zhu Y et al. 2000, "Genetic diversity and disease control in rice", *Nature* 406:718–22, DOI 10.1038/35021046, PMID 10963595 | https://pubmed.ncbi.nlm.nih.gov/10963595/ | 200 (E-utilities) | STRONG | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-02"></a>NX-02 | Reiss ER, Drinkwater LE 2018, "Cultivar mixtures: a meta-analysis of the effect of intraspecific diversity on crop yield", *Ecol Appl* 28(1):62–77, DOI 10.1002/eap.1629, PMID 28940830 | https://pubmed.ncbi.nlm.nih.gov/28940830/ | 200 (E-utilities) | STRONG | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-03"></a>NX-03 | Schuerger AC et al. 2021, "Fusarium oxysporum as an Opportunistic Fungal Pathogen on Zinnia hybrida Plants Grown on board the International Space Station", *Astrobiology* 21(9):1029–48, DOI 10.1089/ast.2020.2399, PMID 33926205 | https://pubmed.ncbi.nlm.nih.gov/33926205/ | 200 (E-utilities) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-04"></a>NX-04 | du Toit LJ, Hernandez-Perez P 2005, "Efficacy of Hot Water and Chlorine for Eradication of Cladosporium variabile, Stemphylium botryosum, and Verticillium dahliae from Spinach Seed", *Plant Dis* 89(12):1305–12, DOI 10.1094/PD-89-1305, PMID 30791309 | https://pubmed.ncbi.nlm.nih.gov/30791309/ | 200 (E-utilities) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-05"></a>NX-05 | Nicetic (initials not given in PubMed), Watson DM, Beattie GA et al. 2001, "Integrated pest management of two-spotted mite Tetranychus urticae on greenhouse roses using petroleum spray oil and the predatory mite Phytoseiulus persimilis", *Exp Appl Acarol* 25(1):37–53, DOI 10.1023/a:1010668122693, PMID 11508528 | https://pubmed.ncbi.nlm.nih.gov/11508528/ | 200 (E-utilities) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-06"></a>NX-06 | Prenafeta-Boldú FX et al. 2017, "Effectiveness of a full-scale horizontal slow sand filter for controlling phytopathogens in recirculating hydroponics", *Sci Total Environ* 599–600:780–8, DOI 10.1016/j.scitotenv.2017.04.221, PMID 28499226 | https://pubmed.ncbi.nlm.nih.gov/28499226/ | 200 (E-utilities) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-07"></a>NX-07 | Wilson A et al. 2011, "A comparison of clinical officers with medical doctors on outcomes of caesarean section in the developing world: meta-analysis", *BMJ* 342:d2600, DOI 10.1136/bmj.d2600, PMID 21571914 | https://pubmed.ncbi.nlm.nih.gov/21571914/ | 200 (E-utilities) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-08"></a>NX-08 | Msemo G et al. 2013, "Newborn mortality and fresh stillbirth rates in Tanzania after Helping Babies Breathe training", *Pediatrics* 131(2):e353–60, DOI 10.1542/peds.2012-1795, PMID 23339223 | https://pubmed.ncbi.nlm.nih.gov/23339223/ | 200 (E-utilities) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-09"></a>NX-09 | Conde-Agudelo A, Díaz-Rossello JL 2016, "Kangaroo mother care to reduce morbidity and mortality in low birthweight infants", *Cochrane Database Syst Rev* CD002771.pub4, PMID 27552521 | https://pubmed.ncbi.nlm.nih.gov/27552521/ | 200 (E-utilities) | STRONG | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-10"></a>NX-10 | WOMAN Trial Collaborators 2017, "Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN)", *Lancet* 389:2105–16, DOI 10.1016/S0140-6736(17)30638-4, PMID 28456509 | https://pubmed.ncbi.nlm.nih.gov/28456509/ | 200 (E-utilities) | STRONG | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-11"></a>NX-11 | Salati JA, Leathersich SJ, Williams MJ et al. 2019, "Prophylactic oxytocin for the third stage of labour to prevent postpartum haemorrhage", *Cochrane Database Syst Rev* CD001808.pub3, PMID 31032882 | https://pubmed.ncbi.nlm.nih.gov/31032882/ | 200 (E-utilities) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-12"></a>NX-12 | Staffell I, Green R 2014, "How does wind farm performance decline with age?", *Renewable Energy* 66:775–86, DOI 10.1016/j.renene.2013.10.041 (abstract via OpenAlex) | https://doi.org/10.1016/j.renene.2013.10.041 | 200 | STRONG | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-13"></a>NX-13 | Hamilton SD, Millstein D, Bolinger M, Wiser R 2020, "How Does Wind Project Performance Change with Age in the United States?", *Joule* 4(5):1004–20, DOI 10.1016/j.joule.2020.04.005 (abstract via OpenAlex) | https://doi.org/10.1016/j.joule.2020.04.005 | 200 | STRONG | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-14"></a>NX-14 | Keil P, Schuster SF, Wilhelm J et al. 2016, "Calendar Aging of Lithium-Ion Batteries", *J Electrochem Soc* 163(9):A1872–80, DOI 10.1149/2.0411609jes (abstract via OpenAlex) | https://doi.org/10.1149/2.0411609jes | 200 | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-15"></a>NX-15 | Mao Z, Farkhondeh M, Pritzker MD et al. 2017, "Calendar Aging and Gas Generation in Commercial Graphite/NMC-LMO Lithium-Ion Pouch Cell", *J Electrochem Soc* 164(14):A3469–83, DOI 10.1149/2.0241714jes (abstract via OpenAlex) | https://doi.org/10.1149/2.0241714jes | 200 | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-16"></a>NX-16 | Wei SP, van Rossum F, van de Pol GJ, Winkler MH 2018, "Recovery of phosphorus and nitrogen from human urine by struvite precipitation, air stripping and acid scrubbing: A pilot study", *Chemosphere* 212:1030–7, DOI 10.1016/j.chemosphere.2018.08.154, PMID 30286532 | https://pubmed.ncbi.nlm.nih.gov/30286532/ | 200 (E-utilities) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-17"></a>NX-17 | Voogt W, Holwerda HT, Khodabaks R 2010, "Biofortification of lettuce (Lactuca sativa L.) with iodine", *J Sci Food Agric* 90(5):906–13, DOI 10.1002/jsfa.3902, PMID 20355129 | https://pubmed.ncbi.nlm.nih.gov/20355129/ | 200 (E-utilities) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-18"></a>NX-18 | Chen J 2012, "An original discovery: selenium deficiency and Keshan disease (an endemic heart disease)", *Asia Pac J Clin Nutr* 21(3):320–6, PMID 22705420 | https://pubmed.ncbi.nlm.nih.gov/22705420/ | 200 (E-utilities) | STRONG | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-19"></a>NX-19 | Prater T, Bean Q, Werkheiser N et al. 2017, "Analysis of specimens from phase I of the 3D printing in Zero G technology demonstration mission", *Rapid Prototyping J* 23(6):1212–25, DOI 10.1108/RPJ-09-2016-0142 (abstract via Crossref) | https://doi.org/10.1108/rpj-09-2016-0142 | 302→ (abstract via Crossref) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-20"></a>NX-20 | Owens A, de Weck OL 2016, "Systems Analysis of In-Space Manufacturing Applications for the International Space Station and the Evolvable Mars Campaign", AIAA SPACE 2016, DOI 10.2514/6.2016-5394 (abstract via OpenAlex) | https://doi.org/10.2514/6.2016-5394 | 403 (abstract via OpenAlex) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-21"></a>NX-21 | Richter B, Bongaerts B, Metzendorf MI 2023, "Thermal stability and storage of human insulin", *Cochrane Database Syst Rev* CD015385.pub2, PMID 37930742 | https://pubmed.ncbi.nlm.nih.gov/37930742/ | 200 (E-utilities) | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-22"></a>NX-22 | Vail E, Gershengorn HB, Hua M et al. 2017, "Association Between US Norepinephrine Shortage and Mortality Among Patients With Septic Shock", *JAMA* 317(14):1433–42, DOI 10.1001/jama.2017.2841, PMID 28322415 | https://pubmed.ncbi.nlm.nih.gov/28322415/ | 200 (E-utilities) | STRONG | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-23"></a>NX-23 | Walsh T, Worthington HV, Glenny AM et al. 2019, "Fluoride toothpastes of different concentrations for preventing dental caries", *Cochrane Database Syst Rev* CD007868.pub3, PMID 30829399 | https://pubmed.ncbi.nlm.nih.gov/30829399/ | 200 (E-utilities) | STRONG | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-24"></a>NX-24 | Sun Y, Ji M, Leng M et al. 2022, "Comparative efficacy of 11 non-pharmacological interventions on depression, anxiety, quality of life, and caregiver burden for informal caregivers of people with dementia", *Int J Nurs Stud* 129:104204, DOI 10.1016/j.ijnurstu.2022.104204, PMID 35247788 | https://pubmed.ncbi.nlm.nih.gov/35247788/ | 200 (E-utilities) | STRONG | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-| <a id="nx-25"></a>NX-25 | Castro-Wallace SL, Chiu CY, John KK et al. 2017, "Nanopore DNA Sequencing and Genome Assembly on the International Space Station", *Sci Rep* 7:18022, DOI 10.1038/s41598-017-18364-0 | https://doi.org/10.1038/s41598-017-18364-0 | 200 | PARTIAL | Quotes in [`phase6-new-chapters-jots.md`](../06-project-log/research-log/phase6-new-chapters-jots.md) |
-<!-- /src -->
-
-### AU. Cleanup pass — origin-disclosure timing (DS; 2026-10-09)
-
-*Source file:* [`cleanup-2026-10-09-user-decisions.md`](../06-project-log/research-log/cleanup-2026-10-09-user-decisions.md). User decision 2026-10-09 (register P0-29d): children born inside get the full truth, disclosed gradually by age. Outcome analogs: adoption and donor-conception disclosure timing. Abstracts read 2026-10-09 (PubMed E-utilities; Cambridge repository; Montclair research portal). Counts after this section: 719 rows / 694 verified / 25 not counted.*
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="ds-01"></a>DS-01 | Ilioi E, Blake L, Jadva V, Roman G, Golombok S 2017, "The role of age of disclosure of biological origins in the psychological wellbeing of adolescents conceived by reproductive donation: a longitudinal study from age 1 to age 14", *J Child Psychol Psychiatry* 58(3):315–24, DOI 10.1111/jcpp.12667, PMID 27911012 | https://pubmed.ncbi.nlm.nih.gov/27911012/ | 200 (E-utilities) | PARTIAL | Abstract; quotes in [Prep 1](../01-prep-volume/prep-01-mission-and-end-state.md#src-cleanup-2026-10-09-user-decisions-l20) |
-| <a id="ds-02"></a>DS-02 | Jadva V, Freeman T, Kramer W, Golombok S 2009, "The experiences of adolescents and adults conceived by sperm donation: comparisons by age of disclosure and family type", *Hum Reprod* 24(8):1909–19, DOI 10.1093/humrep/dep110, PMID 19398766 | https://pubmed.ncbi.nlm.nih.gov/19398766/ ; https://www.repository.cam.ac.uk/items/58125378-3569-493a-87c1-e9af107b304a | 200 (E-utilities; repository page) | PARTIAL | Abstract; quotes in [Prep 1](../01-prep-volume/prep-01-mission-and-end-state.md#src-cleanup-2026-10-09-user-decisions-l20) |
-| <a id="ds-03"></a>DS-03 | Baden AL, Shadel D, Morgan R, White EE, Harrington ES, Christian N, Bates TA 2019, "Delaying Adoption Disclosure: A Survey of Late Discovery Adoptees", *J Fam Issues* 40(9):1154–80, DOI 10.1177/0192513X19829503 | https://researchwith.montclair.edu/en/publications/delaying-adoption-disclosure-a-survey-of-late-discovery-adoptees/ | 200 (publisher page restricted) | PARTIAL | Abstract; quotes in [Prep 1](../01-prep-volume/prep-01-mission-and-end-state.md#src-cleanup-2026-10-09-user-decisions-l20) |
-| <a id="ds-04"></a>DS-04 | Pennings G 2017, "Disclosure of donor conception, age of disclosure and the well-being of donor offspring", *Hum Reprod* 32(5):969–73, DOI 10.1093/humrep/dex056, PMID 28333327 | https://pubmed.ncbi.nlm.nih.gov/28333327/ | 200 (E-utilities) | PARTIAL (review; counter-weight) | Abstract; quotes in [Prep 1](../01-prep-volume/prep-01-mission-and-end-state.md#src-cleanup-2026-10-09-user-decisions-l20) |
-
-### AV. Daily-life coverage gap analysis (DL; 2026-10-09)
-
-*Source file:* [`daily-life-coverage-gaps.md`](../06-project-log/analyses/daily-life-coverage-gaps.md). User question 2026-10-09 4:06 PM EDT: which areas critical to daily life are missing? Gap analysis only (not decision evidence). Abstracts / full text read 2026-10-09 (PubMed E-utilities 11; PMC full text 1; NFPA page 1). Counts after this section: 732 rows / 707 verified / 25 not counted.*
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="dl-01"></a>DL-01 | Ryan RM, Deci EL 2000, "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being", *Am Psychol* 55(1):68–78, PMID 11392867 | https://pubmed.ncbi.nlm.nih.gov/11392867/ | 200 (E-utilities) | PARTIAL (theory review) | Needs lens: competence, autonomy, relatedness; quote in [daily-life gaps §1](../06-project-log/analyses/daily-life-coverage-gaps.md) |
-| <a id="dl-02"></a>DL-02 | Reddy PA, Congdon N, MacKenzie G et al. 2018, "Effect of providing near glasses on productivity among rural Indian tea workers with presbyopia (PROSPER): a randomised trial", *Lancet Glob Health* 6(9):e1019–27, PMID 30049615 | https://pubmed.ncbi.nlm.nih.gov/30049615/ | 200 (E-utilities) | STRONG (RCT) | +21·7% productivity; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-03"></a>DL-03 | Fricke TR, Tahhan N, Resnikoff S et al. 2018, "Global prevalence of presbyopia and vision impairment from uncorrected presbyopia: systematic review, meta-analysis, and modelling", *Ophthalmology* 125(10):1492–99, PMID 29753495 | https://pubmed.ncbi.nlm.nih.gov/29753495/ | 200 (E-utilities) | STRONG (prevalence) | 1.8 billion, 25%; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-04"></a>DL-04 | Livingston G, Huntley J, Sommerlad A et al. 2020, "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission", *Lancet* 396:413–46, PMID 32738937, PMC7392084 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7392084/ | 200 (E-utilities PMC full text) | STRONG (risk factors); PARTIAL (hearing-aid benefit, observational) | Quotes from full text (PubMed abstract not usable); Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-05"></a>DL-05 | Hennegan J, Shannon AK, Rubli J, Schwab KJ, Melendez-Torres GJ 2019, "Women's and girls' experiences of menstruation in low- and middle-income countries: a systematic review and qualitative metasynthesis", *PLoS Med* 16(5):e1002803, PMID 31095568 | https://pubmed.ncbi.nlm.nih.gov/31095568/ | 200 (E-utilities) | PARTIAL (qualitative synthesis) | 76 studies; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-06"></a>DL-06 | Hammons AJ, Fiese BH 2011, "Is frequency of shared family meals related to the nutritional health of children and adolescents?", *Pediatrics* 127(6):e1565–74, PMID 21536618 | https://pubmed.ncbi.nlm.nih.gov/21536618/ | 200 (E-utilities) | PARTIAL (meta-analysis, observational) | 17 studies, n=182,836; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-07"></a>DL-07 | Pega F, Náfrádi B, Momen NC et al. 2021, "Global, regional, and national burdens of ischemic heart disease and stroke attributable to exposure to long working hours for 194 countries, 2000–2016: a systematic analysis from the WHO/ILO Joint Estimates of the Work-related Burden of Disease and Injury", *Environ Int* 154:106595, PMID 34011457 | https://pubmed.ncbi.nlm.nih.gov/34011457/ | 200 (E-utilities) | STRONG | ≥55 h/week; 745,194 deaths 2016; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-08"></a>DL-08 | Conde-Agudelo A, Rosas-Bermúdez A, Kafury-Goeta AC 2006, "Birth spacing and risk of adverse perinatal outcomes: a meta-analysis", *JAMA* 295(15):1809–23, PMID 16622143 | https://pubmed.ncbi.nlm.nih.gov/16622143/ | 200 (E-utilities) | STRONG (meta-analysis, association) | <18 and >59 months; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-09"></a>DL-09 | Cappuccio FP, D'Elia L, Strazzullo P, Miller MA 2010, "Sleep duration and all-cause mortality: a systematic review and meta-analysis of prospective studies", *Sleep* 33(5):585–92, PMID 20469800 | https://pubmed.ncbi.nlm.nih.gov/20469800/ | 200 (E-utilities) | STRONG (association) | Short RR 1.12, long RR 1.30; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-10"></a>DL-10 | Douglas GL, Bell ST, Roma PG, Oswald T, Young M 2025, "Food acceptability and selection by astronauts on International Space Station missions informs strategies and risks for deep space exploration", *Front Psychol* 16:1562044, PMID 41245329 | https://pubmed.ncbi.nlm.nih.gov/41245329/ | 200 (E-utilities) | PARTIAL (n=15) | Favourites only → less variety; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-11"></a>DL-11 | Hirsch ES, Matthew Kramer F, Meiselman HL 2005 (author form as on PubMed), "Effects of food attributes and feeding environment on acceptance, consumption and body weight: lessons learned in a twenty-year program of military ration research US Army Research (Part 2)", *Appetite* 44(1):33–45, PMID 15604032 | https://pubmed.ncbi.nlm.nih.gov/15604032/ | 200 (E-utilities) | PARTIAL (review) | Sole-source rations → low intake, weight loss; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-12"></a>DL-12 | Van de Velde S, Heselmans A, Roex A et al. 2009, "Effectiveness of nonresuscitative first aid training in laypersons: a systematic review", *Ann Emerg Med* 54(3):447–57, PMID 19157654 | https://pubmed.ncbi.nlm.nih.gov/19157654/ | 200 (E-utilities) | PARTIAL (4 studies) | Bleeding help quality RR 25.94; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-| <a id="dl-13"></a>DL-13 | Hall S, McGree T 2023, *Home Cooking Fires* (NFPA Research, US 2017–2021) | https://www.nfpa.org/education-and-research/research/nfpa-research/fire-statistical-reports/home-cooking-fires | 200 | STRONG (national incident statistics) | Leading cause of home fires and injuries; unattended cooking leading factor; Quotes in [daily-life gaps §3](../06-project-log/analyses/daily-life-coverage-gaps.md#3-evidence-notes-new-dl-sources-quotes-verbatim-abstract-or-full-text-read-2026-10-09) |
-
-### AW. Daily-living sections — outcome sources (DL-14..DL-83; 2026-10-09)
-
-*Source file:* [`daily-living-sections-2026-10-09.md`](../06-project-log/research-log/daily-living-sections-2026-10-09.md). User decision 2026-10-09 (P0-30): add all daily-life placements with outcome evidence. Abstracts / full text read 2026-10-09 (PubMed E-utilities 67; PMC full text 1 (DL-46 table); WHO page 1; publisher / OpenAlex abstracts 2). Citations built from PubMed esummary metadata. Counts after this section: 802 rows / 777 verified / 25 not counted.*
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="dl-14"></a>DL-14 | Saito S, Kawamura H 2024, "Impact assessment of mandatory safety device installation for gas stoves", *Risk Anal* 44(10):2403-2414, PMID 38616486 | https://pubmed.ncbi.nlm.nih.gov/38616486/ | 200 (E-utilities) | PARTIAL (difference-in-differences, accident data) | Mandated temperature sensors on gas-stove burners: overheating accidents ≈80% lower; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-15"></a>DL-15 | Lin W, Brunekreef B, Gehring U 2013, "Meta-analysis of the effects of indoor nitrogen dioxide and gas cooking on asthma and wheeze in children", *Int J Epidemiol* 42(6):1724-37, PMID 23962958 | https://pubmed.ncbi.nlm.nih.gov/23962958/ | 200 (E-utilities) | STRONG (meta-analysis) | Gas cooking and child asthma OR 1.32; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-16"></a>DL-16 | World Health Organization 2025, *Household air pollution* (fact sheet, 16 Dec 2025) | https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health | 200 | STRONG (burden estimates) | 2.9 million deaths/year (2021); clean fuels at point of use include electricity; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-17"></a>DL-17 | Lunden MM, Delp WW, Singer BC 2015, "Capture efficiency of cooking-related fine and ultrafine particles by residential exhaust hoods", *Indoor Air* 25(1):45-58, PMID 24750219 | https://pubmed.ncbi.nlm.nih.gov/24750219/ | 200 (E-utilities) | PARTIAL (measured, test kitchen) | Hood capture 3–11% low vs 16–70% high setting, front burner; back burners better; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-18"></a>DL-18 | Kirchner M, Goulter RM, Bernstein C et al. 2023, "The role of hands in cross-contamination of kitchen surfaces during meal preparation", *Am J Infect Control* 51(11S):A44-A57, PMID 37890953 | https://pubmed.ncbi.nlm.nih.gov/37890953/ | 200 (E-utilities) | PARTIAL (observational, tracer) | Handwashing attempts/steps and scrub time cut cross-contamination; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-19"></a>DL-19 | Møretrø T, Nguyen-The C, Didier P et al. 2021, "Consumer practices and prevalence of Campylobacter, Salmonella and norovirus in kitchens from six European countries", *Int J Food Microbiol* 347:109172, PMID 33812164 | https://pubmed.ncbi.nlm.nih.gov/33812164/ | 200 (E-utilities) | PARTIAL (household survey + sampling, 6 European countries) | Kitchen hygiene practice and contamination; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-20"></a>DL-20 | Smith GA 2013, "Knife-related injuries treated in United States emergency departments, 1990-2008", *J Emerg Med* 45(3):315-23, PMID 23849364 | https://pubmed.ncbi.nlm.nih.gov/23849364/ | 200 (E-utilities) | PARTIAL (US injury surveillance) | Kitchen knives 36% of knife injuries; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-21"></a>DL-21 | Shields WC, McDonald EM, Pfisterer K et al. 2015, "Scald burns in children under 3 years: an analysis of NEISS narratives to inform a scald burn prevention program", *Inj Prev* 21(5):296-300, PMID 25953671 | https://pubmed.ncbi.nlm.nih.gov/25953671/ | 200 (E-utilities) | PARTIAL (observational) | Scald burns in children <3 y; kitchen sources; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-22"></a>DL-22 | Hirshkowitz M, Whiton K, Albert SM et al. 2015, "National Sleep Foundation's sleep time duration recommendations: methodology and results summary", *Sleep Health* 1(1):40-43, PMID 29073412 | https://pubmed.ncbi.nlm.nih.gov/29073412/ | 200 (E-utilities) | PARTIAL (expert panel, evidence review) | Sleep duration by age band; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-23"></a>DL-23 | Okamoto-Mizuno K, Mizuno K 2012, "Effects of thermal environment on sleep and circadian rhythm", *J Physiol Anthropol* 31(1):14, PMID 22738673 | https://pubmed.ncbi.nlm.nih.gov/22738673/ | 200 (E-utilities) | PARTIAL (review) | Thermal environment and sleep; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-24"></a>DL-24 | Kovacs FM, Abraira V, Peña A et al. 2003, "Effect of firmness of mattress on chronic non-specific low-back pain: randomised, double-blind, controlled, multicentre trial", *Lancet* 362(9396):1599-604, PMID 14630439 | https://pubmed.ncbi.nlm.nih.gov/14630439/ | 200 (E-utilities) | STRONG (RCT) | Medium-firm mattress better for chronic low-back pain; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-25"></a>DL-25 | Carpenter R, McGarvey C, Mitchell EA et al. 2013, "Bed sharing when parents do not smoke: is there a risk of SIDS? An individual level analysis of five major case-control studies", *BMJ Open* 3(5):e002299, PMID 23793691 | https://pubmed.ncbi.nlm.nih.gov/23793691/ | 200 (E-utilities) | STRONG (case-control pooled analysis) | Bed sharing and SIDS risk in young infants; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-26"></a>DL-26 | Moon RY, Carlin RF, Hand I 2022, "Sleep-Related Infant Deaths: Updated 2022 Recommendations for Reducing Infant Deaths in the Sleep Environment", *Pediatrics* 150(1):e2022057990, PMID 35726558 | https://pubmed.ncbi.nlm.nih.gov/35726558/ | 200 (E-utilities) | PARTIAL (policy statement summarising evidence) | Safe infant sleep recommendations; precedent/checklist use only for non-outcome lines; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-27"></a>DL-27 | Barger LK, Flynn-Evans EE, Kubey A et al. 2014, "Prevalence of sleep deficiency and use of hypnotic drugs in astronauts before, during, and after spaceflight: an observational study", *Lancet Neurol* 13(9):904-12, PMID 25127232 | https://pubmed.ncbi.nlm.nih.gov/25127232/ | 200 (E-utilities) | STRONG (cohort, astronauts) | ISS sleep ≈6·09 h/night; shuttle and ISS sleep short; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-28"></a>DL-28 | Kim TH, Lee H, Woo S et al. 2024, "Prenatal and postnatal factors associated with sudden infant death syndrome: an umbrella review of meta-analyses", *World J Pediatr* 20(5):451-460, PMID 38684567 | https://pubmed.ncbi.nlm.nih.gov/38684567/ | 200 (E-utilities) | PARTIAL (umbrella review) | SIDS risk factors; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-29"></a>DL-29 | Kivimäki M, Jokela M, Nyberg ST et al. 2015, "Long working hours and risk of coronary heart disease and stroke: a systematic review and meta-analysis of published and unpublished data for 603,838 individuals", *Lancet* 386(10005):1739-46, PMID 26298822 | https://pubmed.ncbi.nlm.nih.gov/26298822/ | 200 (E-utilities) | STRONG (meta-analysis) | ≥55 h/week stroke RR 1.33; 41–48 h ns 1.10; 49–54 h 1.27; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-30"></a>DL-30 | Rugulies R, Sørensen K, Di Tecco C et al. 2021, "The effect of exposure to long working hours on depression: A systematic review and meta-analysis from the WHO/ILO Joint Estimates of the Work-related Burden of Disease and Injury", *Environ Int* 155:106629, PMID 34144478 | https://pubmed.ncbi.nlm.nih.gov/34144478/ | 200 (E-utilities) | PARTIAL (meta-analysis, low quality) | Depression ≥55 h OR 1.08 (0.94–1.24); quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-31"></a>DL-31 | Dembe AE, Erickson JB, Delbos RG et al. 2005, "The impact of overtime and long work hours on occupational injuries and illnesses: new evidence from the United States", *Occup Environ Med* 62(9):588-97, PMID 16109814 | https://pubmed.ncbi.nlm.nih.gov/16109814/ | 200 (E-utilities) | STRONG (national cohort) | ≥60 h/week +23% injury hazard; dose-response; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-32"></a>DL-32 | Fan W, Schor JB, Kelly OM, Gu G 2025, "Work time reduction via a 4-day workweek finds improvements in workers' well-being", *Nat Hum Behav* 9(10):2153–68, DOI 10.1038/s41562-025-02259-6 | https://doi.org/10.1038/s41562-025-02259-6 | 200 (nature.com page) | PARTIAL (non-randomised, controls) | 2,896 employees, 141 organisations; burnout and health improved vs 12 control companies; abstract from publisher page; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-33"></a>DL-33 | Pencavel J 2015, "The productivity of working hours", *Econ J* 125(589):2052–76, DOI 10.1111/ecoj.12166 | https://doi.org/10.1111/ecoj.12166 | 200 (OpenAlex) | PARTIAL (historical output records) | Output proportional to hours below a threshold, rises at a decreasing rate above it; abstract via OpenAlex; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-34"></a>DL-34 | de Bloom J, Kompier M, Geurts S et al. 2009, "Do we recover from vacation? Meta-analysis of vacation effects on health and well-being", *J Occup Health* 51(1):13-25, PMID 19096200 | https://pubmed.ncbi.nlm.nih.gov/19096200/ | 200 (E-utilities) | PARTIAL (meta-analysis) | Vacation effect d=+0.43, fades after return; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-35"></a>DL-35 | He M, Xiang F, Zeng Y et al. 2015, "Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial", *JAMA* 314(11):1142-8, PMID 26372583 | https://pubmed.ncbi.nlm.nih.gov/26372583/ | 200 (E-utilities) | STRONG (cluster RCT) | Extra outdoor class: myopia incidence 30.4% vs 39.5%; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-36"></a>DL-36 | Wu PC, Chen CT, Lin KK et al. 2018, "Myopia Prevention and Outdoor Light Intensity in a School-Based Cluster Randomized Trial", *Ophthalmology* 125(8):1239-1250, PMID 29371008 | https://pubmed.ncbi.nlm.nih.gov/29371008/ | 200 (E-utilities) | STRONG (cluster RCT) | ≥11 h/week at ≥1000 lux; 54% lower rapid progression; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-37"></a>DL-37 | Kido A, Miyake M, Watanabe N 2024, "Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children", *Cochrane Database Syst Rev* 6(6):CD013549, PMID 38864362 | https://pubmed.ncbi.nlm.nih.gov/38864362/ | 200 (E-utilities) | PARTIAL (Cochrane, low–moderate certainty) | Outdoor time and myopia; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-38"></a>DL-38 | Holden BA, Fricke TR, Wilson DA et al. 2016, "Global Prevalence of Myopia and High Myopia and Temporal Trends from 2000 through 2050", *Ophthalmology* 123(5):1036-42, PMID 26875007 | https://pubmed.ncbi.nlm.nih.gov/26875007/ | 200 (E-utilities) | STRONG (systematic review + modelling) | 49.8% of world myopic by 2050; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-39"></a>DL-39 | Morjaria P, Evans J, Gilbert C 2019, "Predictors of Spectacle Wear and Reasons for Nonwear in Students Randomized to Ready-made or Custom-made Spectacles: Results of Secondary Objectives From a Randomized Noninferiority Trial", *JAMA Ophthalmol* 137(4):408-414, PMID 30703197 | https://pubmed.ncbi.nlm.nih.gov/30703197/ | 200 (E-utilities) | STRONG (RCT) | Ready-made vs custom spectacles: 25.4% not wearing, no difference; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-40"></a>DL-40 | Raynor HA, Epstein LH 2001, "Dietary variety, energy regulation, and obesity", *Psychol Bull* 127(3):325-41, PMID 11393299 | https://pubmed.ncbi.nlm.nih.gov/11393299/ | 200 (E-utilities) | PARTIAL (review) | Dietary variety increases intake; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-41"></a>DL-41 | Embling R, Pink AE, Gatzemeier J et al. 2021, "Effect of food variety on intake of a meal: a systematic review and meta-analysis", *Am J Clin Nutr* 113(3):716-741, PMID 33515033 | https://pubmed.ncbi.nlm.nih.gov/33515033/ | 200 (E-utilities) | STRONG (meta-analysis) | Variety raises intake, Hedges g 0.405; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-42"></a>DL-42 | Molani-Gol R, Kheirouri S, Alizadeh M 2023, "Does the high dietary diversity score predict dietary micronutrients adequacy in children under 5 years old? A systematic review", *J Health Popul Nutr* 42(1):2, PMID 36609429 | https://pubmed.ncbi.nlm.nih.gov/36609429/ | 200 (E-utilities) | PARTIAL (systematic review) | Dietary diversity and child nutrition under 5; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-43"></a>DL-43 | Musick K, Meier A 2012, "ASSESSING CAUSALITY AND PERSISTENCE IN ASSOCIATIONS BETWEEN FAMILY DINNERS AND ADOLESCENT WELL-BEING", *J Marriage Fam* 74(3):476-493, PMID 23794750 | https://pubmed.ncbi.nlm.nih.gov/23794750/ | 200 (E-utilities) | PARTIAL (cohort, fixed effects) | Family dinners and adolescent well-being; effects smaller after controls; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-44"></a>DL-44 | Snuggs S, Harvey K 2023, "Family Mealtimes: A Systematic Umbrella Review of Characteristics, Correlates, Outcomes and Interventions", *Nutrients* 15(13):2841, PMID 37447168 | https://pubmed.ncbi.nlm.nih.gov/37447168/ | 200 (E-utilities) | PARTIAL (umbrella review) | Family mealtimes and child outcomes; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-45"></a>DL-45 | Kniffin KM, Wansink B, Devine CM et al. 2015, "Eating Together at the Firehouse: How Workplace Commensality Relates to the Performance of Firefighters", *Hum Perform* 28(4):281-306, PMID 27226698 | https://pubmed.ncbi.nlm.nih.gov/27226698/ | 200 (E-utilities) | PARTIAL (observational, firehouses) | Eating together and team performance; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-46"></a>DL-46 | Trussell J 2011, "Contraceptive failure in the United States", *Contraception* 83(5):397-404, PMID 21477680, PMC3638209 | https://pubmed.ncbi.nlm.nih.gov/21477680/ | 200 (E-utilities) | STRONG (method failure estimates) | First-year typical/perfect failure: implant 0.05, hormonal IUD 0.2, copper IUD 0.8/0.6, pill 9/0.3, condom 18/2; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-47"></a>DL-47 | Ti AJ, Roe AH, Whitehouse KC et al. 2020, "Effectiveness and safety of extending intrauterine device duration: a systematic review", *Am J Obstet Gynecol* 223(1):24-35.e3, PMID 31954154 | https://pubmed.ncbi.nlm.nih.gov/31954154/ | 200 (E-utilities) | PARTIAL (systematic review) | Copper IUD years 11–12: 0.0/100 person-years (0.0–0.8); quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-48"></a>DL-48 | Van der Wijden C, Kleijnen J, Van den Berk T 2003, "Lactational amenorrhea for family planning", *Cochrane Database Syst Rev* (4):CD001329, PMID 14583931 | https://pubmed.ncbi.nlm.nih.gov/14583931/ | 200 (E-utilities) | PARTIAL (Cochrane) | LAM 6-month pregnancy 0.45% and 2.45%; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-49"></a>DL-49 | Schummers L, Hutcheon JA, Hernandez-Diaz S et al. 2018, "Association of Short Interpregnancy Interval With Pregnancy Outcomes According to Maternal Age", *JAMA Intern Med* 178(12):1661-1670, PMID 30383085 | https://pubmed.ncbi.nlm.nih.gov/30383085/ | 200 (E-utilities) | STRONG (population cohort) | Interpregnancy interval 6 vs 18 months: maternal risk up at 35+; fetal/infant risk up at 20–34; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-50"></a>DL-50 | Shved D, Kuznetsova P, Rozanov IA et al. 2022, "Effects of isolation, crowding, and different psychological countermeasures on crew behavior and performance", *Front Physiol* 13:963301, PMID 36457309 | https://pubmed.ncbi.nlm.nih.gov/36457309/ | 200 (E-utilities) | PARTIAL (isolation chamber, crew of 6) | Privacy and personal space in 14-day isolation; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-51"></a>DL-51 | Evans GW 2003, "The built environment and mental health", *J Urban Health* 80(4):536-55, PMID 14709704 | https://pubmed.ncbi.nlm.nih.gov/14709704/ | 200 (E-utilities) | PARTIAL (review) | Built environment and mental health; crowding; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-52"></a>DL-52 | Baker M, Das D, Venugopal K et al. 2008, "Tuberculosis associated with household crowding in a developed country", *J Epidemiol Community Health* 62(8):715-21, PMID 18621957 | https://pubmed.ncbi.nlm.nih.gov/18621957/ | 200 (E-utilities) | PARTIAL (ecological/cohort) | Household crowding and TB IRR 1.05; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-53"></a>DL-53 | Dittmar H, Bond R, Hurst M et al. 2014, "The relationship between materialism and personal well-being: A meta-analysis", *J Pers Soc Psychol* 107(5):879-924, PMID 25347131 | https://pubmed.ncbi.nlm.nih.gov/25347131/ | 200 (E-utilities) | PARTIAL (meta-analysis) | Materialism and well-being r −.19; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-54"></a>DL-54 | Lin FR, Pike JR, Albert MS et al. 2023, "Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial", *Lancet* 402(10404):786-797, PMID 37478886 | https://pubmed.ncbi.nlm.nih.gov/37478886/ | 200 (E-utilities) | STRONG (RCT) | Hearing intervention: primary null; possible benefit in higher-risk older adults; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-55"></a>DL-55 | Yeo BSY, Song HJJMD, Toh EMS et al. 2023, "Association of Hearing Aids and Cochlear Implants With Cognitive Decline and Dementia: A Systematic Review and Meta-analysis", *JAMA Neurol* 80(2):134-141, PMID 36469314 | https://pubmed.ncbi.nlm.nih.gov/36469314/ | 200 (E-utilities) | PARTIAL (meta-analysis, mostly observational) | Hearing aid use: cognitive decline HR 0.81; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-56"></a>DL-56 | Tikka C, Verbeek JH, Kateman E et al. 2017, "Interventions to prevent occupational noise-induced hearing loss", *Cochrane Database Syst Rev* 7(7):CD006396, PMID 28685503 | https://pubmed.ncbi.nlm.nih.gov/28685503/ | 200 (E-utilities) | PARTIAL (Cochrane, moderate quality) | Earplug-insertion training lowers noise exposure short term; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-57"></a>DL-57 | Honisch M, Stamminger R, Bockmühl DP 2014, "Impact of wash cycle time, temperature and detergent formulation on the hygiene effectiveness of domestic laundering", *J Appl Microbiol* 117(6):1787-97, PMID 25207988 | https://pubmed.ncbi.nlm.nih.gov/25207988/ | 200 (E-utilities) | PARTIAL (laboratory) | Laundry temperature and cycle vs microbial reduction; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-58"></a>DL-58 | Reynolds KA, Verhougstraete MP, Mena KD et al. 2022, "Quantifying pathogen infection risks from household laundry practices", *J Appl Microbiol* 132(2):1435-1448, PMID 34465009 | https://pubmed.ncbi.nlm.nih.gov/34465009/ | 200 (E-utilities) | PARTIAL (risk model) | Household laundry infection risk; hot wash and drying lower risk; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-59"></a>DL-59 | CDC (MMWR; no authors listed) 2009, "Methicillin-resistant Staphylococcus aureus among players on a high school football team--New York City, 2007", *MMWR Morb Mortal Wkly Rep* 58(3):52-5, PMID 19177039 | https://pubmed.ncbi.nlm.nih.gov/19177039/ | 200 (E-utilities) | PARTIAL (outbreak investigation) | MRSA outbreak; sharing towels AOR 15.7; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-60"></a>DL-60 | Romani L, Whitfeld MJ, Koroivueta J et al. 2015, "Mass Drug Administration for Scabies Control in a Population with Endemic Disease", *N Engl J Med* 373(24):2305-13, PMID 26650152 | https://pubmed.ncbi.nlm.nih.gov/26650152/ | 200 (E-utilities) | STRONG (cluster RCT) | Mass ivermectin: scabies 32.1% → 1.9%; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-61"></a>DL-61 | Flores-Genuino RNS, Gnilo CMS, Dofitas BL 2020, "Occlusive versus neurotoxic agents for topical treatment of head lice infestation: A systematic review and meta-analysis", *Pediatr Dermatol* 37(1):86-92, PMID 31642120 | https://pubmed.ncbi.nlm.nih.gov/31642120/ | 200 (E-utilities) | PARTIAL (systematic review) | Occlusive agents for head lice; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-62"></a>DL-62 | Zock JP, Plana E, Jarvis D et al. 2007, "The use of household cleaning sprays and adult asthma: an international longitudinal study", *Am J Respir Crit Care Med* 176(8):735-41, PMID 17585104 | https://pubmed.ncbi.nlm.nih.gov/17585104/ | 200 (E-utilities) | STRONG (cohort) | Cleaning sprays and new asthma RR 1.49; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-63"></a>DL-63 | Svanes Ø, Bertelsen RJ, Lygre SHL et al. 2018, "Cleaning at Home and at Work in Relation to Lung Function Decline and Airway Obstruction", *Am J Respir Crit Care Med* 197(9):1157-1163, PMID 29451393 | https://pubmed.ncbi.nlm.nih.gov/29451393/ | 200 (E-utilities) | STRONG (cohort) | Cleaning at home/work and faster FEV1 decline; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-64"></a>DL-64 | Matsui EC, Eggleston PA, Buckley TJ et al. 2006, "Household mouse allergen exposure and asthma morbidity in inner-city preschool children", *Ann Allergy Asthma Immunol* 97(4):514-20, PMID 17069107 | https://pubmed.ncbi.nlm.nih.gov/17069107/ | 200 (E-utilities) | PARTIAL (observational) | Mouse allergen in homes; food waste and pest control; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-65"></a>DL-65 | Porta D, Milani S, Lazzarino AI et al. 2009, "Systematic review of epidemiological studies on health effects associated with management of solid waste", *Environ Health* 8:60, PMID 20030820 | https://pubmed.ncbi.nlm.nih.gov/20030820/ | 200 (E-utilities) | PARTIAL (systematic review) | Waste management and health; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-66"></a>DL-66 | van Eijk AM, Zulaika G, Lenchner M et al. 2019, "Menstrual cup use, leakage, acceptability, safety, and availability: a systematic review and meta-analysis", *Lancet Public Health* 4(8):e376-e393, PMID 31324419 | https://pubmed.ncbi.nlm.nih.gov/31324419/ | 200 (E-utilities) | PARTIAL (systematic review + meta-analysis) | Cup leakage similar/lower; 73% continue; 5 TSS reports; IUD dislodgement in 13; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-67"></a>DL-67 | van Eijk AM, Jayasinghe N, Zulaika G et al. 2021, "Exploring menstrual products: A systematic review and meta-analysis of reusable menstrual pads for public health internationally", *PLoS One* 16(9):e0257610, PMID 34559839 | https://pubmed.ncbi.nlm.nih.gov/34559839/ | 200 (E-utilities) | PARTIAL (systematic review) | Reusable pads: leakage 44.4% vs cloths 78% (one trial); quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-68"></a>DL-68 | Wang RC, Lee MI, Aroul GS et al. 2026, "Delayed school start times to improve sleep duration and mitigate depression in adolescents: a systematic review and meta-analysis", *J Clin Sleep Med* 22(1):114, PMID 42449039 | https://pubmed.ncbi.nlm.nih.gov/42449039/ | 200 (E-utilities) | PARTIAL (meta-analysis) | Later school start +69 min sleep; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-69"></a>DL-69 | Dunster GP, de la Iglesia L, Ben-Hamo M et al. 2018, "Sleepmore in Seattle: Later school start times are associated with more sleep and better performance in high school students", *Sci Adv* 4(12):eaau6200, PMID 30547089 | https://pubmed.ncbi.nlm.nih.gov/30547089/ | 200 (E-utilities) | PARTIAL (pre/post) | Later start: +34 min sleep, +4.5% median grades; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-70"></a>DL-70 | Carlson JA, Engelberg JK, Cain KL et al. 2015, "Implementing classroom physical activity breaks: Associations with student physical activity and classroom behavior", *Prev Med* 81:67-72, PMID 26297105 | https://pubmed.ncbi.nlm.nih.gov/26297105/ | 200 (E-utilities) | PARTIAL (observational) | Classroom activity breaks: MVPA OR 1.75; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-71"></a>DL-71 | Vandell DL, Belsky J, Burchinal M et al. 2010, "Do effects of early child care extend to age 15 years? Results from the NICHD study of early child care and youth development", *Child Dev* 81(3):737-56, PMID 20573102 | https://pubmed.ncbi.nlm.nih.gov/20573102/ | 200 (E-utilities) | STRONG (cohort) | Care quality → achievement at 15; more hours → risk taking/impulsivity; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-72"></a>DL-72 | McCoy DC, Yoshikawa H, Ziol-Guest KM et al. 2017, "Impacts of Early Childhood Education on Medium- and Long-Term Educational Outcomes", *Educ Res* 46(8):474-487, PMID 30147124 | https://pubmed.ncbi.nlm.nih.gov/30147124/ | 200 (E-utilities) | STRONG (meta-analysis) | Early childhood education: less special education, more graduation; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-73"></a>DL-73 | Hasselqvist-Ax I, Riva G, Herlitz J et al. 2015, "Early cardiopulmonary resuscitation in out-of-hospital cardiac arrest", *N Engl J Med* 372(24):2307-15, PMID 26061835 | https://pubmed.ncbi.nlm.nih.gov/26061835/ | 200 (E-utilities) | STRONG (national registry) | Bystander CPR: 30-day survival 10.5% vs 4.0%; OR 2.15; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-74"></a>DL-74 | Onbasilar U, von Groote T, Brülle R et al. 2025, "Skill retention after school-based CPR training - a systematic review and meta-analysis", *BMC Public Health* 25(1):3798, PMID 41194036 | https://pubmed.ncbi.nlm.nih.gov/41194036/ | 200 (E-utilities) | PARTIAL (systematic review) | School CPR skills decline within 6–8 months; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-75"></a>DL-75 | Lee HJ 2026, "Training interval, feedback, and retention in cardiopulmonary resuscitation education: a systematic review", *BMC Med Educ* , PMID 42185826 | https://pubmed.ncbi.nlm.nih.gov/42185826/ | 200 (E-utilities) | PARTIAL (systematic review; abstract partial) | Spaced CPR training better retention; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-76"></a>DL-76 | Hobson NM, Schroeder J, Risen JL et al. 2018, "The Psychology of Rituals: An Integrative Review and Process-Based Framework", *Pers Soc Psychol Rev* 22(3):260-284, PMID 29130838 | https://pubmed.ncbi.nlm.nih.gov/29130838/ | 200 (E-utilities) | PARTIAL (integrative review) | Rituals: emotion, performance goal states, social connection; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-77"></a>DL-77 | Holt-Lunstad J, Smith TB, Baker M et al. 2015, "Loneliness and social isolation as risk factors for mortality: a meta-analytic review", *Perspect Psychol Sci* 10(2):227-37, PMID 25910392 | https://pubmed.ncbi.nlm.nih.gov/25910392/ | 200 (E-utilities) | STRONG (meta-analysis) | Isolation OR 1.29, loneliness 1.26, living alone 1.32 (mortality); quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-78"></a>DL-78 | Ng JY, Ntoumanis N, Thøgersen-Ntoumani C et al. 2012, "Self-Determination Theory Applied to Health Contexts: A Meta-Analysis", *Perspect Psychol Sci* 7(4):325-40, PMID 26168470 | https://pubmed.ncbi.nlm.nih.gov/26168470/ | 200 (E-utilities) | PARTIAL (meta-analysis) | Self-determination theory in health: need satisfaction ↔ health; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-79"></a>DL-79 | Mallers MH, Claver M, Lares LA 2014, "Perceived control in the lives of older adults: the influence of Langer and Rodin's work on gerontological theory, policy, and practice", *Gerontologist* 54(1):67-74, PMID 23723436 | https://pubmed.ncbi.nlm.nih.gov/23723436/ | 200 (E-utilities) | PARTIAL (review of experiments) | Langer & Rodin: control → better health, fewer deaths; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-80"></a>DL-80 | Li S, Stampfer MJ, Williams DR et al. 2016, "Association of Religious Service Attendance With Mortality Among Women", *JAMA Intern Med* 176(6):777-85, PMID 27183175 | https://pubmed.ncbi.nlm.nih.gov/27183175/ | 200 (E-utilities) | STRONG (cohort, association) | Service attendance >1/week: mortality HR 0.67; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-81"></a>DL-81 | Cuijpers P, Donker T, van Straten A et al. 2010, "Is guided self-help as effective as face-to-face psychotherapy for depression and anxiety disorders? A systematic review and meta-analysis of comparative outcome studies", *Psychol Med* 40(12):1943-57, PMID 20406528 | https://pubmed.ncbi.nlm.nih.gov/20406528/ | 200 (E-utilities) | STRONG (meta-analysis) | Guided self-help vs face-to-face d=−0.02; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-82"></a>DL-82 | Cuijpers P, Noma H, Karyotaki E et al. 2019, "Effectiveness and Acceptability of Cognitive Behavior Therapy Delivery Formats in Adults With Depression: A Network Meta-analysis", *JAMA Psychiatry* 76(7):700-707, PMID 30994877 | https://pubmed.ncbi.nlm.nih.gov/30994877/ | 200 (E-utilities) | STRONG (network meta-analysis) | CBT formats equal; guided > unguided; guided self-help less acceptable; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-| <a id="dl-83"></a>DL-83 | Sherrington C, Fairhall NJ, Wallbank GK et al. 2019, "Exercise for preventing falls in older people living in the community", *Cochrane Database Syst Rev* 1(1):CD012424, PMID 30703272 | https://pubmed.ncbi.nlm.nih.gov/30703272/ | 200 (E-utilities) | STRONG (Cochrane) | Exercise: falls RaR 0.77; balance/functional 0.76; quotes in [daily-living sections](../06-project-log/research-log/daily-living-sections-2026-10-09.md) |
-
-### AX. Life support — power (LP; 2026-10-09)
-
-*Source file:* [`life-support-power-2026-10-09.md`](../06-project-log/research-log/life-support-power-2026-10-09.md). User decision 2026-10-09 ([P0-31](../04-decisions/register.md#p0-31)): life-support build/fix research added. Scope: generation, storage, distribution, maintainer safety. LP-01 authors corrected (NTRS); LP-38 and LP-54 re-checked 2026-10-09 (see rows). Rows as proposed by the track, IDs unchanged; duplicate-source rows say "same source as …".
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="lp-01"></a>LP-01 | Ewert MK, Chen TT, Powell CD 2022, "Life Support Baseline Values and Assumptions Document" (BVAD), NASA/TP-2015-218570/REV2 (NTRS 20210024855) | https://ntrs.nasa.gov/citations/20210024855 | 200 (PDF md5 match) | PARTIAL | Keep-alive concept; ISS ECLSS 5.31 kW, TCS 8.72 kW; O₂ 0.895 kg/CM-d; metabolic heat 12.426 MJ/CM-d; 65.29 m²/CM; 1.6–10 g/kWh; lamp upkeep; same source as LW-01; authors corrected 2026-10-09 against the NTRS record (the track had listed the Rev1 authors, see LF-01) |
-| <a id="lp-02"></a>LP-02 | Righini I, Graamans L, van Hoogdalem M, et al. Protein plant factories: production and resource use efficiency of soybean proteins in vertical farming. J Sci Food Agric 2024;104(10):6252–6261, PMID 38470072 | https://pubmed.ncbi.nlm.nih.gov/38470072/ | 203 page / 200 E-utilities | PARTIAL | 16 MWh/yr electricity for one adult's protein; same source as LF-08 |
-| <a id="lp-03"></a>LP-03 | Kusuma P, Pattison PM, Bugbee B. From physics to fixtures to food: current and potential LED efficacy. Hortic Res 2020;7:56, PMID 32257242 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7105460/ | 200 | STRONG | Efficacy limits; L70 50,000 h; drivers fail first |
-| <a id="lp-04"></a>LP-04 | Schaezler RN, Cook AJ. Report on ISS O2 Production, Gas Supply & Partial Pressure Management. ICES-2015-146 | https://ntrs.nasa.gov/citations/20150010425 | 200 (PDF md5 match) | STRONG | Electrolysis is the primary O₂ source; six crew |
-| <a id="lp-05"></a>LP-05 | Golnas A, Voss S (SunEdison). PV System Reliability: An Operator's Perspective (slides, 2013). Related paper: Golnas A, IEEE J Photovolt 2013;3(1):416–421 | https://pdfs.semanticscholar.org/presentation/7535/1afe78f698d9c94ea6f0e48183712c19a7d5.pdf | 200 (md5 match) | PARTIAL | Inverters dominate tickets and energy loss; modules a small fraction. Journal paper not read |
-| <a id="lp-06"></a>LP-06 | Köntges M et al. Review of Failures of Photovoltaic Modules. IEA-PVPS T13-01:2014 | https://iea-pvps.org/wp-content/uploads/2020/01/IEA-PVPS_T13-01_2014_Review_of_Failures_of_Photovoltaic_Modules_Final.pdf | 200 (md5 match) | STRONG | Transport damage 5%; 2% miss warranty at 11–12 yr |
-| <a id="lp-07"></a>LP-07 | Köntges M et al. Assessment of Photovoltaic Module Failures in the Field. IEA-PVPS T13-09:2017 | https://iea-pvps.org/wp-content/uploads/2017/09/170515_IEA-PVPS-report_T13-09-2017_Internetversion_2.pdf | 200 | STRONG | Early-life failure clustering; PID; bypass diodes. Paraphrased only, not quoted |
-| <a id="lp-08"></a>LP-08 | Laukamp H et al. PV Fire Hazard – Analysis and Assessment of Fire Incidents. 28th EU PVSEC, Paris, 2013 | https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/conference-paper/28-eupvsec-2013/Laukamp_5BV771.pdf | 200 | PARTIAL | Installation faults ≈ product defects ≈ 35% each; aged DC switch resistance |
-| <a id="lp-09"></a>LP-09 | Golubkov AW et al. Thermal-runaway experiments on consumer Li-ion batteries with metal-oxide and olivin-type cathodes. RSC Adv 2014;4:3633, DOI 10.1039/C3RA45748F | https://doi.org/10.1039/C3RA45748F | 403 on recheck (cached earlier) | STRONG | LFP onset 195 °C; 50 mmol gas; CO 4% |
-| <a id="lp-10"></a>LP-10 | Larsson F, Andersson P, Blomqvist P, Mellander BE. Toxic fluoride gas emissions from lithium-ion battery fires. Sci Rep 2017;7:10018, PMID 28855553 | https://www.nature.com/articles/s41598-017-09784-z | 200 | STRONG | HF 20–200 mg/Wh; IDLH 0.025 g/m³; confined spaces. The source's AEGL units are internally inconsistent; not used |
-| <a id="lp-11"></a>LP-11 | Ferdigg et al. Batteries 2025;11(9):323, DOI 10.3390/batteries11090323 (LFP / NVPF / NMC vent gas) | https://mdpi-res.com/d_attachment/batteries/batteries-11-00323/article_deploy/batteries-11-00323.pdf | 200 (md5 match) | STRONG | Vent gas mol/Ah, composition, temperature |
-| <a id="lp-12"></a>LP-12 | Wittman R, Upadhya S, …, Chalamala B, Preger Y. Update on an Eight-Year Performance, Materials, and Safety Study of Commercial Li-ion Cells. DOE OE Energy Storage Peer Review poster, Sandia, 2026 | https://doepeerreview.sandia.gov/app/uploads/sites/82/2026/07/Preger_Yuliya_Safety.pdf | 200 (md5 match) | STRONG | Still >80% capacity: LFP 9/33, NMC 0/32, NCA 0/31 |
-| <a id="lp-13"></a>LP-13 | Viswanathan V, Mongird K, Franks R, Li X, Sprenkle V, Baxter R. 2022 Grid Energy Storage Technology Cost and Performance Assessment. PNNL-33283, Aug 2022 | https://www.pnnl.gov/sites/default/files/media/file/ESGC%20Cost%20Performance%20Report%202022%20PNNL-33283.pdf | 200 (md5 match) | PARTIAL | Cycle and calendar life; lead-acid float 14 yr; PSH 60 yr; H₂ RTE 34%; flow-battery pump MTBF |
-| <a id="lp-14"></a>LP-14 | Abarro et al. Batteries 2023;9(7):383 (nickel-iron battery review) | https://mdpi-res.com/d_attachment/batteries/batteries-09-00383/article_deploy/batteries-09-00383.pdf | 200 (md5 match) | PARTIAL | Up to 25 yr; H₂ evolution; Fe passivation |
-| <a id="lp-15"></a>LP-15 | Amiryar ME, Pullen KR. A Review of Flywheel Energy Storage System Technologies and Their Applications. Appl Sci 2017;7(3):286 | https://mdpi-res.com/d_attachment/applsci/applsci-07-00286/article_deploy/applsci-07-00286.pdf | 200 | PARTIAL | >20 yr; high self-discharge; rotor hazard |
-| <a id="lp-16"></a>LP-16 | Amiryar ME, Pullen KR. Energies 2020;13(17):4441 (flywheel losses / self-discharge) | https://mdpi-res.com/d_attachment/energies/energies-13-04441/article_deploy/energies-13-04441.pdf | 200 | PARTIAL | 25–55% discharge over 24 h depending on vacuum |
-| <a id="lp-17"></a>LP-17 | Dalton P et al. (NASA). International Space Station Lithium-Ion Main Battery Thermal Runaway Propagation Test, 2017 (NTRS 20170003873) | https://ntrs.nasa.gov/citations/20170003873 ; cached PDF: https://pdfs.semanticscholar.org/ccea/f8d2e408025e0099c98f9733dad42dcaf3e9.pdf | 200 / 200 (md5 match) | STRONG | 30-cell ORU, 3.95 V/cell EOCV, 10 yr / 60,000-cycle design life; no propagation; barriers, spacing, flame trap |
-| <a id="lp-18"></a>LP-18 | Dalton P et al. International Space Station Lithium-Ion Battery Status. NASA Aerospace Battery Workshop, Nov 2018 | https://ntrs.nasa.gov/api/citations/20190002835/downloads/20190002835.pdf | 200 (md5 match) | STRONG | 3.95 V/cell; 60,000-cycle design life; capacity trend |
-| <a id="lp-19"></a>LP-19 | EPRI. Insights from EPRI's Battery Energy Storage Systems (BESS) Failure Incident Database: Analysis of Failure Root Cause. Product 3002030360, May 2024 | https://restservice.epri.com/publicdownload/000000003002030360/0/Product | 200 | STRONG | 72% early-life; 11% cells; BOS and controls dominate |
-| <a id="lp-20"></a>LP-20 | Carrasco LM, Narvarte L, Martínez-Moreno F, Moretón R. In-field assessment of batteries and PV modules in a large photovoltaic rural electrification programme. Energy 2014;75:281–288, DOI 10.1016/j.energy.2014.07.074 | https://oa.upm.es/31101/1/INVE_MEM_2014_176148.pdf | 200 (md5 match) | STRONG | Battery MTTF 5.5 yr |
-| <a id="lp-21"></a>LP-21 | Cooper TR. Pulse charging of lead-acid batteries (MS thesis), West Virginia University, 2002, DOI 10.33915/etd.1223 | https://researchrepository.wvu.edu/etd/1223 | 200 | PARTIAL | Pulse charging fails on sulfated batteries |
-| <a id="lp-22"></a>LP-22 | Gibson MA, Poston DI, McClure P, et al. Kilopower Reactor Using Stirling TechnologY (KRUSTY) Nuclear Ground Test Results and Lessons Learned. NASA/TM-2018-219941 | https://ntrs.nasa.gov/citations/20180007389 | 200 (PDF md5 match) | PARTIAL | Load following; array redundancy; TRL 5. Conceptual use only |
-| <a id="lp-23"></a>LP-23 | NASA. Multi-Mission Radioisotope Thermoelectric Generator (MMRTG) fact sheet (Mars 2020) | https://www.nasa.gov/wp-content/uploads/2015/08/4_mars_2020_mmrtg.pdf | 200 (md5 match) | PARTIAL | 110 We; ≥14 yr operating life |
-| <a id="lp-24"></a>LP-24 | Lucci JM, Alegre R, Vigna L. Renewables in Antarctica: an assessment of progress to decarbonize the energy matrix of research facilities. Antarct Sci 2022;34(5):374–388, DOI 10.1017/S095410202200030X | https://www.cambridge.org/core/journals/antarctic-science/article/renewables-in-antarctica-an-assessment-of-progress-to-decarbonize-the-energy-matrix-of-research-facilities/11AF4776EBF9A902F437394B655B2E14 | 200 | STRONG | Turbine failures; diesel retained; direct drive |
-| <a id="lp-25"></a>LP-25 | Australian Antarctic Program. Wind power (Mawson station) | https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/amenities-and-operations/renewable-energy/wind-power/ | 200 | STRONG | 2017 critical turbine failure |
-| <a id="lp-26"></a>LP-26 | Australian Antarctic Magazine, Issue 6 (Autumn 2004). Mawson: Antarctica's first wind-powered station | https://www.antarctica.gov.au/magazine/issue-6-autumn-2004/feature/mawson-antarcticas-first-wind-powered-station/ | 200 | STRONG | 60% typical, 80% peak wind penetration |
-| <a id="lp-27"></a>LP-27 | Waterhouse D (Australian Antarctic Division). Remote Power Supply Case Study: Wind Turbines at Australia's Mawson Station, Antarctica | https://www.idc-online.com/pdf/WATERHOUSE.pdf | 200 (md5 match) | PARTIAL | Direct drive chosen; genset as spinning reserve |
-| <a id="lp-28"></a>LP-28 | Sumanik-Leary J, Piggott H, Howell R, While A. Locally manufactured small wind turbines – how do they compare to commercial machines? 9th PhD Seminar on Wind Energy in Europe, Uppsala University Campus Gotland, 2013 | https://scoraigwind.co.uk/wp-content/uploads/2013/11/PhD_Seminar_2013_FullPaper_Sumanik-Leary-FINAL.pdf | 200 (md5 match) | PARTIAL | Built with basic hand tools; lower NPC where maintenance exists |
-| <a id="lp-29"></a>LP-29 | Neves P, Gleditsch M, Bennet C, Craig M, Sumanik-Leary J. Assessment of locally manufactured small wind turbines as an appropriate technology for the electrification of the Caribbean Coast of Nicaragua. AIMS Energy 2015;3(1):41–74, DOI 10.3934/energy.2015.1.41 | https://doi.org/10.3934/energy.2015.1.41 | 302 → publisher | PARTIAL | Corrosion, guy wires, magnets, lightning |
-| <a id="lp-30"></a>LP-30 | EASA / AEMT. The Effect of Repair/Rewinding on Premium Efficiency/IE3 Motors (2019 study; executive summary and full report) | https://easa.com/resources/resource-library/the-effect-of-repairrewinding-on-premium-efficiencyie3-motors ; full report: https://elr.se/wp-content/uploads/2025/09/EASA-AEMT_RewindStudy2019_FullReport_v0121.pdf | 200 / 200 (full report md5 match) | PARTIAL | Average efficiency change −0.1% (range −0.5 to +0.3%) |
-| <a id="lp-31"></a>LP-31 | Smith N. Motors as Generators for Micro-hydro Power. Practical Action Publishing | https://practicalactionpublishing.com/book/1444/motors-as-generators-for-micro-hydro-power | 200 | STRONG (technique precedent) | Induction motor as generator |
-| <a id="lp-32"></a>LP-32 | Pico Hydro Demonstration Scheme, Kathamba, Kenya — Community Pico Hydro Case Study 1 (part 2) | https://picohydro.org.uk/docs/KenyaCaseStudy1_2.pdf | 200 (md5 match) | PARTIAL | 1.5 kW IP55 induction motor used as generator |
-| <a id="lp-33"></a>LP-33 | Butchers J, Williamson S, Booker J, Tran A, et al. Understanding sustainable operation of micro-hydropower: a field study in Nepal. Energy Sustain Dev 2020;57:12–21, DOI 10.1016/j.esd.2020.04.007 | https://research-information.bris.ac.uk/en/publications/understanding-sustainable-operation-of-micro-hydropower-a-field-s/ | 200 | PARTIAL | Trained operators; departure shock. Abstract only (full PDF blocked) |
-| <a id="lp-34"></a>LP-34 | Lohani et al. Sci Rep 2025 (biogas plant functionality/abandonment, Nepal, 2,559 households), PMID 41298485 | https://pmc.ncbi.nlm.nih.gov/articles/PMC12657903/ | 200 | PARTIAL | 54% abandoned; mixer, main valve, gas pipe |
-| <a id="lp-35"></a>LP-35 | Ouko C, Sambuli D, Mutimba S. Biodigester functionality assessment – Kenya. African Biodigester Component (EnDev / SNV), 2022 | https://endev.info/wp-content/uploads/2022/12/ABC-Kenya_Functionality-assessment.pdf | 200 (md5 match) | PARTIAL | From 60 to 81%; 82% functional in survey of 300 |
-| <a id="lp-36"></a>LP-36 | Vranová M, Štěpánková L, Kushkevych I, Vítěz T, Trávníček P. Occupational injuries caused by exposure to hydrogen sulfide generated by microbial activity. Environ Occup Health Pract 2026;8(1), PMID 42798716 | https://pubmed.ncbi.nlm.nih.gov/42798716/ | 203 page / 200 E-utilities | STRONG | Olfactory fatigue; rapid collapse |
-| <a id="lp-37"></a>LP-37 | Kurtz J, Saur G, Sprik S. Hydrogen Fuel Cell Performance as Telecommunications Backup Power in the United States. NREL/TP-5400-60730 (OSTI 1260144) | https://www.nrel.gov/docs/fy16osti/60730.pdf | timeout on recheck (cached earlier) | PARTIAL | 99.5% start reliability; 65 h continuous run |
-| <a id="lp-38"></a>LP-38 | Bradford J, Byrne T (Energy Saving Trust). The UK heat pump field trial: findings from phase 2. eceee Summer Study 2013, paper 7-100-13 | https://proceedings.eceee.org/papers/proceedings2013/7-100-13_Bradford.pdf | 200 (md5 match; corrected online version) | PARTIAL | Mean SPF 2.2 air / 2.3 ground source; measured ranges 1.2–3.2 air, 1.3–3.3 ground. **Re-checked 2026-10-09 against the corrected version**: the eceee paper page carries the erratum "Numbers have been corrected throughout the paper from the printed version", and its download link redirects to this PDF (md5 14b707bd…, created 22 Aug 2013). Quote and ranges match → verified |
-| <a id="lp-39"></a>LP-39 | Coordinating Research Council. Diesel Fuel Storage and Handling Guide. CRC Report No. 667, 2014 | https://crcao.org/wp-content/uploads/2019/05/CRC-667.pdf | 200 (file differs from cached copy; same report title) | STRONG (mechanism) | Degradation mechanism; no storage-life months figure |
-| <a id="lp-40"></a>LP-40 | Gerber DL, Vossos V, Feng W, Marnay C, Nordman B, Brown R. A simulation-based efficiency comparison of AC and DC power distribution networks in commercial buildings. Appl Energy 2018;210:1167–1187 | https://eta-publications.lbl.gov/sites/default/files/a_simulation-based_efficiency_compairsion_of_ac_and_dc_power_distnets_in_comm_bldgs.pdf | 200 | PARTIAL | 12% baseline savings, up to 18% |
-| <a id="lp-41"></a>LP-41 | NFPA Research. Home Electrical Fires (2020–2024 data) | https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/Electrical/osHomeElectricalFires.pdf | 200 (md5 match) | STRONG (data) | Arcing 64%; cable insulation first ignited 36%. Data only, not precedent |
-| <a id="lp-42"></a>LP-42 | US CPSC. Economic Considerations – Arc Fault Circuit Interrupter Replacements (staff memo, 2003) | https://www.cpsc.gov/s3fs-public/ecafci.pdf | 200 (md5 match) | PARTIAL | "50% or more" is a modelled estimate |
-| <a id="lp-43"></a>LP-43 | US CPSC. Economic Considerations – Ground Fault Circuit Interrupters (staff memo) | https://www.cpsc.gov/s3fs-public/ecgfci.pdf | 200 (md5 match) | PARTIAL | 81–95% effective (earlier UL study) |
-| <a id="lp-44"></a>LP-44 | Assink RA, Gillen KT, Bernstein R. Nuclear Energy Plant Optimization (NEPO) Final Report on Aging and Condition Monitoring of Low-Voltage Cable Materials. SAND2005-7331 | https://digital.library.unt.edu/ark:/67531/metadc879359/ | 200 (OSTI biblio 404 on recheck) | STRONG (lab) | Arrhenius extrapolation overestimates life. Quote from Sandia publication-page abstract |
-| <a id="lp-45"></a>LP-45 | Bulzacchelli MT, Vernick JS, Webster DW, Lees PS. Effects of the Occupational Safety and Health Administration's control of hazardous energy (lockout/tagout) standard on rates of machinery-related fatal occupational injury. Inj Prev 2007;13(5):334–338, PMID 17916891 | https://pubmed.ncbi.nlm.nih.gov/17916891/ | 203 page / 200 E-utilities | PARTIAL | No population-level effect of the standard |
-| <a id="lp-46"></a>LP-46 | Bulzacchelli MT, Vernick JS, Sorock GS, Webster DW, Lees PS. Circumstances of fatal lockout/tagout-related injuries in manufacturing. Am J Ind Med 2008;51(10):728–734, PMID 18702095 | https://pubmed.ncbi.nlm.nih.gov/18702095/ | 203 page / 200 E-utilities | PARTIAL | ≥58.8% of fatal incidents: no lockout attempted |
-| <a id="lp-47"></a>LP-47 | Parker DL, Yamin SC, Xi M, et al. Findings From the National Machine Guarding Program: A Small Business Intervention: Lockout/Tagout. J Occup Environ Med 2016;58(1):61–68, PMID 26716850 | https://pubmed.ncbi.nlm.nih.gov/26716850/ | 203 page / 200 E-utilities | PARTIAL | LOTO procedure score 8→33%; programme 55→76% |
-| <a id="lp-48"></a>LP-48 | McCann M, Hunting KL, Murawski J, Chowdhury R, Welch L. Causes of electrical deaths and injuries among construction workers. Am J Ind Med 2003;43(4):398–406, PMID 12645095 | https://pubmed.ncbi.nlm.nih.gov/12645095/ | 203 page / 200 E-utilities | STRONG | Arc flash 31% of injuries, <2% of deaths |
-| <a id="lp-49"></a>LP-49 | Arnoldo BD, Purdue GF, Kowalske K, et al. Electrical injuries: a 20-year review. J Burn Care Rehabil 2004;25(6):479–484, PMID 15534455 | https://pubmed.ncbi.nlm.nih.gov/15534455/ | 203 page / 200 E-utilities | PARTIAL | Mortality 5.3% HV / 2.8% LV / 1.1% arc |
-| <a id="lp-50"></a>LP-50 | Campbell RB, Dini DA. Occupational Injuries From Electrical Shock and Arc Flash Events. Fire Protection Research Foundation, March 2015 | https://www.nfpa.org/education-and-research/research/fire-protection-research-foundation/projects-and-reports/occupational-injuries-from-electrical-shock-and-arc-flash-events | 200 (EFCOG-hosted PDF copy also 200) | STRONG | ~6,000 worker deaths 1992–2013; energised work; insufficient training |
-| <a id="lp-51"></a>LP-51 | Taylor AJ, McGwin G, Valent F, Rue LW. Fatal occupational electrocutions in the United States. Inj Prev 2002;8(4):306–312, PMID 12460968 | https://pubmed.ncbi.nlm.nih.gov/12460968/ | 203 page / 200 E-utilities | PARTIAL | Training needs, incl. non-electrical workers |
-| <a id="lp-52"></a>LP-52 | Kowalski-Trakofler K, Barrett E. Reducing non-contact electric arc injuries: an investigation of behavioral and organizational issues. J Safety Res 2007;38(5):597–608, PMID 18023645 | https://pubmed.ncbi.nlm.nih.gov/18023645/ | 203 page / 200 E-utilities | PARTIAL | 836 reports; behavioural factors |
-| <a id="lp-53"></a>LP-53 | PubChem. Hydrogen (CID 783), Flammable Limits | https://pubchem.ncbi.nlm.nih.gov/compound/783 | 200 (PUG-View JSON 503 on recheck; cached earlier) | STRONG | LFL 4.0%, UFL 75% by volume |
-| <a id="lp-54"></a>LP-54 | Mongird K, Viswanathan V, Alam J, Vartanian C, Sprenkle V, Baxter R. 2020 Grid Energy Storage Technology Cost and Performance Assessment. DOE/PA-0204, Dec 2020 (redox flow section) | https://www.pnnl.gov/sites/default/files/media/file/Final%20-%20ESGC%20Cost%20Performance%20Report%2012-11-2020.pdf | 200 (live file re-read 2026-10-09) | PARTIAL | Electrolyte essentially does not degrade; stacks/membranes ~10 yr. **Re-checked 2026-10-09 against the live PDF** (2,497,051 bytes; created 11 Dec 2020; authors Mongird, Viswanathan, Alam, Vartanian, Sprenkle, Baxter on the title page): "the electrolyte essentially does not degrade, while stack components such as membranes and electrodes may need replacement every 10 years" → verified |
-
-### AY. Life support — water, air and body waste (LW, LA, LX; 2026-10-09)
-
-*Source file:* [`life-support-water-air-waste-2026-10-09.md`](../06-project-log/research-log/life-support-water-air-waste-2026-10-09.md). User decision 2026-10-09 ([P0-31](../04-decisions/register.md#p0-31)): life-support build/fix research added. Scope: index file holds the rows; section notes in the -water, -air and -waste files. LA-19 and LA-27 are not quote-verified and not counted. Rows as proposed by the track, IDs unchanged; duplicate-source rows say "same source as …".
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="lw-01"></a>LW-01 | Ewert MK, Chen TT, Powell CD 2022, "Life Support Baseline Values and Assumptions Document", NASA/TP-2015-218570/REV2 (NTRS 20210024855) | https://ntrs.nasa.gov/citations/20210024855 | 200 | PARTIAL (design reference; ISS values = precedent) | Tables 3-31, 4-1, 4-20, 4-34, 4-81..4-83, 4-91; CO2 text, leak rate; used by all three files; same source as LP-01 |
-| <a id="lw-02"></a>LW-02 | Williamson J, Wilson JP, Robinson K, Luong H et al. 2023, "Status of ISS Water Management and Recovery", ICES-2023-097 (NTRS 20230006217) | https://ntrs.nasa.gov/citations/20230006217 | 200 | PARTIAL | UPA 85→75/70% (2009), catalytic reactor ~2-y life, PCPA tube life, 818 L reserve, Sabatier off since 2017 |
-| <a id="lw-03"></a>LW-03 | NASA 2023 (20 Jun), "NASA Achieves Water Recovery Milestone on International Space Station" | https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/ | 200 | PARTIAL | 93–94% before BPA; 98% with BPA |
-| <a id="lw-04"></a>LW-04 | Boyce SP, Pasadilla P, Tewes P, Joyce CJ, Wilson JP, Williamson J, Toon K 2023, "Brine Processor Assembly: A Year of Successful Operation on the International Space Station", ICES-2023-292 | https://ttu-ir.tdl.org/items/94ef8a56-6050-43ab-af9b-9b89ba02fafa | 200 | PARTIAL | >80% of water from 21.8 L brine / 26 days; ~400 L recovered |
-| <a id="lw-05"></a>LW-05 | Aponte-Mendez N, Williamson J, Richeson J 2026, "Brine Processor Assembly Ground Testing for ISS Contingency Planning and Exploration Reliability Assessments", ICES 2026 (NTRS 20260003387) | https://ntrs.nasa.gov/citations/20260003387 | 200 | PARTIAL | Bladder reuse 95.4%→80.0% |
-| <a id="lw-06"></a>LW-06 | Carter L, Wilson LL, Orozco N 2012, "Status of ISS Water Management and Recovery", AIAA/ICES 2012 (NTRS 20120016427) | https://ntrs.nasa.gov/citations/20120016427 | 200 | PARTIAL | DA failure Oct 2009 from calcium sulfate (bone-loss Ca + sulfuric pretreat) |
-| <a id="lw-07"></a>LW-07 | WHO 2022, *Guidelines for drinking-water quality*, 4th ed. incorporating the 1st and 2nd addenda, ISBN 978-92-4-004506-4 | https://iris.who.int/server/api/core/bitstreams/69c17edd-ee26-425b-9d34-33799377e886/content | 200 | PRECEDENT (LRV tables = PARTIAL evidence synthesis) | Tables 7.7, 7.8, 7.10; chlorine dosing; iodine; boiling |
-| <a id="lw-08"></a>LW-08 | Georgitis WJ, McDermott MT, Kidd GS 1993, "An iodine load from water-purification tablets alters thyroid function in humans", *Mil Med* 158(12):794–7, PMID 8108021 | https://pubmed.ncbi.nlm.nih.gov/8108021/ | 200 (E-utilities) | PARTIAL | n=14, 7 days, TSH +122% |
-| <a id="lw-09"></a>LW-09 | Hijnen WA, Beerendonk EF, Medema GJ 2006, "Inactivation credit of UV radiation for viruses, bacteria and protozoan (oo)cysts in water: a review", *Water Res* 40(1):3–22, PMID 16386286 | https://pubmed.ncbi.nlm.nih.gov/16386286/ | 200 (E-utilities) | STRONG | Adenovirus/spores most UV-resistant |
-| <a id="lw-10"></a>LW-10 | Wolf J, Hubbard S, Brauer M et al. 2022, "Effectiveness of interventions to improve drinking water, sanitation, and handwashing with soap on risk of diarrhoeal disease in children in LMICs", *Lancet* 400:48–59, PMID 35780792 | https://pubmed.ncbi.nlm.nih.gov/35780792/ | 200 (E-utilities) | STRONG | POU filtration RR 0.50 |
-| <a id="lw-11"></a>LW-11 | Young-Rojanschi C, Madramootoo C 2014, "Intermittent versus continuous operation of biosand filters", *Water Res* 49:1–10, PMID 24316177 | https://pubmed.ncbi.nlm.nih.gov/24316177/ | 200 (E-utilities) | PARTIAL | Continuous > intermittent |
-| <a id="lw-12"></a>LW-12 | Elliott M, Stauber CE, DiGiano FA, Fabiszewski de Aceituno A, Sobsey MD 2015, "Investigation of E. coli and Virus Reductions Using Replicate, Bench-Scale Biosand Filter Columns and Two Filter Media", *IJERPH* 12(9):10276–99, PMID 26308036 | https://pubmed.ncbi.nlm.nih.gov/26308036/ | 200 (E-utilities) | PARTIAL | Up to 5 log E. coli; viruses modest |
-| <a id="lw-13"></a>LW-13 | Wang A, McMahan L, Rutstein S, Stauber C, Reyes J, Sobsey MD 2017, "Household Microbial Water Quality Testing in a Peruvian DHS: Evaluation of the Compartment Bag Test for E. coli", *Am J Trop Med Hyg* 96(4):970–5, PMID 28500818 | https://pubmed.ncbi.nlm.nih.gov/28500818/ | 200 (E-utilities) | PARTIAL–STRONG | Field CBT = lab |
-| <a id="lw-14"></a>LW-14 | Khush RS, Arnold BF, Srikanth P et al. 2013, "H2S as an indicator of water supply vulnerability and health risk in low-resource settings: a prospective cohort study", *Am J Trop Med Hyg* 89(2):251–9, PMID 23716404 | https://pubmed.ncbi.nlm.nih.gov/23716404/ | 200 (E-utilities) | PARTIAL | H2S strip ~ total coliforms (R² 0.87); no indicator predicted diarrhoea |
-| <a id="lw-15"></a>LW-15 | Tobin RS, Smith DK, Lindsay JA 1981, "Effects of activated carbon and bacteriostatic filters on microbiological quality of drinking water", *Appl Environ Microbiol* 41(3):646–51, PMID 6784673 | https://pubmed.ncbi.nlm.nih.gov/6784673/ | 200 (E-utilities) | PARTIAL | Bacterial growth on carbon filters |
-| <a id="lw-16"></a>LW-16 | Su F, Luo M, Zhang F, Li P, Lou K, Xing X 2009, "Performance of microbiological control by a point-of-use filter system for drinking water purification", *J Environ Sci (China)* 21(9):1237–46, PMID 19999972 | https://pubmed.ncbi.nlm.nih.gov/19999972/ | 200 (E-utilities) | PARTIAL | Low flow/stagnation/heat → biofilm |
-| <a id="lw-17"></a>LW-17 | Garcia Fernandez RE, Adam N, Callahan M 2025, "Extended Study on the Material Compatibility of Coated Metals and Silver Biocide…", ICES-2025-3 (NTRS 20250003896) | https://ntrs.nasa.gov/citations/20250003896 | 200 | PARTIAL | Silver depletion by metal surfaces; coatings hold 200–400 ppb at 52 weeks |
-| <a id="lw-18"></a>LW-18 | Balistreri SF, Steele JW, Caron ME, Laliberte YJ, Shaw LA 2013, "ISS Common Cabin Air Assembly Condensing Heat Exchanger Hydrophilic Coating Operation, Recovery, and Lessons Learned" (NTRS 20130000766, abstract) | https://ntrs.nasa.gov/citations/20130000766 | 200 | PARTIAL (abstract only) | CHX coatings turning hydrophobic → carry-over |
-| <a id="lw-19"></a>LW-19 | Perry JL, Kayatin MJ 2017, "The Incidence and Fate of Volatile Methyl Siloxanes in a Crewed Spacecraft Cabin", ICES 2017 (NTRS 20170010355) | https://ntrs.nasa.gov/citations/20170010355 | 200 | PARTIAL | Siloxanes → DMSD water load |
-| <a id="lw-20"></a>LW-20 | Dong C, Fu Y, Xie B, Wang M, Liu H 2017, "Element Cycling and Energy Flux Responses in Ecosystem Simulations Conducted at the Chinese Lunar Palace-1", *Astrobiology* 17(1):78–86, PMID 28068148 | https://pubmed.ncbi.nlm.nih.gov/28068148/ | 200 (E-utilities) | PARTIAL | >99% plant water via transpiration |
-| <a id="lw-21"></a>LW-21 | Zhao T, Liu G, Liu D, Yi Y, Xie B, Liu H 2022, "Water recycle system in an artificial closed ecosystem — Lunar Palace 1: treatment performance and microbial evolution", *Sci Total Environ* 806:151370, PMID 34728198 | https://pubmed.ncbi.nlm.nih.gov/34728198/ | 200 (E-utilities) | PARTIAL | LP365 370-day MBAR; condensate met drinking standard |
-| <a id="lw-22"></a>LW-22 | Gitelson II, Terskov IA, Kovrov BG et al. 1989, "Long-term experiments on man's stay in biological life-support system", *Adv Space Res* 9(8):65–71, PMID 11537393 | https://pubmed.ncbi.nlm.nih.gov/11537393/ | 200 (E-utilities) | PARTIAL | BIOS-3: water and gas fully closed; total closure 91% |
-| <a id="lw-23"></a>LW-23 | Manukovsky NS, Kovalev VS, Somova LA, Gurevich YL, Sadovsky MG 2005, "Material balance and diet in bioregenerative life support systems: connection with coefficient of closure", *Adv Space Res* 35(9):1563–9, PMID 16175682 | https://pubmed.ncbi.nlm.nih.gov/16175682/ | 200 (E-utilities) | PARTIAL | BIOS-3 closure 66.2%; nitrogen balance |
-| <a id="lw-24"></a>LW-24 | Fu Y, Li L, Xie B et al. 2016, "How to Establish a Bioregenerative Life Support System for Long-Term Crewed Missions to the Moon or Mars", *Astrobiology* 16(12):925–36, PMID 27912029 | https://pubmed.ncbi.nlm.nih.gov/27912029/ | 200 (E-utilities) | PARTIAL | LP1 105 d: O2 and water recycled; 55% food; same source as LF-07 |
-| <a id="lw-25"></a>LW-25 | Wheeler RM, Mackowiak CL, Stutte GW et al. 1996, "NASA's Biomass Production Chamber: a testbed for bioregenerative life support studies", *Adv Space Res* 18(4–5):215–24, PMID 11538800 | https://pubmed.ncbi.nlm.nih.gov/11538800/ | 200 (E-utilities) | PARTIAL | 1200 d; 540 kg O2; 94,700 kg condensate |
-| <a id="la-01"></a>LA-01 | Law J, Van Baalen M, Foy M et al. 2014, "Relationship between carbon dioxide levels and reported headaches on the International Space Station", *J Occup Environ Med* 56(5):477–83, PMID 24806559 | https://pubmed.ncbi.nlm.nih.gov/24806559/ | 200 (E-utilities) | PARTIAL | Odds ×2 per mmHg; < 2.5 mmHg for < 1% headache |
-| <a id="la-02"></a>LA-02 | Satish U, Mendell MJ, Shekhar K et al. 2012, "Is CO2 an indoor pollutant?…", *Environ Health Perspect* 120(12):1671–7, PMID 23008272 | https://pubmed.ncbi.nlm.nih.gov/23008272/ | 200 (E-utilities) | PARTIAL | n=22; decrements at 1,000 ppm; "Confirmation … needed" |
-| <a id="la-03"></a>LA-03 | Allen JG, MacNaughton P, Satish U et al. 2016, "Associations of Cognitive Function Scores with Carbon Dioxide, Ventilation, and Volatile Organic Compound Exposures in Office Workers…", *Environ Health Perspect* 124(6):805–12, PMID 26502459 | https://pubmed.ncbi.nlm.nih.gov/26502459/ | 200 (E-utilities) | PARTIAL | VOCs and CO2 independently associated |
-| <a id="la-04"></a>LA-04 | Zhang X, Wargocki P, Lian Z, Thyregod C 2017, "Effects of exposure to carbon dioxide and bioeffluents…", *Indoor Air* 27(1):47–64, PMID 26825447 | https://pubmed.ncbi.nlm.nih.gov/26825447/ | 200 (E-utilities) | PARTIAL | Pure CO2 no effect; bioeffluents at 3,000 ppm did |
-| <a id="la-05"></a>LA-05 | Scully RR, Basner M, Nasrini J et al. 2019, "Effects of acute exposures to carbon dioxide on decision making and cognition in astronaut-like subjects", *NPJ Microgravity* 5:17, PMID 31240239 | https://pubmed.ncbi.nlm.nih.gov/31240239/ | 200 (E-utilities) | PARTIAL | No dose-response 600–5000 ppm |
-| <a id="la-06"></a>LA-06 | Du B, Tandoc MC, Mack ML, Siegel JA 2020, "Indoor CO2 concentrations and cognitive function: A critical review", *Indoor Air* 30(6):1067–82, PMID 32557862 | https://pubmed.ncbi.nlm.nih.gov/32557862/ | 200 (E-utilities) | PARTIAL–STRONG | 37 studies |
-| <a id="la-07"></a>LA-07 | Rodeheffer CD, Chabal S, Clarke JM, Fothergill DM 2018, "Acute Exposure to Low-to-Moderate Carbon Dioxide Levels and Submariner Decision Making", *Aerosp Med Hum Perform* 89(6):520–5, PMID 29789085 | https://pubmed.ncbi.nlm.nih.gov/29789085/ | 200 (E-utilities) | PARTIAL | n=36; no effect up to 15,000 ppm |
-| <a id="la-08"></a>LA-08 | Bloomfield PM, Connell CJW, Shaw DM et al. 2026, "Systematic review and meta-analysis of acute hypoxia and cognition…", *Neurosci Biobehav Rev* 184:106603, PMID 41672258 | https://pubmed.ncbi.nlm.nih.gov/41672258/ | 200 (E-utilities) | STRONG (acute) | g −0.48; normobaric worse |
-| <a id="la-09"></a>LA-09 | James JT, Meyers VE, Sipes W, Scully RR 2011, "Crew Health and Performance Improvements with Reduced Carbon Dioxide Levels and the Resource Impact to Accomplish Those Reductions", AIAA/ICES (NTRS 20100039645) | https://ntrs.nasa.gov/citations/20100039645 | 200 | PARTIAL | CDRA 900 W; bed life < 2 y (zeolite dust) |
-| <a id="la-10"></a>LA-10 | Cole R, Wear M, Young M, Cobel C et al. 2017, "Relationship Between Carbon Dioxide Levels and Reported Congestion and Headaches on the ISS", AsMA abstract (NTRS 20160012725) | https://ntrs.nasa.gov/citations/20160012725 | 200 | PARTIAL (abstract) | < 1.5 mmHg for < 1% congestion |
-| <a id="la-11"></a>LA-11 | Barta DJ, Stanley C, Lange K, Roohi SN et al. 2020, "Improving the Recovery of Oxygen from Carbon Dioxide", 43rd COSPAR (presentation; NTRS 20205009884) | https://ntrs.nasa.gov/citations/20205009884 | 200 | PARTIAL | Sabatier ~50%; Bosch ~100% + catalyst |
-| <a id="la-12"></a>LA-12 | Perry JL 2017, "Trace Contaminant Control During the International Space Station's On-Orbit Assembly and Outfitting", NASA/TP-2017-219689 (NTRS 20170012333) | https://ntrs.nasa.gov/citations/20170012333 | 200 | PARTIAL | Offgassing decays (>60% materials); methanol −90% |
-| <a id="la-13"></a>LA-13 | Ryder V 2022, *Spacecraft Maximum Allowable Concentrations for Airborne Contaminants*, JSC-20584 Rev B (NTRS 20230001817) | https://ntrs.nasa.gov/citations/20230001817 | 200 | PRECEDENT | CO, NH3, HCHO, H2, alkanes 10% LEL; CO2 SMACs deleted |
-| <a id="la-14"></a>LA-14 | Hirsch D, Williams J, Beeson H 2006, "Pressure Effects on Oxygen Concentration Flammability Thresholds of Materials for Aerospace Applications" (NTRS 20070005041) | https://ntrs.nasa.gov/citations/20070005041 | 200 | PARTIAL | Thresholds ~linear in total pressure |
-| <a id="la-15"></a>LA-15 | Haug RD, Myers DA, Tanzar GF 1967, "Improved chlorate candle provides concentrated oxygen source", NASA Tech Brief 67-10095 (NTRS 19670000095) | https://ntrs.nasa.gov/citations/19670000095 | 200 | PARTIAL | Recipe; 99+% O2 |
-| <a id="la-16"></a>LA-16 | NASA History 2022, "25 Years Ago: Fire Aboard Space Station Mir" | https://www.nasa.gov/history/25-years-ago-fire-aboard-space-station-mir/ | 200 | PARTIAL | 2,500 uses then fire; latex glove contamination |
-| <a id="la-17"></a>LA-17 | Skinner K, Emery M 2002, "Fire In Space — What Do You Do?", System Safety Society preprint (NTRS 20030068062) | https://ntrs.nasa.gov/citations/20030068062 | 200 | PARTIAL | Crew quotes; failed respirator |
-| <a id="la-18"></a>LA-18 | NASA Engineering and Safety Center, Technical Bulletin 09-05, "Self-Contained Oxygen Generator: Effects of Organic Contamination, Briquette Fracturing, Pressure Containment, and Variations in Chemical Composition" (NESC 07-051-E) | https://www.nasa.gov/wp-content/uploads/2015/04/nesctechbulscog09-05final.pdf | 200 | PARTIAL–STRONG | Oil contamination, iron hot spots, venting; US Navy open containment |
-| <a id="la-19"></a>LA-19 | NASA Lessons Learned (LLIS) lesson 1143, "ISS Program/Solid Fuel Oxygen Generator (SFOG) Utilization" | https://llis.nasa.gov/lesson/1143 | 200 (script-rendered; text not retrievable) | PRECEDENT — NOT quote-verified | Content seen only in a search extract; spaceref mirror 410; **NOT quote-verified** (page script-rendered); not counted as verified; not used as the sole support of any default |
-| <a id="la-20"></a>LA-20 | UK Ministry of Defence 2008, press release on HMS Tireless Board of Inquiry (wired-gov mirror) | https://www.wired-gov.net/wg/wg-news-1.nsf/0/EE7AA5BE508462CC80257466004C4B98?OpenDocument | 200 | PARTIAL | Oil contamination; SCOG emergency-only; 35 recommendations |
-| <a id="la-21"></a>LA-21 | Johnson CW 2009, "Degraded modes" paper (Univ. Glasgow, JWSSC 2009) — HMS Tireless section | https://www.dcs.gla.ac.uk/~johnson/papers/JWSSC2009/Degraded_Modes.pdf | 200 | PARTIAL | Electrolysers tripped (ice in H2 piping) → routine SCOG use |
-| <a id="la-22"></a>LA-22 | Jones HW 2014, "Reliability Growth in Space Life Support Systems", ICES 2014 (NTRS 20140011165) | https://ntrs.nasa.gov/citations/20140011165 | 200 | PARTIAL | ISS failure rate constant; CDRA slightly worsening |
-| <a id="la-23"></a>LA-23 | Jones HW 2016, "We Can't Count on Repairing All Failures Going to Mars", ICES 2016 (NTRS 20190004915) | https://ntrs.nasa.gov/citations/20190004915 | 200 | PARTIAL | OGA 100 events 2009–14; ≥50% common cause |
-| <a id="la-24"></a>LA-24 | Jones HW 2017, "Developing Reliable Life Support for Mars", ICES 2017 (NTRS 20170010347) | https://ntrs.nasa.gov/citations/20170010347 | 200 | PARTIAL | System MTBF ~1,000 h (42 days) |
-| <a id="la-25"></a>LA-25 | Brown CA, Toon KP, Hornyak DM, Premer A et al. 2026, "International Space Station as a Testbed for Exploration ECLSS: 2026 Status", ICES 2026 (NTRS 20260003280) | https://ntrs.nasa.gov/citations/20260003280 | 200 | PARTIAL | Charcoal 4.25 y; TAS/FBCO2/UWMS failures; spare-pump design-data error; BPA 1.3 L/d |
-| <a id="la-26"></a>LA-26 | Takada K, Hornyak D, Garr J, Van Keuren S et al. 2023, "Status of the Advanced Oxygen Generation Assembly", ICES 2023 (NTRS 20230008013) | https://ntrs.nasa.gov/citations/20230008013 | 200 | PARTIAL | Stack, H2 dome, H2 sensors, DI bed redesign |
-| <a id="la-27"></a>LA-27 | LeBlanc JC 1970, "Apollo 13 LiOH canister breakthrough test", NASA TM (NTRS 19720021432) | https://ntrs.nasa.gov/citations/19720021432 | 200 | PARTIAL (title-level only; OCR unreadable) | Improvised canister tested on ground; **NOT quote-verified** (title-level only; OCR unreadable); not counted as verified |
-| <a id="la-28"></a>LA-28 | NASA 2026, "International life support" history feature (PDF, nasa.gov uploads 2026/03) | https://www.nasa.gov/wp-content/uploads/2026/03/international-life-support.pdf | 200 | PARTIAL | Candle ≈ 1 L lithium perchlorate ≈ 1 crew-day; fire-resistant screen |
-| <a id="lx-01"></a>LX-01 | Musaazi IG, McLoughlin S, Murphy HM et al. 2023, "A systematic review and meta-analysis of pathogen reduction in onsite sanitation systems", *Water Res X* 18:100171, PMID 37250291 | https://pubmed.ncbi.nlm.nih.gov/37250291/ | 200 (E-utilities) | STRONG | T99: bacteria 4.8 d, viruses 29 d, protozoa >341 d, Ascaris 429 d |
-| <a id="lx-02"></a>LX-02 | Pecson BM, Barrios JA, Jiménez BE, Nelson KL 2007, "The effects of temperature, pH, and ammonia concentration on the inactivation of Ascaris eggs in sewage sludge", *Water Res* 41(13):2893–902, PMID 17524448 | https://pubmed.ncbi.nlm.nih.gov/17524448/ | 200 (E-utilities) | PARTIAL–STRONG | 50 °C dominant; 20 °C ~nothing in 80 d |
-| <a id="lx-03"></a>LX-03 | Fidjeland J, Nordin A, Pecson BM, Nelson KL, Vinnerås B 2015, "Modeling the inactivation of ascaris eggs as a function of ammonia concentration and temperature", *Water Res* 83:153–60, PMID 26143272 | https://pubmed.ncbi.nlm.nih.gov/26143272/ | 200 (E-utilities) | PARTIAL | 10× faster per +16 °C |
-| <a id="lx-04"></a>LX-04 | Vinnerås B, Nordin A, Niwagaba C, Nyberg K 2008, "Inactivation of bacteria and viruses in human urine depending on temperature and dilution rate", *Water Res* 42(15):4067–74, PMID 18718625 | https://pubmed.ncbi.nlm.nih.gov/18718625/ | 200 (E-utilities) | PARTIAL–STRONG | < 20 °C viruses persist; 6 mo ≥ 20 °C safe |
-| <a id="lx-05"></a>LX-05 | Hill GB, Baldwin SA 2012, "Vermicomposting toilets, an alternative to latrine style microbial composting toilets…", *Waste Manag* 32(10):1811–20, PMID 22658870 | https://pubmed.ncbi.nlm.nih.gov/22658870/ | 200 (E-utilities) | PARTIAL | Latrine composting no proven pathogen reduction |
-| <a id="lx-06"></a>LX-06 | Piceno YM, Pecora-Black G, Kramer S et al. 2017, "Bacterial community structure transformed after thermophilically composting human waste in Haiti", *PLoS One* 12(6):e0177626, PMID 28570610 | https://pubmed.ncbi.nlm.nih.gov/28570610/ | 200 (E-utilities) | PARTIAL | C. tetani survived |
-| <a id="lx-07"></a>LX-07 | Cabirol N, Rojas Oropeza M, Noyola A 2002, "Removal of helminth eggs and fecal coliforms by anaerobic thermophilic sludge digestion", *Water Sci Technol* 45(10):269–74, PMID 12188556 | https://pubmed.ncbi.nlm.nih.gov/12188556/ | 200 (E-utilities) | PARTIAL | 0.28 eggs/gTS at 20 d HRT |
-| <a id="lx-08"></a>LX-08 | Hallam DM, Liao J, Choi K 2012, "Manure pit injuries: Rare, deadly, and preventable", *J Emerg Trauma Shock* 5(3):253–6, PMID 22988406 | https://pubmed.ncbi.nlm.nih.gov/22988406/ | 200 (E-utilities) | PARTIAL | Rescuer death pattern |
-| <a id="lx-09"></a>LX-09 | Guidotti TL 1996, "Hydrogen sulphide", *Occup Med (Lond)* 46(5):367–71, PMID 8918153 | https://pubmed.ncbi.nlm.nih.gov/8918153/ | 200 (E-utilities) | STRONG | Olfactory paralysis; knockdown |
-| <a id="lx-10"></a>LX-10 | Guidotti TL 2010, "Hydrogen sulfide: advances in understanding human toxicity", *Int J Toxicol* 29(6):569–81, PMID 21076123 | https://pubmed.ncbi.nlm.nih.gov/21076123/ | 200 (E-utilities) | PARTIAL–STRONG | Review |
-| <a id="lx-11"></a>LX-11 | WHO 2006, *Guidelines for the safe use of wastewater, excreta and greywater*, Vol. 4: Excreta and greywater use in agriculture | https://iris.who.int/server/api/core/bitstreams/aac72370-9562-4545-92c7-19a2d03370c8/content | 200 | PRECEDENT (used as evidence review) | Scanned PDF, OCR'd on box; Tables 4.2–4.6 |
-| <a id="lx-12"></a>LX-12 | Manga M, Muoghalu CC 2024, "Greenhouse gas emissions from on-site sanitation systems: A systematic review and meta-analysis…", *J Environ Manage* 357:120736, PMID 38574706 | https://pubmed.ncbi.nlm.nih.gov/38574706/ | 200 (E-utilities) | PARTIAL | Pit latrine CH4 0.77–20.30 g/cap/d |
-| <a id="lx-13"></a>LX-13 | Mutegoa E, Sahini MG 2023, "Approaches to mitigation of hydrogen sulfide during anaerobic digestion process — A review", *Heliyon* 9(9):e19768, PMID 37809492 (PMC10559078) | https://pmc.ncbi.nlm.nih.gov/articles/PMC10559078/ | 200 | PARTIAL | H2S corrosion; microaeration |
-| <a id="lx-14"></a>LX-14 | NIOSH Pocket Guide to Chemical Hazards — Hydrogen sulfide | https://www.cdc.gov/niosh/npg/npgd0337.html | 200 via WebFetch; 403 to box curl | PRECEDENT | IDLH 100 ppm; smell fatigues |
-| <a id="lx-15"></a>LX-15 | PubChem, Methane (CID 297), Flammable Limits | https://pubchem.ncbi.nlm.nih.gov/compound/297 | 200 | PARTIAL (reference data) | LFL 5.3%, UFL 14.0% |
-| <a id="lx-16"></a>LX-16 | Parodi J, Trieu S, Young J, Pace G et al. 2020, "Performances of the Heat Melt Compactor System in Various Operational Scenarios", ICES-2020-326 (NTRS 20205004360) | https://ntrs.nasa.gov/citations/20205004360 | 200 | PARTIAL | ~1 kg trash/astronaut/day; sterilised tile |
-| <a id="lx-17"></a>LX-17 | Young J, Trieu S, Parodi J, Richardson TMJ et al. 2020, "Gas Effluent Analysis of the Heat Melt Compactor", ICES-2020-374 (NTRS 20205004359) | https://ntrs.nasa.gov/citations/20205004359 | 200 | PARTIAL | Acrolein, CS2, NH3 off-gas |
-| <a id="lx-18"></a>LX-18 | McKinley M, Borrego M, Broyan JL Jr 2022, "NASA Universal Waste Management System and Toilet Integration Hardware Operations on ISS – Issues, Modifications and Accomplishments", ICES-2022-073 (NTRS 20220005710) | https://ntrs.nasa.gov/citations/20220005710 | 200 | PARTIAL | Pretreat balance; fan seized; odour filter short |
-| <a id="lx-19"></a>LX-19 | Chen TT, Ewert MK, Olson JA 2023, "Benefits of Trash-to-Gas Versus Jettison of Waste Via Trash-Lock for Mars Transit", ICES-2023-047 (NTRS 20230000658) | https://ntrs.nasa.gov/citations/20230000658 | 200 | PARTIAL | Combustion/steam reforming vs pyrolysis |
-
-### AZ. Life support — food production (LF; 2026-10-09)
-
-*Source file:* [`life-support-food-medicine-2026-10-09-food.md`](../06-project-log/research-log/life-support-food-medicine-2026-10-09-food.md). User decision 2026-10-09 ([P0-31](../04-decisions/register.md#p0-31)): life-support build/fix research added. Scope: growing area, crops, nutrient gaps, growing systems, protein, preservation, seed and reserve sizing. Rows as proposed by the track, IDs unchanged; duplicate-source rows say "same source as …".
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="lf-01"></a>LF-01 | Anderson MS, Ewert MK, Keener JF 2018, "Life Support Baseline Values and Assumptions Document", NASA/TP-2015-218570/REV1 (NTRS 20180001338) | https://ntrs.nasa.gov/citations/20180001338 | 200 | PARTIAL | Tables 4-65, 4-95..4-99; text 4.14; earlier edition (Rev1, 2018) of the BVAD cited as LP-01 / LW-01 (Rev2, 2022) |
-| <a id="lf-02"></a>LF-02 | Wheeler RM 2017, "Agriculture for Space: People and Places Paving the Way", *Open Agriculture* 2:14–32, DOI 10.1515/opag-2017-0002 | https://doi.org/10.1515/opag-2017-0002 | 200 | PARTIAL | BIOS-3, CEEF, JSC, BPC |
-| <a id="lf-03"></a>LF-03 | Fu Y, Yi Z, Du Y et al. 2021, "Establishment of a closed artificial ecosystem to ensure human long-term survival on the moon" (Lunar Palace 365), bioRxiv 10.1101/2021.01.12.426282 | https://www.biorxiv.org/content/10.1101/2021.01.12.426282v1 | 429 direct; read via exa.ai mirror + Europe PMC PPR265588 | PARTIAL | preprint; check author list against bioRxiv before final; author list confirmed via Crossref 2026-10-09 |
-| <a id="lf-04"></a>LF-04 | Silverstone SE, Nelson M 1996, "Food production and nutrition in Biosphere 2: results from the first mission September 1991 to September 1993", *Adv Space Res* 18(4-5):49-61, DOI 10.1016/0273-1177(95)00861-8, PMID 11538814 | https://pubmed.ncbi.nlm.nih.gov/11538814/ | 200 | PARTIAL | Bio2 food |
-| <a id="lf-05"></a>LF-05 | Walford RL, Mock D, Verdery R et al. 2002, "Calorie restriction in biosphere 2: alterations in physiologic, hematologic, hormonal, and biochemical parameters in humans restricted for a 2-year period", *J Gerontol A Biol Sci Med Sci* 57(6):B211-24, DOI 10.1093/gerona/57.6.b211, PMID 12023257 | https://pubmed.ncbi.nlm.nih.gov/12023257/ | 200 | PARTIAL | also Walford 1999 PMID 10630592 |
-| <a id="lf-06"></a>LF-06 | Salisbury FB, Dempster WF, Allen JP et al. 2002, "Light, plants, and power for life support on Mars", *Life Support Biosph Sci* 8(3-4):161-72, PMID 12481808 | https://pubmed.ncbi.nlm.nih.gov/12481808/ | 200 | PARTIAL | |
-| <a id="lf-07"></a>LF-07 | Fu Y, Li L, Xie B et al. 2016, "How to Establish a Bioregenerative Life Support System for Long-Term Crewed Missions to the Moon or Mars", *Astrobiology* 16(12):925-936, DOI 10.1089/ast.2016.1477, PMID 27912029 | https://pubmed.ncbi.nlm.nih.gov/27912029/ | 200 | PARTIAL | also Dong 2017 PMID 28068148; same source as LW-24 |
-| <a id="lf-08"></a>LF-08 | Righini I, Graamans L, van Hoogdalem M et al. 2024, "Protein plant factories: production and resource use efficiency of soybean proteins in vertical farming", *J Sci Food Agric* 104(10):6252-6261, DOI 10.1002/jsfa.13458, PMID 38470072 | https://pubmed.ncbi.nlm.nih.gov/38470072/ | 200 | PARTIAL | same source as LP-02 |
-| <a id="lf-09"></a>LF-09 | Nelson M, Dempster WF, Silverstone S et al. 2005, "Crop yield and light/energy efficiency in a closed ecological system: Laboratory Biosphere experiments with wheat and sweet potato", *Adv Space Res* 35(9):1539-43, DOI 10.1016/j.asr.2005.01.016, PMID 16175676 | https://pubmed.ncbi.nlm.nih.gov/16175676/ | 200 | PARTIAL | |
-| <a id="lf-10"></a>LF-10 | Salisbury FB, Clark MA, New Collective Author 1996, "Suggestions for crops grown in controlled ecological life-support systems, based on attractive vegetarian diets", *Adv Space Res* 18(4-5):33-9, DOI 10.1016/0273-1177(95)00859-d, PMID 11538812 | https://pubmed.ncbi.nlm.nih.gov/11538812/ | 200 | PARTIAL | |
-| <a id="lf-11"></a>LF-11 | Pawlak R, Parrott SJ, Raj S et al. 2013, "How prevalent is vitamin B(12) deficiency among vegetarians?", *Nutr Rev* 71(2):110-7, DOI 10.1111/nure.12001, PMID 23356638 | https://pubmed.ncbi.nlm.nih.gov/23356638/ | 200 | STRONG | |
-| <a id="lf-12"></a>LF-12 | Watanabe F, Katsura H, Takenaka S et al. 1999, "Pseudovitamin B(12) is the predominant cobamide of an algal health food, spirulina tablets", *J Agric Food Chem* 47(11):4736-41, DOI 10.1021/jf990541b, PMID 10552882 | https://pubmed.ncbi.nlm.nih.gov/10552882/ | 200 | STRONG | |
-| <a id="lf-13"></a>LF-13 | Sela I, Yaskolka Meir A, Brandis A et al. 2020, "Wolffia globosa-Mankai Plant-Based Protein Contains Bioactive Vitamin B(12) and Is Well Absorbed in Humans", *Nutrients* 12(10), DOI 10.3390/nu12103067, PMID 33049929 | https://pubmed.ncbi.nlm.nih.gov/33049929/ | 200 | PARTIAL | |
-| <a id="lf-14"></a>LF-14 | Schmidt A, Call LM, Macheiner L et al. 2019, "Determination of vitamin B(12) in four edible insect species by immunoaffinity and ultra-high performance liquid chromatography", *Food Chem* 281:124-129, DOI 10.1016/j.foodchem.2018.12.039, PMID 30658738 | https://pubmed.ncbi.nlm.nih.gov/30658738/ | 200 | PARTIAL | |
-| <a id="lf-15"></a>LF-15 | Urbain P, Singler F, Ihorst G et al. 2011, "Bioavailability of vitamin D₂ from UV-B-irradiated button mushrooms in healthy adults deficient in serum 25-hydroxyvitamin D: a randomized controlled trial", *Eur J Clin Nutr* 65(8):965-71, DOI 10.1038/ejcn.2011.53, PMID 21540874 | https://pubmed.ncbi.nlm.nih.gov/21540874/ | 200 | PARTIAL | |
-| <a id="lf-16"></a>LF-16 | Brenna JT, Salem N Jr, Sinclair AJ et al. 2009, "alpha-Linolenic acid supplementation and conversion to n-3 long-chain polyunsaturated fatty acids in humans", *Prostaglandins Leukot Essent Fatty Acids* 80(2-3):85-91, DOI 10.1016/j.plefa.2009.01.004, PMID 19269799 | https://pubmed.ncbi.nlm.nih.gov/19269799/ | 200 | STRONG | |
-| <a id="lf-17"></a>LF-17 | Barennes H, Sengkhamyong K, René JP et al. 2015, "Beriberi (thiamine deficiency) and high infant mortality in northern Laos", *PLoS Negl Trop Dis* 9(3):e0003581, DOI 10.1371/journal.pntd.0003581, PMID 25781926 | https://pubmed.ncbi.nlm.nih.gov/25781926/ | 200 | PARTIAL | |
-| <a id="lf-18"></a>LF-18 | Barbosa GL, Gadelha FD, Kublik N et al. 2015, "Comparison of Land, Water, and Energy Requirements of Lettuce Grown Using Hydroponic vs. Conventional Agricultural Methods", *Int J Environ Res Public Health* 12(6):6879-91, DOI 10.3390/ijerph120606879, PMID 26086708 | https://pubmed.ncbi.nlm.nih.gov/26086708/ | 200 | PARTIAL | |
-| <a id="lf-19"></a>LF-19 | Kratky BA 2009, "Three non-circulating hydroponic methods for growing lettuce", *Acta Hortic* 843:65–72, DOI 10.17660/ActaHortic.2009.843.6 | https://www.actahort.org/books/843/843_6.htm | 200 (abstract page; CTAHR PDF 302) | PARTIAL | |
-| <a id="lf-20"></a>LF-20 | Wheeler RM, Mackowiak CL, Sager JC et al. 1990, "Potato growth and yield using nutrient film technique (NFT)", *Am Potato J* 67:177-87, DOI 10.1007/BF02987070, PMID 11537254 | https://pubmed.ncbi.nlm.nih.gov/11537254/ | 200 | PARTIAL | |
-| <a id="lf-21"></a>LF-21 | Scott S, Villouta C 2026, "Dissolved oxygen limitation and Pythium root rot in strawberry NFT systems: mechanisms, research gaps, and prospects for substrate-free production", *Front Plant Sci* 17:1829367, DOI 10.3389/fpls.2026.1829367, PMID 42211489 | https://pubmed.ncbi.nlm.nih.gov/42211489/ | 200 | PARTIAL | |
-| <a id="lf-22"></a>LF-22 | Mackowiak CL, Wheeler RM, Stutte GW et al. 1997, "Use of biologically reclaimed minerals for continuous hydroponic potato production in a CELSS", *Adv Space Res* 20(10):1815-20, DOI 10.1016/s0273-1177(97)00846-6, PMID 11542555 | https://pubmed.ncbi.nlm.nih.gov/11542555/ | 200 | PARTIAL | |
-| <a id="lf-23"></a>LF-23 | Jossefa AA, Dos Anjo Viagem L, Cerozi BDS et al. 2024, "Microbiological contamination of lettuce (Lactuca sativa) reared with tilapia in aquaponic systems and use of bacillus strains as probiotics to prevent diseases: A systematic review", *PLoS One* 19(11):e0313022, DOI 10.1371/journal.pone.0313022, PMID 39527521 | https://pubmed.ncbi.nlm.nih.gov/39527521/ | 200 | PARTIAL | |
-| <a id="lf-24"></a>LF-24 | Dorick J, Hayden M, Smith M et al. 2021, "Evaluation of Escherichia coli and coliforms in aquaponic water for produce irrigation", *Food Microbiol* 99:103801, DOI 10.1016/j.fm.2021.103801, PMID 34119095 | https://pubmed.ncbi.nlm.nih.gov/34119095/ | 200 | PARTIAL | |
-| <a id="lf-25"></a>LF-25 | Mottet A, de Haan C, Falcucci A et al. 2017, "Livestock: On our plates or eating at our table? A new analysis of the feed/food debate", *Global Food Security* 14:1–8, DOI 10.1016/j.gfs.2017.01.001 | https://doi.org/10.1016/j.gfs.2017.01.001 | 200 (AGRIS record) | PARTIAL | |
-| <a id="lf-26"></a>LF-26 | Oonincx DG, van Broekhoven S, van Huis A et al. 2015, "Feed Conversion, Survival and Development, and Composition of Four Insect Species on Diets Composed of Food By-Products", *PLoS One* 10(12):e0144601, DOI 10.1371/journal.pone.0144601, PMID 26699129 | https://pubmed.ncbi.nlm.nih.gov/26699129/ | 200 | PARTIAL | also Oonincx 2012 PMID 23284661 |
-| <a id="lf-27"></a>LF-27 | Li L, Xie B, Dong C et al. 2015, "Rearing Tenebrio molitor L. (Coleptera: Tenebrionidae) in the "Lunar Palace 1" during a 105-day multi-crew closed integrative BLSS experiment", *Life Sci Space Res (Amst)* 7:9-14, DOI 10.1016/j.lssr.2015.08.002, PMID 26553632 | https://pubmed.ncbi.nlm.nih.gov/26553632/ | 200 | PARTIAL | |
-| <a id="lf-28"></a>LF-28 | Palmer LK, Marsh JT, Lu M et al. 2020, "Shellfish Tropomyosin IgE Cross-Reactivity Differs Among Edible Insect Species", *Mol Nutr Food Res* 64(8):e1900923, DOI 10.1002/mnfr.201900923, PMID 32067335 | https://pubmed.ncbi.nlm.nih.gov/32067335/ | 200 | PARTIAL | |
-| <a id="lf-29"></a>LF-29 | Goda AMA, Aboseif AM, Taha MKS et al. 2024, "Optimizing nutrient utilization, hydraulic loading rate, and feed conversion ratios through freshwater IMTA-aquaponic and hydroponic systems as an environmentally sustainable aquaculture concept", *Sci Rep* 14(1):14878, DOI 10.1038/s41598-024-63919-7, PMID 38937517 | https://pubmed.ncbi.nlm.nih.gov/38937517/ | 200 | PARTIAL | |
-| <a id="lf-30"></a>LF-30 | Gebru H, Belete T, Faye G 2024, "Growth and Yield Performance of Pleurotus ostreatus Cultivated on Agricultural Residues", *Mycobiology* 52(6):388-397, DOI 10.1080/12298093.2024.2399353, PMID 39845174 | https://pubmed.ncbi.nlm.nih.gov/39845174/ | 200 | PARTIAL | |
-| <a id="lf-31"></a>LF-31 | Finnigan TJA, Wall BT, Wilde PJ et al. 2019, "Mycoprotein: The Future of Nutritious Nonmeat Protein, a Symposium Review", *Curr Dev Nutr* 3(6):nzz021, DOI 10.1093/cdn/nzz021, PMID 31187084 | https://pubmed.ncbi.nlm.nih.gov/31187084/ | 200 | PARTIAL | |
-| <a id="lf-32"></a>LF-32 | Pinchart PE, Leruste A, Pasqualini V et al. 2023, "Microcystins and Cyanobacterial Contaminants in the French Small-Scale Productions of Spirulina (Limnospira sp.)", *Toxins (Basel)* 15(6), DOI 10.3390/toxins15060354, PMID 37368655 | https://pubmed.ncbi.nlm.nih.gov/37368655/ | 200 | PARTIAL | |
-| <a id="lf-33"></a>LF-33 | Sobel J, Tucker N, Sulka A et al. 2004, "Foodborne botulism in the United States, 1990-2000", *Emerg Infect Dis* 10(9):1606-11, DOI 10.3201/eid1009.030745, PMID 15498163 | https://pubmed.ncbi.nlm.nih.gov/15498163/ | 200 | STRONG | |
-| <a id="lf-34"></a>LF-34 | Shapiro RL, Hatheway C, Swerdlow DL 1998, "Botulism in the United States: a clinical and epidemiologic review", *Ann Intern Med* 129(3):221-8, DOI 10.7326/0003-4819-129-3-199808010-00011, PMID 9696731 | https://pubmed.ncbi.nlm.nih.gov/9696731/ | 200 | STRONG | |
-| <a id="lf-35"></a>LF-35 | Kingamkono R, Sjögren E, Svanberg U 1999, "Enteropathogenic bacteria in faecal swabs of young children fed on lactic acid-fermented cereal gruels", *Epidemiol Infect* 122(1):23-32, DOI 10.1017/s0950268898001800, PMID 10098782 | https://pubmed.ncbi.nlm.nih.gov/10098782/ | 200 | PARTIAL | |
-| <a id="lf-36"></a>LF-36 | Lewis L, Onsongo M, Njapau H et al. 2005, "Aflatoxin contamination of commercial maize products during an outbreak of acute aflatoxicosis in eastern and central Kenya", *Environ Health Perspect* 113(12):1763-7, DOI 10.1289/ehp.7998, PMID 16330360 | https://pubmed.ncbi.nlm.nih.gov/16330360/ | 200 | STRONG | |
-| <a id="lf-37"></a>LF-37 | Lane B, Woloshuk C 2017, "Impact of storage environment on the efficacy of hermetic storage bags", *J Stored Prod Res* 72:83-89, DOI 10.1016/j.jspr.2017.03.008, PMID 28659648 | https://pubmed.ncbi.nlm.nih.gov/28659648/ | 200 | PARTIAL | |
-| <a id="lf-38"></a>LF-38 | Solberg SØ, Yndgaard F, Andreasen C et al. 2020, "Long-Term Storage and Longevity of Orthodox Seeds: A Systematic Review", *Front Plant Sci* 11:1007, DOI 10.3389/fpls.2020.01007, PMID 32719707 | https://pubmed.ncbi.nlm.nih.gov/32719707/ | 200 | STRONG | |
-| <a id="lf-39"></a>LF-39 | Guzzon F, Gianella M, Velazquez Juarez JA et al. 2021, "Seed longevity of maize conserved under germplasm bank conditions for up to 60 years", *Ann Bot* 127(6):775-785, DOI 10.1093/aob/mcab009, PMID 33580665 | https://pubmed.ncbi.nlm.nih.gov/33580665/ | 200 | STRONG | |
-
-### BA. Life support — basic medicine production (LM; 2026-10-09)
-
-*Source file:* [`life-support-food-medicine-2026-10-09-medicine.md`](../06-project-log/research-log/life-support-food-medicine-2026-10-09-medicine.md). User decision 2026-10-09 ([P0-31](../04-decisions/register.md#p0-31)): life-support build/fix research added. Scope: penicillin feasibility, makeable medicines vs WHO EML 24, fluids, antiseptics, plant medicines, insulin/vaccines, QC, culture bank. LM-10a/LM-10b kept; LM-17 not assigned. Rows as proposed by the track, IDs unchanged; duplicate-source rows say "same source as …".
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="lm-01"></a>LM-01 | Moyer AJ 1948, "Method for production of penicillin", US Patent 2,442,141 (filed 1945-05-11, granted 1948-05-25) | https://patents.google.com/patent/US2442141A/en | 200 via WebFetch (curl 503 at recheck) | PARTIAL | wartime yield data |
-| <a id="lm-02"></a>LM-02 | American Chemical Society (n.d.; page undated), "Discovery and Development of Penicillin", International Historic Chemical Landmark | https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html | 200 (full text via WebFetch; curl gets stub) | PARTIAL | |
-| <a id="lm-03"></a>LM-03 | Gaynes R 2017, "The Discovery of Penicillin—New Insights After More Than 75 Years of Clinical Use", *Emerg Infect Dis* 23(5):849–53, DOI 10.3201/eid2305.161556 | https://wwwnc.cdc.gov/eid/article/23/5/16-1556_article | 200 | PARTIAL | |
-| <a id="lm-04"></a>LM-04 | Elander RP 2003, "Industrial production of beta-lactam antibiotics", *Appl Microbiol Biotechnol* 61(5-6):385-92, DOI 10.1007/s00253-003-1274-y, PMID 12679848 | https://pubmed.ncbi.nlm.nih.gov/12679848/ | 200 | PARTIAL | |
-| <a id="lm-05"></a>LM-05 | Shenoy ES, Macy E, Rowe T et al. 2019, "Evaluation and Management of Penicillin Allergy: A Review", *JAMA* 321(2):188-199, DOI 10.1001/jama.2018.19283, PMID 30644987 | https://pubmed.ncbi.nlm.nih.gov/30644987/ | 200 | STRONG | |
-| <a id="lm-06"></a>LM-06 | World Health Organization 2025, "The selection and use of essential medicines, 2025: WHO Model List of Essential Medicines, 24th list" (5 Sep 2025) | https://www.who.int/publications/i/item/B09474 | 200 | STRONG | supersedes LG-12 list |
-| <a id="lm-07"></a>LM-07 | Munos MK, Walker CL, Black RE 2010, "The effect of oral rehydration solution and recommended home fluids on diarrhoea mortality", *Int J Epidemiol* 39 Suppl 1(Suppl 1):i75-87, DOI 10.1093/ije/dyq025, PMID 20348131 | https://pubmed.ncbi.nlm.nih.gov/20348131/ | 200 | STRONG | |
-| <a id="lm-08"></a>LM-08 | Hartling L, Bellemare S, Wiebe N et al. 2006, "Oral versus intravenous rehydration for treating dehydration due to gastroenteritis in children", *Cochrane Database Syst Rev* 2006(3):CD004390, DOI 10.1002/14651858.CD004390.pub2, PMID 16856044 | https://pubmed.ncbi.nlm.nih.gov/16856044/ | 200 | STRONG | |
-| <a id="lm-09"></a>LM-09 | Hahn S, Kim S, Garner P 2002, "Reduced osmolarity oral rehydration solution for treating dehydration caused by acute diarrhoea in children", *Cochrane Database Syst Rev* (1):CD002847, DOI 10.1002/14651858.CD002847, PMID 11869639 | https://pubmed.ncbi.nlm.nih.gov/11869639/ | 200 | STRONG | |
-| <a id="lm-10"></a>LM-10 | Suke SG, Chahande AD, Kasliwal RH et al. 2015, "Roxithromycin potency quantification in pharmaceutical preparation by applying a validated bioassay method and comparison with HPLC analysis", *Ann Pharm Fr* 73(5):340-50, DOI 10.1016/j.pharma.2015.04.007, PMID 26021576 | https://pubmed.ncbi.nlm.nih.gov/26021576/ | 200 | PARTIAL | |
-| <a id="lm-10a"></a>LM-10a | Levine MM, Hughes TP, Black RE et al. 1980, "Variability of sodium and sucrose levels of simple sugar/salt oral rehydrations solutions prepared under optimal and field conditions", *J Pediatr* 97(2):324-7, DOI 10.1016/s0022-3476(80)80508-7, PMID 7400910 | https://pubmed.ncbi.nlm.nih.gov/7400910/ | 200 | PARTIAL | renumber at merge; ID kept as is (stable IDs; not renumbered) |
-| <a id="lm-10b"></a>LM-10b | Nwoye LO, Uwagboe PE, Madubuko GU 1988, "Evaluation of home-made salt-sugar oral rehydration solution in a rural Nigerian population", *J Trop Med Hyg* 91(1):23-7, PMID 3346932 | https://pubmed.ncbi.nlm.nih.gov/3346932/ | 200 | PARTIAL | renumber at merge; ID kept as is (stable IDs; not renumbered) |
-| <a id="lm-11"></a>LM-11 | Suchomel M, Kundi M, Pittet D et al. 2012, "Testing of the World Health Organization recommended formulations in their application as hygienic hand rubs and proposals for increased efficacy", *Am J Infect Control* 40(4):328-31, DOI 10.1016/j.ajic.2011.06.012, PMID 22134012 | https://pubmed.ncbi.nlm.nih.gov/22134012/ | 200 | PARTIAL | |
-| <a id="lm-12"></a>LM-12 | Saito H, Tartari E, Garlasco J et al. 2026, "Global landscape of locally produced alcohol-based handrub in health care settings: a scoping review", *Antimicrob Resist Infect Control* 15(1), DOI 10.1186/s13756-026-01757-0, PMID 42106756 | https://pubmed.ncbi.nlm.nih.gov/42106756/ | 200 | PARTIAL | |
-| <a id="lm-13"></a>LM-13 | Jull AB, Cullum N, Dumville JC et al. 2015, "Honey as a topical treatment for wounds", *Cochrane Database Syst Rev* 2015(3):CD005083, DOI 10.1002/14651858.CD005083.pub4, PMID 25742878 | https://pubmed.ncbi.nlm.nih.gov/25742878/ | 200 | STRONG | |
-| <a id="lm-14"></a>LM-14 | Maki DG, Rhame FS, Mackel DC et al. 1976, "Nationwide epidemic of septicemia caused by contaminated intravenous products. I. Epidemiologic and clinical features", *Am J Med* 60(4):471-85, DOI 10.1016/0002-9343(76)90713-0, PMID 1274981 | https://pubmed.ncbi.nlm.nih.gov/1274981/ | 200 | STRONG | |
-| <a id="lm-15"></a>LM-15 | Maki DG, Martin WT 1975, "Nationwide epidemic of septicemia caused by contaminated infusion products. IV. Growth of microbial pathogens in fluids for intravenous infusions", *J Infect Dis* 131(3):267-72, DOI 10.1093/infdis/131.3.267, PMID 236343 | https://pubmed.ncbi.nlm.nih.gov/236343/ | 200 | STRONG | |
-| <a id="lm-16"></a>LM-16 | Oltean H, Robbins C, van Tulder MW et al. 2014, "Herbal medicine for low-back pain", *Cochrane Database Syst Rev* 2014(12):CD004504, DOI 10.1002/14651858.CD004504.pub4, PMID 25536022 | https://pubmed.ncbi.nlm.nih.gov/25536022/ | 200 | PARTIAL | |
-| <a id="lm-18"></a>LM-18 | Danielsen MB, Andersen S, Worthington E et al. 2020, "Harms and Benefits of Subcutaneous Hydration in Older Patients: Systematic Review and Meta-Analysis", *J Am Geriatr Soc* 68(12):2937-2946, DOI 10.1111/jgs.16707, PMID 33411351 | https://pubmed.ncbi.nlm.nih.gov/33411351/ | 200 | PARTIAL | (LM-17 unused); LM-17 not assigned |
-| <a id="lm-19"></a>LM-19 | Hecker W, Witthauer D, Staerk A 1994, "Validation of dry heat inactivation of bacterial endotoxins", *PDA J Pharm Sci Technol* 48(4):197-204, PMID 7804819 | https://pubmed.ncbi.nlm.nih.gov/7804819/ | 200 | PARTIAL | |
-| <a id="lm-20"></a>LM-20 | Miyamoto T, Okano S, Kasai N 2009, "Inactivation of Escherichia coli endotoxin by soft hydrothermal processing", *Appl Environ Microbiol* 75(15):5058-63, DOI 10.1128/AEM.00122-09, PMID 19502435 | https://pubmed.ncbi.nlm.nih.gov/19502435/ | 200 | PARTIAL | |
-| <a id="lm-21"></a>LM-21 | Shehab N, Brown MN, Kallen AJ et al. 2018, "U.S. Compounding Pharmacy-Related Outbreaks, 2001-2013: Public Health and Patient Safety Lessons Learned", *J Patient Saf* 14(3):164-173, DOI 10.1097/PTS.0000000000000188, PMID 26001553 | https://pubmed.ncbi.nlm.nih.gov/26001553/ | 200 | STRONG | |
-| <a id="lm-22"></a>LM-22 | Powers D, Erickson S, Swortwood MJ 2018, "Quantification of Morphine, Codeine, and Thebaine in Home-Brewed Poppy Seed Tea by LC-MS/MS", *J Forensic Sci* 63(4):1229-1235, DOI 10.1111/1556-4029.13664, PMID 28973785 | https://pubmed.ncbi.nlm.nih.gov/28973785/ | 200 | PARTIAL | decision level only |
-| <a id="lm-23"></a>LM-23 | Mueller MS, Runyambo N, Wagner I et al. 2004, "Randomized controlled trial of a traditional preparation of Artemisia annua L. (Annual Wormwood) in the treatment of malaria", *Trans R Soc Trop Med Hyg* 98(5):318-21, DOI 10.1016/j.trstmh.2003.09.001, PMID 15109558 | https://pubmed.ncbi.nlm.nih.gov/15109558/ | 200 | PARTIAL | |
-| <a id="lm-24"></a>LM-24 | Usai M, Atzei AD, Marchetti M 2007, "Cardenolides content in wild Sardinian Digitalis purpurea L. populations", *Nat Prod Res* 21(9):798-804, DOI 10.1080/14786410701218291, PMID 17654283 | https://pubmed.ncbi.nlm.nih.gov/17654283/ | 200 | PARTIAL | |
-| <a id="lm-25"></a>LM-25 | Iraci F, Herdeg C, Holzwarth M et al. 2023, "Of mixed vegetables and cardiac arrhythmias - Digitalis purpurea confused with Borago officinalis: A case series of accidental digitoxin intoxications", *J Cardiol Cases* 28(2):86-90, DOI 10.1016/j.jccase.2023.04.007, PMID 37521578 | https://pubmed.ncbi.nlm.nih.gov/37521578/ | 200 | PARTIAL | |
-| <a id="lm-26"></a>LM-26 | Digitalis Investigation Group 1997, "The effect of digoxin on mortality and morbidity in patients with heart failure", *N Engl J Med* 336(8):525-33, DOI 10.1056/NEJM199702203360801, PMID 9036306 | https://pubmed.ncbi.nlm.nih.gov/9036306/ | 200 | STRONG | |
-| <a id="lm-27"></a>LM-27 | Rosenfeld L 2002, "Insulin: discovery and controversy", *Clin Chem* 48(12):2270-88, PMID 12446492 | https://pubmed.ncbi.nlm.nih.gov/12446492/ | 200 | PARTIAL | |
-| <a id="lm-28"></a>LM-28 | Berche P 2022, "Life and death of smallpox", *Presse Med* 51(3):104117, DOI 10.1016/j.lpm.2022.104117, PMID 35143880 | https://pubmed.ncbi.nlm.nih.gov/35143880/ | 200 | PARTIAL | |
-| <a id="lm-29"></a>LM-29 | Balraj V, Sridharan G, John TJ 1990, "Sterilization of syringes and needles for immunization programmes using a pressure cooker", *J Trop Med Hyg* 93(2):119-20, PMID 2325192 | https://pubmed.ncbi.nlm.nih.gov/2325192/ | 200 | PARTIAL | |
-| <a id="lm-30"></a>LM-30 | McCotter OZ, Smith RM, Westercamp M et al. 2015, "Update on Multistate Outbreak of Fungal Infections Associated with Contaminated Methylprednisolone Injections, 2012-2014", *MMWR Morb Mortal Wkly Rep* 64(42):1200-1, DOI 10.15585/mmwr.mm6442a4, PMID 26513534 | https://pubmed.ncbi.nlm.nih.gov/26513534/ | 200 | STRONG | |
-| <a id="lm-31"></a>LM-31 | Qiangqiang Z, Jiajun W, Li L 1998, "Storage of fungi using sterile distilled water or lyophilization: comparison after 12 years", *Mycoses* 41(5-6):255-7, DOI 10.1111/j.1439-0507.1998.tb00334.x, PMID 9715643 | https://pubmed.ncbi.nlm.nih.gov/9715643/ | 200 | PARTIAL | |
-| <a id="lm-32"></a>LM-32 | El Ghalid M, Chiarelli A, Brisse S et al. 2024, "Stability and Qualification of a Legacy Fungal Collection", *Biopreserv Biobank* 22(6):586-596, DOI 10.1089/bio.2023.0154, PMID 38686572 | https://pubmed.ncbi.nlm.nih.gov/38686572/ | 200 | PARTIAL | |
-| <a id="lm-33"></a>LM-33 | Manni A, Ait-Ouakrim EH, Belkadi B et al. 2026, "Long-term preservation of bacteria in washed sterile sand: A 14-year study", *PLoS One* 21(1):e0340501, DOI 10.1371/journal.pone.0340501, PMID 41499478 | https://pubmed.ncbi.nlm.nih.gov/41499478/ | 200 | PARTIAL | |
-
-### BB. Emergencies — physical: breach, fire, toxic atmosphere, water / thermal / power (EA; 2026-10-09)
-
-*Source file:* [`emergencies-A-physical-2026-10-09.md`](../06-project-log/research-log/emergencies-A-physical-2026-10-09.md). User decision 2026-10-09 ([P0-32](../04-decisions/register.md#p0-32)): emergencies research added. Duplicate sources across the three tracks merged under one canonical ID (alias rows kept so links resolve; aliases not counted).
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="ea-01"></a>EA-01 | Apollo 204 Review Board 1967, "Report of Apollo 204 Review Board" (NASA) | https://www.nasa.gov/missions/apollo/apollo-1/report-of-the-apollo-204-review-board/ | 200 | PARTIAL | Cause of death, consciousness times, hatch, glycol residue, combustibles; same source as Track C EC-14 → merge IDs **Canonical** for [EC-14](#ec-14) (P0-32 merge 2026-10-09). |
-| <a id="ea-02"></a>EA-02 | NASA OSMA, "Apollo 1" (Accident case study page) | https://sma.nasa.gov/sma-disciplines/accllp/apollo-1 | 200 | PARTIAL | "Their burns were likely survivable." |
-| <a id="ea-03"></a>EA-03 | US EPA 2000, "Carbon Dioxide as a Fire Suppressant: Examining the Risks", EPA430-R-00-002 | https://www.epa.gov/sites/default/files/2015-06/documents/co2report.pdf | 200 | STRONG | Effects by concentration; 72 deaths since 1975 |
-| <a id="ea-04"></a>EA-04 | NBC News / AP 2008-11-08, Nerpa submarine accident (20 dead) | https://www.nbcnews.com/id/wbna27609821 | 200 | PARTIAL | Reuters 401 and CBS 406 to curl |
-| <a id="ea-05"></a>EA-05 | Graf J (NASA JSC) 2011, "Developing Standards to Qualify a Fine Water Mist Fire Extinguisher for Human Spaceflight", NTRS 20110012896 (abstract) | https://ntrs.nasa.gov/citations/20110012896 | 200 | PARTIAL | PBA ≤ 15 min; respirator 90 min; water mist |
-| <a id="ea-06"></a>EA-06 | Tobias B, McMillan C 2020, "Evolution of Hardware and Philosophy of Emergency Response Actions on the International Space Station and Future Spacecrafts", SpaceOps-2020 (NTRS 20200011599) | https://ntrs.nasa.gov/api/citations/20200011599/downloads/20200011599.pdf | 200 | STRONG | Core doctrine source. Likely same as Track C EC-24 → merge. 2023 SpaceOps version also cached (https://publications.spaceops.org/2023/download_by_id.php?id=0187, 200) **Canonical** for [EC-24](#ec-24) (P0-32 merge 2026-10-09). EC-24 is the 2023 SpaceOps edition of the same paper; both locators kept. |
-| <a id="ea-07"></a>EA-07 | Kerber S 2012, "Analysis of Changing Residential Fire Dynamics and Its Implications on Firefighter Operational Timeframes", *Fire Technology* 48:865–891, DOI 10.1007/s10694-011-0249-2 | https://fsri.org/sites/default/files/2021-07/Analysis_of_Changing_Residential_Fire_Dynamics_and_Its_Implications_on_Firefighter_Operational_Timeframes.pdf | 200 | STRONG | Flashover modern 3:30–4:45 vs legacy 29:30–34:15 |
-| <a id="ea-08"></a>EA-08 | Urban DL, Ruff GA, Ferkul P et al. 2024, "Preliminary Results from the Saffire VI Experiment", ICES-2024-365 (NTRS 20240002981) | https://ntrs.nasa.gov/api/citations/20240002981/downloads/Saffire-ICES-2024-ICES-365-accepted%20final.pdf | 200 | PARTIAL | CO/CO2 > heat/pressure; CO SMAC 425/100 ppm (precedent) |
-| <a id="ea-09"></a>EA-09 | Alptekin GÖ, Hagen AJ, Jonska-Muteba E et al. 2018, "Testing a Next-Generation Smoke-Eater for Post-Fire Cabin Atmosphere Cleanup", ICES-2018-237 | https://ttu-ir.tdl.org/server/api/core/bitstreams/0e7500e1-b2a0-42ac-8c7d-d80f8aac1664/content | 200 | PARTIAL | Lab prototype |
-| <a id="ea-10"></a>EA-10 | McGree T (NFPA) 2024, "Smoke Alarms in U.S. Home Fires" | https://www.nfpa.org/education-and-research/research/nfpa-research/fire-statistical-reports/smoke-alarms-in-us-home-fires | 200 via WebFetch; curl got script shell | STRONG | Extract saved with provenance header |
-| <a id="ea-11"></a>EA-11 | Ahrens M (NFPA) 2021, "U.S. Experience with Sprinklers" | https://plumis.co.uk/sites/default/files/2022-10/US%20Experience%20with%20Sprinklers.pdf (mirror of NFPA PDF) | 200 | STRONG | NFPA page script-only to curl; WebFetch timed out |
-| <a id="ea-12"></a>EA-12 | UL FSRI, "Close Before You Doze" (program update + Close Your Door technical panel) | https://fsri.org/program-update/close-you-doze-series-after ; https://technicalpanels.fsri.org/research-projects/close-your-door.html | 200 / 200 | STRONG | Same programme as Track C EC-37/EC-38 → merge **Canonical** for [EC-37](#ec-37), [EC-38](#ec-38) (P0-32 merge 2026-10-09). |
-| <a id="ea-13"></a>EA-13 | US Navy 2021, "Major Fires Review" (released 19 Oct 2021) | https://www.secnav.navy.mil/foia/readingroom/HotTopics/BHR%20and%20MFR%20Investigations/For%20Release%20Major%20Fires%20Review%20(19%20Oct%2021).pdf | 200 | STRONG | 15 events; stowage 60%; off-hours 11/15 |
-| <a id="ea-14"></a>EA-14 | Portland Press Herald 2014-11-13, "Navy cites complacency in fire that crippled nuclear submarine at Maine shipyard" (USS Miami) | https://www.pressherald.com/2014/11/13/navy-cites-complacency-in-fire-that-crippled-nuclear-submarine-at-maine-shipyard/ | 200 | PARTIAL | NAVSEA report PDF 403 to curl |
-| <a id="ea-15"></a>EA-15 | Peskov VM (reprinted by Russian Geographical Society 2020-01-30), "Как полярники зимовали на станции Восток после пожара в 1982 году" | https://rgo.ru/activity/redaction/articles/kak-polyarniki-zimovali-na-stantsii-vostok-posle-pozhara-v-1982-godu/ | 200 | PARTIAL | Russian; translations ours; diary quotes |
-| <a id="ea-16"></a>EA-16 | BBC News February 2012, Brazil Antarctic base (Comandante Ferraz) fire | https://www.bbc.com/news/world-latin-america-17168526 | 200 | PARTIAL | CBC copy https://www.cbc.ca/news/world/antarctic-research-station-fire-kills-2-1.1132665 (200) |
-| <a id="ea-17"></a>EA-17 | BBC News 2019-07-04, Losharik submarine fire | https://www.bbc.co.uk/news/world-europe-48865332 | 200 | PARTIAL | |
-| <a id="ea-18"></a>EA-18 | Radio Canada International / Eye on the Arctic 2019-07-25 (citing Kommersant), Losharik | https://www.rcinet.ca/eye-on-the-arctic/2019/07/25/russia-secret-submarine-fire-losharik-sailors-killed-arctic/ | 200 | PARTIAL | Press reconstruction of classified event |
-| <a id="ea-19"></a>EA-19 | NASA 2018-08-30, "International Space Station Status" (2) | https://www.nasa.gov/blogs/spacestation/2018/08/30/international-space-station-status-2/ | 200 | PARTIAL | 2 mm hole; Kapton tape |
-| <a id="ea-20"></a>EA-20 | NASA ISS Daily Summary Report 8/30/2018 | https://www.nasa.gov/blogs/stationreport/2018/08/30/iss-daily-summary-report-8-30-2018/ | 200 | STRONG (with EA-22..24) | 1 mmHg/h; hatch isolation; ULD |
-| <a id="ea-21"></a>EA-21 | NASA 2018-08-30, "International Space Station Status" (3) | https://www.nasa.gov/blogs/spacestation/2018/08/30/international-space-station-status-3/ | 200 | PARTIAL | Epoxy on gauze; partial repress |
-| <a id="ea-22"></a>EA-22 | NASA 2020-08-20, "Crew Spending Weekend in Station's Russian Segment" | https://www.nasa.gov/blogs/spacestation/2020/08/20/crew-spending-weekend-in-stations-russian-segment/ | 200 | STRONG (repeat) | Hatch-closure leak test |
-| <a id="ea-23"></a>EA-23 | NASA 2020-09-29, "Crew Continues Troubleshooting as Tests Isolate Small Leak" | https://www.nasa.gov/blogs/spacestation/2020/09/29/crew-continues-troubleshooting-as-tests-isolate-small-leak/ | 200 | STRONG (repeat) | Temperature artefact |
-| <a id="ea-24"></a>EA-24 | NASA ISS Daily Summary Report 9/29/2020 | https://blogs.nasa.gov/stationreport/2020/09/29/iss-daily-summary-report-9-29-2020/ | 200 | PARTIAL | |
-| <a id="ea-25"></a>EA-25 | TASS 2020-10-15 (tea bag; foam + tape) | https://tass.com/science/1212623 | 200 | PARTIAL | |
-| <a id="ea-26"></a>EA-26 | CNET 2021, "Cosmonauts drill into ISS to repair air leak cracks" (quoting Roscosmos) | https://www.cnet.com/science/cosmonauts-drill-into-iss-to-repair-air-leak-cracks/ | 200 | PARTIAL | Crack-stop 3 mm drill |
-| <a id="ea-27"></a>EA-27 | NASA 2021-03-10, "Spacesuit Checks During Space Research and Russian Maintenance" | https://www.nasa.gov/blogs/spacestation/2021/03/10/spacesuit-checks-during-space-research-and-russian-maintenance/ | 200 | PARTIAL | Second paste layer; pressure checks |
-| <a id="ea-28"></a>EA-28 | PBS NOVA, "Terror in Space" transcript (Mir 1997) | https://www.pbs.org/wgbh/nova/transcripts/2513mir.html | 200 | PARTIAL | Foale first-hand |
-| <a id="ea-29"></a>EA-29 | PBS NOVA, "Mir: Spektr" page | https://www.pbs.org/wgbh/nova/mir/spektr.html | 200 | PARTIAL | |
-| <a id="ea-30"></a>EA-30 | NASA History 2021-06-30, "50 Years Ago: Remembering the Crew of Soyuz 11" | https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/ | 200 | PARTIAL | |
-| <a id="ea-31"></a>EA-31 | NASA OCHMO, "Decompression Mishaps — Launch, Entry & Abort (LEA) Suits", OCHMO-TB-038 Rev B (NASA-STD-3001 technical brief) | https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-038-decompression-mishaps.pdf | 200 | PARTIAL | Vent valve fail-safe lesson |
-| <a id="ea-32"></a>EA-32 | NASA, "Space Station Facts and Figures" | https://www.nasa.gov/international-space-station/space-station-facts-and-figures/ | 200 | PARTIAL | 1,005 m³ |
-| <a id="ea-33"></a>EA-33 | Dempster WF 1999, "Biosphere 2 engineering design", *Ecological Engineering* 13:31–42 | https://ecotechnics.edu/wp-content/uploads/2011/08/Ecol-Eng-1999-Bio-2-Engineering-Design-Dempster.pdf | 200 | PARTIAL | Lungs, leak rate, liner |
-| <a id="ea-34"></a>EA-34 | Dempster WF 1994, "Methods for measurement and control of leakage in CELSS and their application and performance in the Biosphere 2 facility", *Adv Space Res* 14(11):331-5, DOI 10.1016/0273-1177(94)90318-2, PMID 11540202 | https://pubmed.ncbi.nlm.nih.gov/11540202/ | eutils | PARTIAL | ADS 2008 Bio2 record 405 |
-| <a id="ea-35"></a>EA-35 | NASA 2015-01-14, "Station Managers Allow Crew Back in U.S. Segment" | https://www.nasa.gov/blogs/spacestation/2015/01/14/station-managers-allow-crew-back-in-u-s-segment/ | 200 | PARTIAL | Single event; response matched EA-06 doctrine |
-| <a id="ea-36"></a>EA-36 | NASA ISS Daily Summary Report 01/14/15 | https://www.nasa.gov/blogs/stationreport/2015/01/14/iss-daily-summary-report-01-14-15/ | 200 | PARTIAL | MDM erroneous indication |
-| <a id="ea-37"></a>EA-37 | ESA Outpost 42 blog 2015-01-15, "Yesterday's motto: don't panic" | https://outpost42.esa.int/blog/yesterdays-motto-dont-panic/index.html | 200 | PARTIAL | Loop B; training |
-| <a id="ea-38"></a>EA-38 | US EPA, "Ammonia Results — AEGL Program" | https://www.epa.gov/aegl/ammonia-results-aegl-program | 200 | PRECEDENT | Values table |
-| <a id="ea-39"></a>EA-39 | US Chemical Safety Board 2003, "Hazards of Nitrogen Asphyxiation", Safety Bulletin No. 2003-10-B (June 2003) | https://www.csb.gov/assets/1/6/nitrogen_asphyxiation_safety_bulletin_%286-11-03%29.pdf | 200 | STRONG | 85 incidents; rescuers |
-| <a id="ea-40"></a>EA-40 | Permentier K, Vercammen S, Soetaert S, Schellemans C 2017, "Carbon dioxide poisoning: a literature review of an often forgotten cause of intoxication in the emergency department", *Int J Emerg Med* 10:14, DOI 10.1186/s12245-017-0142-y, PMID 28378268 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5380556/ | 200 | PARTIAL | |
-| <a id="ea-41"></a>EA-41 | Raub JA, Mathieu-Nolf M, Hampson NB, Thom SR 2000, "Carbon monoxide poisoning — a public health perspective", *Toxicology* 145(1):1-14, DOI 10.1016/s0300-483x(99)00217-6, PMID 10771127 | https://pubmed.ncbi.nlm.nih.gov/10771127/ | eutils | STRONG | |
-| <a id="ea-42"></a>EA-42 | CDC 2005, "Carbon Monoxide Poisoning from Hurricane-Associated Use of Portable Generators — Florida, 2004", *MMWR* 54(28):697-700 | https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5428a2.htm | 403 to curl; 200 via WebFetch | STRONG | Extract with provenance header |
-| <a id="ea-43"></a>EA-43 | DNV GL (Hill D) 2020, "McMicken Battery Energy Storage System Event Technical Analysis and Recommendations", Doc 10209302-HOU-R-01, for Arizona Public Service | https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Newsroom/McMickenFinalTechnicalReport.pdf | 200 | PARTIAL | |
-| <a id="ea-44"></a>EA-44 | NASA 1997, "Safety Standard for Hydrogen and Hydrogen Systems", NSS 1740.16 (NTRS 19970033338) | https://ntrs.nasa.gov/api/citations/19970033338/downloads/19970033338.pdf | 200 | STRONG | Flammability 4.1–74.8%; 0.017 mJ |
-| <a id="ea-45"></a>EA-45 | Mrvos R, Dean BS, Krenzelok EP 1993, "Home exposures to chlorine/chloramine gas: review of 216 cases", *South Med J* 86(6):654-7, PMID 8506487 | https://pubmed.ncbi.nlm.nih.gov/8506487/ | eutils | PARTIAL | Same source as Track B EB2-68 (the track suggested EB2-68; P0-32 kept the first-listed ID, EA-45, as canonical for every merged pair) **Canonical** for [EB2-68](#eb2-68) (P0-32 merge 2026-10-09). |
-| <a id="ea-46"></a>EA-46 | Chilcott RP, Larner J, Durrant A et al. 2019, "Evaluation of US Federal Guidelines (PRISM) for Mass Decontamination of Casualties During the Initial Operational Response to a Chemical Incident", *Ann Emerg Med* 73(6):671-684 | https://uhra.herts.ac.uk/id/eprint/7342/1/Evaluation_of_US_Federal_Guidelines.pdf | 200 | STRONG | |
-| <a id="ea-47"></a>EA-47 | Vecellio DJ, Wolf ST, Cottle RM, Kenney WL 2022, "Evaluating the 35°C wet-bulb temperature adaptability threshold for young, healthy subjects (PSU HEAT Project)", *J Appl Physiol* 132(2):340-345, DOI 10.1152/japplphysiol.00738.2021, PMID 34913738 | https://pubmed.ncbi.nlm.nih.gov/34913738/ | eutils (full PDF https://ermsta.com/r/Vecellio_2022.pdf 200) | STRONG | Young adults only |
-| <a id="ea-48"></a>EA-48 | Filep EM, Murata Y, Endres BD, Kim G, Stearns RL, Casa DJ 2020, "Exertional Heat Stroke, Modality Cooling Rate, and Survival Outcomes: A Systematic Review", *Medicina* 56(11):589, DOI 10.3390/medicina56110589, PMID 33167534 | https://pubmed.ncbi.nlm.nih.gov/33167534/ | eutils | STRONG | |
-| <a id="ea-49"></a>EA-49 | Semenza JC, Rubin CH, Falter KH et al. 1996, "Heat-related deaths during the July 1995 heat wave in Chicago", *N Engl J Med* 335(2):84-90, DOI 10.1056/NEJM199607113350203, PMID 8649494 | https://pubmed.ncbi.nlm.nih.gov/8649494/ | eutils | STRONG | |
-| <a id="ea-50"></a>EA-50 | Brown DJ, Brugger H, Boyd J, Paal P 2012, "Accidental hypothermia", *N Engl J Med* 367(20):1930-8, DOI 10.1056/NEJMra1114208, PMID 23150960 | https://umem.org/files/uploads/1402111256_nejm_hypothermia2012.pdf | 200 | STRONG | emcrit copy no response |
-| <a id="ea-51"></a>EA-51 | Apollo 13 Review Board 1970, "Report of Apollo 13 Review Board" (NSSDC text) | https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_13_review_board.txt | 200 | PARTIAL | LiOH 100 h; adapter. Likely same as Track C EC-12 / existing LA-27 → merge **Canonical** for [EC-12](#ec-12) (P0-32 merge 2026-10-09). LA-27 (LeBlanc 1970 LiOH canister test memo) is a different document → cross-reference, not merged. |
-| <a id="ea-52"></a>EA-52 | NASA, "Apollo 13 Mission Details" | https://www.nasa.gov/missions/apollo/apollo-13-mission-details/ | 200 | PARTIAL | 38 °F |
-| <a id="ea-53"></a>EA-53 | NASA OSMA, "Apollo 13" (case study page) | https://sma.nasa.gov/sma-disciplines/accllp/apollo-13 | 200 | PARTIAL | Condensation / power-up |
-| <a id="ea-54"></a>EA-54 | Fink S 2012-11-01, "NYU Hospital's Backup System Undone by Key Part in Flooded Basement", ProPublica | https://www.propublica.org/article/nyus-backup-system-undone-by-key-part-in-flooded-basement | 200 | PARTIAL | |
-| <a id="ea-55"></a>EA-55 | NASA Mishap Investigation Board 2013-12-20, "International Space Station (ISS) EVA Suit Water Intrusion — High Visibility Close Call", IRIS S-2013-199-00005 | https://www.nasa.gov/wp-content/uploads/2023/07/suit_water_intrusion_mishap_investigation_report.pdf | 200 | PARTIAL | Also "ISS EVA 23 Lessons Learned" https://ntrs.nasa.gov/citations/20230002544 (200) |
-| <a id="ea-56"></a>EA-56 | Izraeli S, Avgar D, Glikson M et al. 1988, "Determination of the time of useful consciousness (TUC) in repeated exposures to simulated altitude of 25,000 ft (7,620 m)", *Aviat Space Environ Med* 59(11):1103-5, PMID 3202796 | https://pubmed.ncbi.nlm.nih.gov/3202796/ | eutils | PARTIAL | n = 17 |
-| <a id="ea-57"></a>EA-57 | Busby DE, Higgins EA, Funkhouser GE 1976, "Effect of physical activity of airline flight attendants on their time of useful consciousness in a rapid decompression", *Aviat Space Environ Med* 47(2):117-20, PMID 1252200 | https://pubmed.ncbi.nlm.nih.gov/1252200/ | eutils | PARTIAL | n = 20 |
-| <a id="ea-58"></a>EA-58 | Erzurum SC, Danel C, Gillissen A et al. 1993, "In vivo antioxidant gene expression in human airway epithelium of normal individuals exposed to 100% O2", *J Appl Physiol* 75(3):1256-62, PMID 8226538 | https://pubmed.ncbi.nlm.nih.gov/8226538/ | eutils | PARTIAL | n = 33 |
-| <a id="ea-59"></a>EA-59 | Darby S, Hill D, Auvinen A et al. 2005, "Radon in homes and risk of lung cancer: collaborative analysis of individual data from 13 European case-control studies", *BMJ* 330(7485):223, DOI 10.1136/bmj.38308.477650.63, PMID 15613366 | https://pubmed.ncbi.nlm.nih.gov/15613366/ | eutils (BMJ PDF 403) | STRONG | |
-| <a id="ea-60"></a>EA-60 | WHO, "Radon and health" fact sheet | https://www.who.int/news-room/fact-sheets/detail/radon-and-health/ | 200 | STRONG | WHO handbook on NCBI Bookshelf blocked |
-| <a id="ea-61"></a>EA-61 | US EPA, "Radionuclide Basics: Radon" | https://www.epa.gov/radiation/radionuclide-basics-radon | 200 | STRONG | Half-life 3.8 d |
-| <a id="ea-62"></a>EA-62 | Korea Herald 2023-08-09 (updated 2025-04-16), Sampoong Department Store collapse retrospective | https://www.koreaherald.com/article/3188019 | 200 | PARTIAL | Journalism citing records |
-| <a id="ea-63"></a>EA-63 | Park TW 2012, "Inspection of collapse cause of Sampoong Department Store", *Forensic Sci Int* 217(1-3):119-26, DOI 10.1016/j.forsciint.2011.10.039, PMID 22079499 | https://pubmed.ncbi.nlm.nih.gov/22079499/ | eutils | PARTIAL | |
-| <a id="ea-64"></a>EA-64 | Chawla A, Lavania AK 2001, "Oxygen toxicity", *Med J Armed Forces India* 57(2):131-133, DOI 10.1016/S0377-1237(01)80133-7 (PMC4925834) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4925834/ | 200 | PARTIAL | Review |
-
-### BC. Emergencies — biomedical: outbreak, mass casualty, no-doctor medicine, poisoning, psychiatric, loss of medic, mould, pests; prophylactic appendectomy (EB2; 2026-10-09)
-
-*Source file:* [`emergencies-B-biomedical-2026-10-09.md`](../06-project-log/research-log/emergencies-B-biomedical-2026-10-09.md). EB2-85..EB2-99 from [`emergencies-B-appendectomy-2026-10-09.md`](../06-project-log/research-log/emergencies-B-appendectomy-2026-10-09.md) (added at integration for B5-17). User decision 2026-10-09 ([P0-32](../04-decisions/register.md#p0-32)): emergencies research added. Duplicate sources across the three tracks merged under one canonical ID (alias rows kept so links resolve; aliases not counted).
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="eb2-01"></a>EB2-01 | Riley EC, Murphy G, Riley RL 1978, "Airborne spread of measles in a suburban elementary school", *Am J Epidemiol* 107(5):421-32, DOI 10.1093/oxfordjournals.aje.a112560, PMID 665658 | https://pubmed.ncbi.nlm.nih.gov/665658/ | 203 | PARTIAL (model + case) | Wells–Riley origin; measles school outbreak; B1 |
-| <a id="eb2-02"></a>EB2-02 | Li Y, Leung GM, Tang JW et al. 2007, "Role of ventilation in airborne transmission of infectious agents in the built environment - a multidisciplinary systematic review", *Indoor Air* 17(1):2-18, DOI 10.1111/j.1600-0668.2006.00445.x, PMID 17257148 | https://pubmed.ncbi.nlm.nih.gov/17257148/ | 203 | STRONG (systematic review) | Ventilation and airborne transmission; B1 |
-| <a id="eb2-03"></a>EB2-03 | Moser MR, Bender TR, Margolis HS et al. 1979, "An outbreak of influenza aboard a commercial airliner", *Am J Epidemiol* 110(1):1-6, DOI 10.1093/oxfordjournals.aje.a112781, PMID 463858 | https://pubmed.ncbi.nlm.nih.gov/463858/ | 203 | PARTIAL (outbreak report) | Airliner influenza, 72 % attack rate with ventilation off; B1 |
-| <a id="eb2-04"></a>EB2-04 | Rudnick SN, Milton DK 2003, "Risk of indoor airborne infection transmission estimated from carbon dioxide concentration", *Indoor Air* 13(3):237-45, DOI 10.1034/j.1600-0668.2003.00189.x, PMID 12950586 | https://pubmed.ncbi.nlm.nih.gov/12950586/ | 203 | PARTIAL (cohort) | Rebreathed-air fraction via CO₂ and infection; why CO₂ fails as gauge in a scrubbed habitat; B1 |
-| <a id="eb2-05"></a>EB2-05 | Escombe AR, Oeser CC, Gilman RH et al. 2007, "Natural ventilation for the prevention of airborne contagion", *PLoS Med* 4(2):e68, DOI 10.1371/journal.pmed.0040068, PMID 17326709 | https://pubmed.ncbi.nlm.nih.gov/17326709/ | 203 | PARTIAL (field measurement) | Natural ventilation in clinical rooms; B1 |
-| <a id="eb2-06"></a>EB2-06 | Escombe AR, Moore DA, Gilman RH et al. 2009, "Upper-room ultraviolet light and negative air ionization to prevent tuberculosis transmission", *PLoS Med* 6(3):e43, DOI 10.1371/journal.pmed.1000043, PMID 19296717 | https://pubmed.ncbi.nlm.nih.gov/19296717/ | 203 | STRONG (controlled animal model) | Upper-room UV and negative ionisation vs TB transmission; B1 |
-| <a id="eb2-07"></a>EB2-07 | Mead K, Johnson DL 2004, "An evaluation of portable high-efficiency particulate air filtration for expedient patient isolation in epidemic and emergency response", *Ann Emerg Med* 44(6):635-45, DOI 10.1016/j.annemergmed.2004.07.451, PMID 15573040 | https://pubmed.ncbi.nlm.nih.gov/15573040/ | 203 | PARTIAL (simulated aerosol) | Expedient HEPA + curtain zone-within-zone isolation; B1 |
-| <a id="eb2-08"></a>EB2-08 | Lindsley WG, Derk RC, Coyle JP et al. 2021, "Efficacy of Portable Air Cleaners and Masking for Reducing Indoor Exposure to Simulated Exhaled SARS-CoV-2 Aerosols - United States, 2021", *MMWR Morb Mortal Wkly Rep* 70(27):972-976, DOI 10.15585/mmwr.mm7027e1, PMID 34237047 | https://pubmed.ncbi.nlm.nih.gov/34237047/ | 203 | PARTIAL (simulation) | Portable HEPA / ventilation reduces aerosol exposure; B1 |
-| <a id="eb2-09"></a>EB2-09 | Mizumoto K, Kagaya K, Zarebski A et al. 2020, "Estimating the asymptomatic proportion of coronavirus disease 2019 (COVID-19) cases on board the Diamond Princess cruise ship, Yokohama, Japan, 2020", *Euro Surveill* 25(10):2000180, DOI 10.2807/1560-7917.ES.2020.25.10.2000180, PMID 32183930 | https://pubmed.ncbi.nlm.nih.gov/32183930/ | 203 | PARTIAL (model) | Diamond Princess asymptomatic proportion; B1 |
-| <a id="eb2-10"></a>EB2-10 | Moriarty LF, Plucinski MM, Marston BJ et al. 2020, "Public Health Responses to COVID-19 Outbreaks on Cruise Ships - Worldwide, February-March 2020", *MMWR Morb Mortal Wkly Rep* 69(12):347-352, DOI 10.15585/mmwr.mm6912e3, PMID 32214086 | https://pubmed.ncbi.nlm.nih.gov/32214086/ | 203 | PARTIAL (surveillance) | Cruise ship COVID-19 outbreaks, Diamond Princess; B1 |
-| <a id="eb2-11"></a>EB2-11 | Kasper MR, Geibe JR, Sears CL et al. 2020, "An Outbreak of Covid-19 on an Aircraft Carrier", *N Engl J Med* 383(25):2417-2426, DOI 10.1056/NEJMoa2019375, PMID 33176077 | https://pubmed.ncbi.nlm.nih.gov/33176077/ | 203 | PARTIAL (cohort) | USS Theodore Roosevelt attack rate 26.6 %; confined-space crew; B1 |
-| <a id="eb2-12"></a>EB2-12 | Earhart KC, Beadle C, Miller LK et al. 2001, "Outbreak of influenza in highly vaccinated crew of U.S. Navy ship", *Emerg Infect Dis* 7(3):463-5, DOI 10.3201/eid0703.010320, PMID 11384530 | https://pubmed.ncbi.nlm.nih.gov/11384530/ | 203 | PARTIAL (outbreak report) | Influenza in a highly vaccinated US Navy ship crew, 42 % attack rate; B1 |
-| <a id="eb2-13"></a>EB2-13 | Walford RL, Bechtel R, MacCallum T et al. 1996, "'Biospheric medicine' as viewed from the two-year first closure of Biosphere 2", *Aviat Space Environ Med* 67(7):609-17, PMID 8830939 | https://pubmed.ncbi.nlm.nih.gov/8830939/ | 203 | PARTIAL (case series, 8 crew) | Biosphere 2 two-year closure medicine; B1 sealed-habitat case |
-| <a id="eb2-14"></a>EB2-14 | Lassinger BK, Kwak C, Walford RL et al. 2004, "Atypical parkinsonism and motor neuron syndrome in a Biosphere 2 participant: a possible complication of chronic hypoxia and carbon monoxide toxicity?", *Mov Disord* 19(4):465-9, DOI 10.1002/mds.20076, PMID 15077246 | https://pubmed.ncbi.nlm.nih.gov/15077246/ | 203 | Case report | Biosphere 2 participant: possible chronic hypoxia/CO harm; B1 sealed-habitat case |
-| <a id="eb2-15"></a>EB2-15 | Nygaard IH, Dahal S, Chowell G et al. 2023, "Age-specific mortality and the role of living remotely: The 1918-20 influenza pandemic in Kautokeino and Karasjok, Norway", *Int J Circumpolar Health* 82(1):2179452, DOI 10.1080/22423982.2023.2179452, PMID 36876885 | https://pubmed.ncbi.nlm.nih.gov/36876885/ | 203 | PARTIAL (historical population study) | 1918–20 influenza in remote Sámi areas: 3–5× mortality; age-specific pattern; B1 |
-| <a id="eb2-16"></a>EB2-16 | Verbeek JH, Rajamaki B, Ijaz S et al. 2020, "Personal protective equipment for preventing highly infectious diseases due to exposure to contaminated body fluids in healthcare staff", *Cochrane Database Syst Rev* 5(5):CD011621, DOI 10.1002/14651858.CD011621.pub5, PMID 32412096 | https://pubmed.ncbi.nlm.nih.gov/32412096/ | 203 | STRONG (Cochrane) | PPE donning/doffing to prevent contamination of staff; B1 |
-| <a id="eb2-17"></a>EB2-17 | Fischer RJ, Morris DH, van Doremalen N et al. 2020, "Effectiveness of N95 Respirator Decontamination and Reuse against SARS-CoV-2 Virus", *Emerg Infect Dis* 26(9):2253-5, DOI 10.3201/eid2609.201524, PMID 32491983 | https://pubmed.ncbi.nlm.nih.gov/32491983/ | 203 | PARTIAL (lab) | Reuse/decontamination of N95 respirators; B1 |
-| <a id="eb2-18"></a>EB2-18 | MacIntyre CR, Seale H, Dung TC et al. 2015, "A cluster randomised trial of cloth masks compared with medical masks in healthcare workers", *BMJ Open* 5(4):e006577, DOI 10.1136/bmjopen-2014-006577, PMID 25903751 | https://pubmed.ncbi.nlm.nih.gov/25903751/ | 203 | STRONG (RCT) | Cloth masks vs medical masks in health workers; B1 |
-| <a id="eb2-19"></a>EB2-19 | Reingold AL 1998, "Outbreak investigations--a perspective", *Emerg Infect Dis* 4(1):21-7, DOI 10.3201/eid0401.980104, PMID 9452395 | https://pubmed.ncbi.nlm.nih.gov/9452395/ | 203 | PARTIAL (method/process) | Outbreak investigation steps; B1/B3 |
-| <a id="eb2-20"></a>EB2-20 | Hrudey SE, Payment P, Huck PM et al. 2003, "A fatal waterborne disease epidemic in Walkerton, Ontario: comparison with other waterborne outbreaks in the developed world", *Water Sci Technol* 47(3):7-14, PMID 12638998 | https://pubmed.ncbi.nlm.nih.gov/12638998/ | 203 | PARTIAL (case analysis) | Walkerton waterborne outbreak; B2 |
-| <a id="eb2-21"></a>EB2-21 | Mac Kenzie WR, Hoxie NJ, Proctor ME et al. 1994, "A massive outbreak in Milwaukee of cryptosporidium infection transmitted through the public water supply", *N Engl J Med* 331(3):161-7, DOI 10.1056/NEJM199407213310304, PMID 7818640 | https://pubmed.ncbi.nlm.nih.gov/7818640/ | 203 | PARTIAL (outbreak report) | Milwaukee Cryptosporidium outbreak, turbidity; B2 |
-| <a id="eb2-22"></a>EB2-22 | Hoxie NJ, Davis JP, Vergeront JM et al. 1997, "Cryptosporidiosis-associated mortality following a massive waterborne outbreak in Milwaukee, Wisconsin", *Am J Public Health* 87(12):2032-5, DOI 10.2105/ajph.87.12.2032, PMID 9431298 | https://pubmed.ncbi.nlm.nih.gov/9431298/ | 203 | PARTIAL (outbreak follow-up) | Cryptosporidiosis deaths after Milwaukee; B2 |
-| <a id="eb2-23"></a>EB2-23 | Clasen TF, Alexander KT, Sinclair D et al. 2015, "Interventions to improve water quality for preventing diarrhoea", *Cochrane Database Syst Rev* 2015(10):CD004794, DOI 10.1002/14651858.CD004794.pub3, PMID 26488938 | https://pubmed.ncbi.nlm.nih.gov/26488938/ | 203 | STRONG (Cochrane) | Household water treatment vs diarrhoea; B2 |
-| <a id="eb2-24"></a>EB2-24 | Hall AJ, Wikswo ME, Pringle K et al. 2014, "Vital signs: foodborne norovirus outbreaks - United States, 2009-2012", *MMWR Morb Mortal Wkly Rep* 63(22):491-5, PMID 24898166 | https://pubmed.ncbi.nlm.nih.gov/24898166/ | 203 | PARTIAL (CDC surveillance) | Foodborne norovirus outbreaks: 48 % of single-cause outbreaks; food workers; B3 |
-| <a id="eb2-25"></a>EB2-25 | Franer K, Meijerink H, Hyllestad S 2020, "Compliance with a boil water advisory after the contamination of a municipal drinking water supply system in Norway", *J Water Health* 18(6):1084-1090, DOI 10.2166/wh.2020.152, PMID 33328377 | https://pubmed.ncbi.nlm.nih.gov/33328377/ | 203 | PARTIAL (survey) | Norway boil-water advisory compliance 92.3 %; B2 |
-| <a id="eb2-26"></a>EB2-26 | Kahn CA, Schultz CH, Miller KT et al. 2009, "Does START triage work? An outcomes assessment after a disaster", *Ann Emerg Med* 54(3):424-30, 430.e1, DOI 10.1016/j.annemergmed.2008.12.035, PMID 19195739 | https://pubmed.ncbi.nlm.nih.gov/19195739/ | 203 | PARTIAL (one real event) | START at train crash: overtriage 79/148; B4 |
-| <a id="eb2-27"></a>EB2-27 | Bazyar J, Farrokhi M, Salari A et al. 2022, "Accuracy of Triage Systems in Disasters and Mass Casualty Incidents; a Systematic Review", *Arch Acad Emerg Med* 10(1):e32, DOI 10.22037/aaem.v10i1.1526, PMID 35573710 | https://pubmed.ncbi.nlm.nih.gov/35573710/ | 203 | PARTIAL (systematic review) | All triage systems <90 % accuracy; B4 |
-| <a id="eb2-28"></a>EB2-28 | Marcussen CE, Bräuner KB, Alstrøm H et al. 2022, "Accuracy of prehospital triage systems for mass casualty incidents in trauma register studies - A systematic review and meta-analysis of diagnostic test accuracy studies", *Injury* 53(8):2725-2733, DOI 10.1016/j.injury.2022.05.006, PMID 35660101 | https://pubmed.ncbi.nlm.nih.gov/35660101/ | 203 | PARTIAL (meta-analysis) | START vs Triage Sieve sensitivity; B4 |
-| <a id="eb2-29"></a>EB2-29 | McKee CH, Heffernan RW, Willenbring BD et al. 2020, "Comparing the Accuracy of Mass Casualty Triage Systems When Used in an Adult Population", *Prehosp Emerg Care* 24(4):515-524, DOI 10.1080/10903127.2019.1641579, PMID 31287350 | https://pubmed.ncbi.nlm.nih.gov/31287350/ | 203 | PARTIAL (ED cohort) | SALT highest accuracy, lowest under-triage; B4 |
-| <a id="eb2-30"></a>EB2-30 | Silvestri S, Field A, Mangalat N et al. 2017, "Comparison of START and SALT triage methodologies to reference standard definitions and to a field mass casualty simulation", *Am J Disaster Med* 12(1):27-33, DOI 10.5055/ajdm.2017.0255, PMID 28822212 | https://pubmed.ncbi.nlm.nih.gov/28822212/ | 203 | PARTIAL (simulation) | SALT under-triage 9 % vs START 20 %; B4 |
-| <a id="eb2-31"></a>EB2-31 | Frykberg ER, Tepas JJ 3rd 1988, "Terrorist bombings. Lessons learned from Belfast to Beirut", *Ann Surg* 208(5):569-76, DOI 10.1097/00000658-198811000-00005, PMID 3056287 | https://pubmed.ncbi.nlm.nih.gov/3056287/ | 203 | PARTIAL (ecological) | Overtriage vs critical mortality r² 0.845; B4 |
-| <a id="eb2-32"></a>EB2-32 | Hallstrom AP, Ornato JP, Weisfeldt M et al. 2004, "Public-access defibrillation and survival after out-of-hospital cardiac arrest", *N Engl J Med* 351(7):637-46, DOI 10.1056/NEJMoa040566, PMID 15306665 | https://pubmed.ncbi.nlm.nih.gov/15306665/ | 203 | STRONG (RCT) | Public-access defibrillation: survival 30/128 vs 15/107; B5.2 |
-| <a id="eb2-33"></a>EB2-33 | Kragh JF Jr, Walters TJ, Baer DG et al. 2009, "Survival with emergency tourniquet use to stop bleeding in major limb trauma", *Ann Surg* 249(1):1-7, DOI 10.1097/SLA.0b013e31818842ba, PMID 19106667 | https://pubmed.ncbi.nlm.nih.gov/19106667/ | 203 | STRONG (prospective, military) | Tourniquets: survival 87 % vs 0 % when indicated; B5.3 |
-| <a id="eb2-34"></a>EB2-34 | Eastridge BJ, Mabry RL, Seguin P et al. 2012, "Death on the battlefield (2001-2011): implications for the future of combat casualty care", *J Trauma Acute Care Surg* 73(6 Suppl 5):S431-7, DOI 10.1097/TA.0b013e3182755dcc, PMID 23192066 | https://pubmed.ncbi.nlm.nih.gov/23192066/ | 203 | STRONG (military registry) | Haemorrhage 90.9 % of potentially survivable deaths; 67.3 % truncal; B5.3 |
-| <a id="eb2-35"></a>EB2-35 | Teixeira PGR, Brown CVR, Emigh B et al. 2018, "Civilian Prehospital Tourniquet Use Is Associated with Improved Survival in Patients with Peripheral Vascular Injury", *J Am Coll Surg* 226(5):769-776.e1, DOI 10.1016/j.jamcollsurg.2018.01.047, PMID 29605726 | https://pubmed.ncbi.nlm.nih.gov/29605726/ | 203 | PARTIAL (retrospective) | Civilian tourniquets adjusted OR 5.86; B5.3 |
-| <a id="eb2-36"></a>EB2-36 | Kotwal RS, Montgomery HR, Kotwal BM et al. 2011, "Eliminating preventable death on the battlefield", *Arch Surg* 146(12):1350-8, DOI 10.1001/archsurg.2011.213, PMID 21844425 | https://pubmed.ncbi.nlm.nih.gov/21844425/ | 203 | STRONG (military cohort) | Train all personnel; non-medics gave substantial care; B5/B8 |
-| <a id="eb2-37"></a>EB2-37 | CRASH-2 trial collaborators (Shakur H, Roberts I et al.) 2010, "Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2): a randomised, placebo-controlled trial", *Lancet* 376(9734):23-32, DOI 10.1016/S0140-6736(10)60835-5, PMID 20554319 | https://pubmed.ncbi.nlm.nih.gov/20554319/ | 203 | STRONG (RCT) | Tranexamic acid in trauma RR 0.91; B5.3 |
-| <a id="eb2-38"></a>EB2-38 | Couper K, Abu Hassan A, Ohri V et al. 2020, "Removal of foreign body airway obstruction: A systematic review of interventions", *Resuscitation* 156:174-181, DOI 10.1016/j.resuscitation.2020.09.007, PMID 32949674 | https://pubmed.ncbi.nlm.nih.gov/32949674/ | 203 | PARTIAL (ILCOR review, very low certainty) | Choking: early bystander removal OR 6.0; harms incl. blind finger sweeps; B5.1 |
-| <a id="eb2-39"></a>EB2-39 | Benger JR, Lazaroo MJ, Clout M et al. 2020, "Randomized trial of the i-gel supraglottic airway device versus tracheal intubation during out of hospital cardiac arrest (AIRWAYS-2): Patient outcomes at three and six months", *Resuscitation* 157:74-82, DOI 10.1016/j.resuscitation.2020.09.026, PMID 33010371 | https://pubmed.ncbi.nlm.nih.gov/33010371/ | 203 | STRONG (RCT) | Supraglottic airway vs intubation by paramedics: no difference; B5.1 |
-| <a id="eb2-40"></a>EB2-40 | Griffin BR, Frear CC, Babl F et al. 2020, "Cool Running Water First Aid Decreases Skin Grafting Requirements in Pediatric Burns: A Cohort Study of Two Thousand Four Hundred Ninety-five Children", *Ann Emerg Med* 75(1):75-85, DOI 10.1016/j.annemergmed.2019.06.028, PMID 31474480 | https://pubmed.ncbi.nlm.nih.gov/31474480/ | 203 | STRONG (large cohort) | Burns: 20 min cool running water within 3 h, grafting OR 0.6; B5.4 |
-| <a id="eb2-41"></a>EB2-41 | Griffin B, Cabilan CJ, Ayoub B et al. 2022, "The effect of 20 minutes of cool running water first aid within three hours of thermal burn injury on patient outcomes: A systematic review and meta-analysis", *Australas Emerg Care* 25(4):367-376, DOI 10.1016/j.auec.2022.05.004, PMID 35688782 | https://pubmed.ncbi.nlm.nih.gov/35688782/ | 203 | PARTIAL–STRONG (systematic review) | Burns first aid review; B5.4 |
-| <a id="eb2-42"></a>EB2-42 | Gosselin RA, Roberts I, Gillespie WJ 2004, "Antibiotics for preventing infection in open limb fractures", *Cochrane Database Syst Rev* 2004(1):CD003764, DOI 10.1002/14651858.CD003764.pub2, PMID 14974035 | https://pubmed.ncbi.nlm.nih.gov/14974035/ | 203 | STRONG (Cochrane) | Antibiotics for open fractures RR 0.41, NNT 13; B5.5 |
-| <a id="eb2-43"></a>EB2-43 | Marchiori JGT, Nunes APF 2024, "TIME UNTIL THE START OF ANTIBIOTIC PROPHYLAXIS AND THE RISK OF OPEN FRACTURE INFECTION: A SYSTEMATIC REVIEW", *Acta Ortop Bras* 32(2):e263176, DOI 10.1590/1413-785220243202e263176, PMID 38933354 | https://pubmed.ncbi.nlm.nih.gov/38933354/ | 203 | PARTIAL (systematic review) | Antibiotic timing in open fractures unresolved; B5.5 |
-| <a id="eb2-44"></a>EB2-44 | Pumphrey RS 2000, "Lessons for management of anaphylaxis from a study of fatal reactions", *Clin Exp Allergy* 30(8):1144-50, DOI 10.1046/j.1365-2222.2000.00864.x, PMID 10931122 | https://pubmed.ncbi.nlm.nih.gov/10931122/ | 203 | STRONG (national fatality register) | Fatal anaphylaxis: arrest times 5/15/30 min; adrenaline before arrest 14 %; B5.6 |
-| <a id="eb2-45"></a>EB2-45 | Seymour CW, Gesten F, Prescott HC et al. 2017, "Time to Treatment and Mortality during Mandated Emergency Care for Sepsis", *N Engl J Med* 376(23):2235-2244, DOI 10.1056/NEJMoa1703058, PMID 28528569 | https://pubmed.ncbi.nlm.nih.gov/28528569/ | 203 | STRONG (large cohort) | Sepsis: OR 1.04 per hour delay to antibiotics; B5.7 |
-| <a id="eb2-46"></a>EB2-46 | Langhorne P, Ramachandra S 2020, "Organised inpatient (stroke unit) care for stroke: network meta-analysis", *Cochrane Database Syst Rev* 4(4):CD000197, DOI 10.1002/14651858.CD000197.pub4, PMID 32324916 | https://pubmed.ncbi.nlm.nih.gov/32324916/ | 203 | STRONG (Cochrane) | Organised inpatient stroke care, death OR 0.76; B5.8 |
-| <a id="eb2-47"></a>EB2-47 | Sandercock PA, Counsell C, Tseng MC et al. 2014, "Oral antiplatelet therapy for acute ischaemic stroke", *Cochrane Database Syst Rev* 2014(3):CD000029, DOI 10.1002/14651858.CD000029.pub3, PMID 24668137 | https://pubmed.ncbi.nlm.nih.gov/24668137/ | 203 | STRONG (Cochrane) | Aspirin in acute ischaemic stroke, NNT 79; B5.8 |
-| <a id="eb2-48"></a>EB2-48 | Yang S, Choo YJ, Chang MC 2021, "The Preventive Effect of Dysphagia Screening on Pneumonia in Acute Stroke Patients: A Systematic Review and Meta-Analysis", *Healthcare (Basel)* 9(12):1764, DOI 10.3390/healthcare9121764, PMID 34946490 | https://pubmed.ncbi.nlm.nih.gov/34946490/ | 203 | PARTIAL (meta-analysis) | Dysphagia screening, pneumonia OR 0.60; B5.8 |
-| <a id="eb2-49"></a>EB2-49 | Baigent C, Collins R, Appleby P et al. 1998, "ISIS-2: 10 year survival among patients with suspected acute myocardial infarction in randomised comparison of intravenous streptokinase, oral aspirin, both, or neither. The ISIS-2 (Second International Study of Infarct Survival) Collaborative Group", *BMJ* 316(7141):1337-43, DOI 10.1136/bmj.316.7141.1337, PMID 9563981 | https://pubmed.ncbi.nlm.nih.gov/9563981/ | 203 | STRONG (RCT) | Aspirin for suspected MI, 26 fewer deaths/1000; B5.2 |
-| <a id="eb2-50"></a>EB2-50 | CODA Collaborative (Flum DR, Davidson GH, Monsell SE et al.) 2020, "A Randomized Trial Comparing Antibiotics with Appendectomy for Appendicitis", *N Engl J Med* 383(20):1907-1919, DOI 10.1056/NEJMoa2014320, PMID 33017106 | https://pubmed.ncbi.nlm.nih.gov/33017106/ | 203 | STRONG (RCT) | CODA: antibiotics noninferior; 29 % appendectomy by 90 d; B5.9 |
-| <a id="eb2-51"></a>EB2-51 | Salminen P, Tuominen R, Paajanen H et al. 2018, "Five-Year Follow-up of Antibiotic Therapy for Uncomplicated Acute Appendicitis in the APPAC Randomized Clinical Trial", *JAMA* 320(12):1259-1265, DOI 10.1001/jama.2018.13201, PMID 30264120 | https://pubmed.ncbi.nlm.nih.gov/30264120/ | 203 | STRONG (RCT follow-up) | APPAC: 39.1 % recurrence at 5 years; B5.9 |
-| <a id="eb2-52"></a>EB2-52 | Addiss DG, Shaffer N, Fowler BS et al. 1990, "The epidemiology of appendicitis and appendectomy in the United States", *Am J Epidemiol* 132(5):910-25, DOI 10.1093/oxfordjournals.aje.a115734, PMID 2239906 | https://pubmed.ncbi.nlm.nih.gov/2239906/ | 203 | STRONG (population data) | Lifetime appendicitis risk 8.6 % / 6.7 %; B5.9 |
-| <a id="eb2-53"></a>EB2-53 | Cope AL, Francis N, Wood F et al. 2024, "Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults", *Cochrane Database Syst Rev* 5(5):CD010136, DOI 10.1002/14651858.CD010136.pub4, PMID 38712714 | https://pubmed.ncbi.nlm.nih.gov/38712714/ | 203 | PARTIAL (Cochrane, small trials) | Dental abscess: operative first; antibiotics only if spreading; B5.10 |
-| <a id="eb2-54"></a>EB2-54 | Rogozov V, Bermel N 2009, "Auto-appendectomy in the Antarctic: case report", *BMJ* 339:b4965, DOI 10.1136/bmj.b4965, PMID 20008968 | https://pubmed.ncbi.nlm.nih.gov/20008968/ | 203 | Case report (title-level; no abstract) | Rogozov auto-appendectomy; single-doctor failure; B5.9/B8 |
-| <a id="eb2-55"></a>EB2-55 | Otani S, Ohno G, Shimoeda N et al. 2004, "Morbidity and health survey of wintering members in Japanese Antarctic research expedition", *Int J Circumpolar Health* 63 Suppl 2:165-8, DOI 10.3402/ijch.v63i0.17890, PMID 15736644 | https://pubmed.ncbi.nlm.nih.gov/15736644/ | 203 | PARTIAL (cohort, selected adults) | Antarctic morbidity 4,760 conditions / 1,236 people; B5.0 |
-| <a id="eb2-56"></a>EB2-56 | Brown SP, Mongold SM, Powell TL et al. 2023, "Antarctic Evacuation: A Retrospective Epidemiological Study of Medical Evacuations on US Military Aircraft in Antarctica", *Med J (Ft Sam Houst Tex)* (Per 23-1/2/3):41-46, PMID 36607297 | https://pubmed.ncbi.nlm.nih.gov/36607297/ | 203 | PARTIAL (case series) | Antarctic evacuation reasons; B5.0 |
-| <a id="eb2-57"></a>EB2-57 | Iserson KV 2019, "Remote Health Care at U.S. Antarctic Stations: A Comparison with Standard Emergency Medical Practice", *J Emerg Med* 56(5):544-550, DOI 10.1016/j.jemermed.2019.01.009, PMID 30890375 | https://pubmed.ncbi.nlm.nih.gov/30890375/ | 203 | PARTIAL (review) | Antarctic physician roles; single point of failure; B5.0/B8 |
-| <a id="eb2-58"></a>EB2-58 | Wallace JM, Harris KM, Stankovich J et al. 2020, "Emergency first aid readiness in Antarctica: Australian Antarctic expeditioners' first aid credentials and self-efficacy", *Emerg Med Australas* 32(1):67-74, DOI 10.1111/1742-6723.13339, PMID 31268242 | https://pubmed.ncbi.nlm.nih.gov/31268242/ | 203 | PARTIAL (survey) | >1/3 expeditioners lacked current first-aid certificates; B5.0/B8 |
-| <a id="eb2-59"></a>EB2-59 | Antonsen EL, Myers JG, Boley L et al. 2022, "Estimating medical risk in human spaceflight", *NPJ Microgravity* 8(1):8, DOI 10.1038/s41526-022-00193-9, PMID 35361776 | https://pubmed.ncbi.nlm.nih.gov/35361776/ | 203 | PARTIAL (model; PMC full text read) | NASA IMM: risk rises with duration; selection benefit fades; B5.0/B8 |
-| <a id="eb2-60"></a>EB2-60 | Walton ME, Kerstman EL 2020, "Quantification of Medical Risk on the International Space Station Using the Integrated Medical Model", *Aerosp Med Hum Perform* 91(4):332-342, DOI 10.3357/AMHP.5432.2020, PMID 32493555 | https://pubmed.ncbi.nlm.nih.gov/32493555/ | 203 | PARTIAL (model) | IMM ISS estimates; earlier risk underestimated; B5.0 |
-| <a id="eb2-61"></a>EB2-61 | Anderson GS, Gaetz M, Masse J 2011, "First aid skill retention of first responders within the workplace", *Scand J Trauma Resusc Emerg Med* 19:11, DOI 10.1186/1757-7241-19-11, PMID 21303536 | https://pubmed.ncbi.nlm.nih.gov/21303536/ | 203 | PARTIAL (cohort) | First-aid skill decay within 90 days; B5.0/B8 |
-| <a id="eb2-62"></a>EB2-62 | Yoon SS, Macdonald SC, Parrish RG 1998, "Deaths from unintentional carbon monoxide poisoning and potential for prevention with carbon monoxide detectors", *JAMA* 279(9):685-7, DOI 10.1001/jama.279.9.685, PMID 9496987 | https://pubmed.ncbi.nlm.nih.gov/9496987/ | 203 | PARTIAL (descriptive) | CO deaths: 36 % asleep; detectors might prevent ~half; B6 |
-| <a id="eb2-63"></a>EB2-63 | Buckley NA, Juurlink DN, Isbister G et al. 2011, "Hyperbaric oxygen for carbon monoxide poisoning", *Cochrane Database Syst Rev* 2011(4):CD002041, DOI 10.1002/14651858.CD002041.pub3, PMID 21491385 | https://pubmed.ncbi.nlm.nih.gov/21491385/ | 203 | STRONG (Cochrane) | HBO for CO not established; B6 |
-| <a id="eb2-64"></a>EB2-64 | Zakharov S, Pelclova D, Navratil T et al. 2015, "Fomepizole versus ethanol in the treatment of acute methanol poisoning: Comparison of clinical effectiveness in a mass poisoning outbreak", *Clin Toxicol (Phila)* 53(8):797-806, DOI 10.3109/15563650.2015.1059946, PMID 26109326 | https://pubmed.ncbi.nlm.nih.gov/26109326/ | 203 | PARTIAL (observational) | Methanol: fomepizole and ethanol similarly effective; B6 |
-| <a id="eb2-65"></a>EB2-65 | Chyka PA, Seger D, Krenzelok EP et al. 2005, "Position paper: Single-dose activated charcoal", *Clin Toxicol (Phila)* 43(2):61-87, DOI 10.1081/clt-200051867, PMID 15822758 | https://pubmed.ncbi.nlm.nih.gov/15822758/ | 203 | PARTIAL (expert position) | Activated charcoal not routine; ≤1 h; protected airway; B6 |
-| <a id="eb2-66"></a>EB2-66 | Rodgers GB 1996, "The safety effects of child-resistant packaging for oral prescription drugs. Two decades of experience", *JAMA* 275(21):1661-5, PMID 8637140 | https://pubmed.ncbi.nlm.nih.gov/8637140/ | 203 | PARTIAL (time series) | Child-resistant packaging −45 % child deaths; B6 |
-| <a id="eb2-67"></a>EB2-67 | Pascuzzi TA, Storrow AB 1998, "Mass casualties from acute inhalation of chloramine gas", *Mil Med* 163(2):102-4, PMID 9503902 | https://pubmed.ncbi.nlm.nih.gov/9503902/ | 203 | PARTIAL (case series) | Bleach + ammonia: 72 soldiers; B6 |
-| <a id="eb2-68"></a>EB2-68 | Mrvos R, Dean BS, Krenzelok EP 1993, "Home exposures to chlorine/chloramine gas: review of 216 cases", *South Med J* 86(6):654-7, DOI 10.1097/00007611-199306000-00013, PMID 8506487 | https://pubmed.ncbi.nlm.nih.gov/8506487/ | 203 | PARTIAL (poison centre series) | **Alias → [EA-45](#ea-45)** (P0-32 merge 2026-10-09: same source; canonical row carries the count; this row kept so existing links resolve; not counted separately). Home chlorine/chloramine: 200/216 resolved in 6 h; B6 |
-| <a id="eb2-69"></a>EB2-69 | Zalsman G, Hawton K, Wasserman D et al. 2016, "Suicide prevention strategies revisited: 10-year systematic review", *Lancet Psychiatry* 3(7):646-59, DOI 10.1016/S2215-0366(16)30030-X, PMID 27289303 | https://pubmed.ncbi.nlm.nih.gov/27289303/ | 203 | STRONG (systematic review) | Means restriction: analgesics −43 %, jump sites −86 %; B7 |
-| <a id="eb2-70"></a>EB2-70 | Stanley B, Brown GK, Brenner LA et al. 2018, "Comparison of the Safety Planning Intervention With Follow-up vs Usual Care of Suicidal Patients Treated in the Emergency Department", *JAMA Psychiatry* 75(9):894-900, DOI 10.1001/jamapsychiatry.2018.1776, PMID 29998307 | https://pubmed.ncbi.nlm.nih.gov/29998307/ | 203 | PARTIAL (cohort comparison) | Safety Planning + follow-up: 45 % fewer suicidal behaviours; B7 |
-| <a id="eb2-71"></a>EB2-71 | Motto JA, Bostrom AG 2001, "A randomized controlled trial of postcrisis suicide prevention", *Psychiatr Serv* 52(6):828-33, DOI 10.1176/appi.ps.52.6.828, PMID 11376235 | https://pubmed.ncbi.nlm.nih.gov/11376235/ | 203 | STRONG (RCT) | Caring contacts letters: lower suicide while contact continued; B7 |
-| <a id="eb2-72"></a>EB2-72 | Huf G, Alexander J, Gandhi P et al. 2016, "Haloperidol plus promethazine for psychosis-induced aggression", *Cochrane Database Syst Rev* 11(11):CD005146, DOI 10.1002/14651858.CD005146.pub3, PMID 27885664 | https://pubmed.ncbi.nlm.nih.gov/27885664/ | 203 | STRONG (Cochrane) | Rapid tranquillisation: haloperidol + promethazine; midazolam respiratory arrest 1/151; B7 |
-| <a id="eb2-73"></a>EB2-73 | Brenig D, Gade P, Voellm B 2023, "Is mental health staff training in de-escalation techniques effective in reducing violent incidents in forensic psychiatric settings? - A systematic review of the literature", *BMC Psychiatry* 23(1):246, DOI 10.1186/s12888-023-04714-y, PMID 37046228 | https://pubmed.ncbi.nlm.nih.gov/37046228/ | 203 | PARTIAL (low-quality review) | De-escalation training: no proven reduction in violence; B7 |
-| <a id="eb2-74"></a>EB2-74 | Drury J, Cocking C, Reicher S 2009, "Everyone for themselves? A comparative study of crowd solidarity among emergency survivors", *Br J Soc Psychol* 48(Pt 3):487-506, DOI 10.1348/014466608X357893, PMID 18789185 | https://pubmed.ncbi.nlm.nih.gov/18789185/ | 203 | PARTIAL (qualitative) | Crowd solidarity, not panic; B7 |
-| <a id="eb2-75"></a>EB2-75 | Palinkas LA, Glogower F, Dembert M et al. 2004, "Incidence of psychiatric disorders after extended residence in Antarctica", *Int J Circumpolar Health* 63(2):157-68, DOI 10.3402/ijch.v63i2.17702, PMID 15253482 | https://pubmed.ncbi.nlm.nih.gov/15253482/ | 203 | PARTIAL (cohort) | Antarctic winter-over DSM-IV incidence 5.2 %; B7 |
-| <a id="eb2-76"></a>EB2-76 | Fisk WJ, Lei-Gomez Q, Mendell MJ 2007, "Meta-analyses of the associations of respiratory health effects with dampness and mold in homes", *Indoor Air* 17(4):284-96, DOI 10.1111/j.1600-0668.2007.00475.x, PMID 17661925 | https://pubmed.ncbi.nlm.nih.gov/17661925/ | 203 | STRONG (meta-analysis, observational) | Dampness/mould: 30–50 % more respiratory outcomes; B9 |
-| <a id="eb2-77"></a>EB2-77 | Kercsmar CM, Dearborn DG, Schluchter M et al. 2006, "Reduction in asthma morbidity in children as a result of home remediation aimed at moisture sources", *Environ Health Perspect* 114(10):1574-80, DOI 10.1289/ehp.8742, PMID 17035145 | https://pubmed.ncbi.nlm.nih.gov/17035145/ | 203 | PARTIAL–STRONG (small RCT) | Moisture remediation: exacerbations 1/29 vs 11/33; B9 |
-| <a id="eb2-78"></a>EB2-78 | Novikova N, De Boever P, Poddubko S et al. 2006, "Survey of environmental biocontamination on board the International Space Station", *Res Microbiol* 157(1):5-12, DOI 10.1016/j.resmic.2005.07.010, PMID 16364606 | https://pubmed.ncbi.nlm.nih.gov/16364606/ | 203 | PARTIAL (survey) | ISS microbial survey: Aspergillus, Penicillium; material biodegradation; B9 |
-| <a id="eb2-79"></a>EB2-79 | Vonberg RP, Gastmeier P 2006, "Nosocomial aspergillosis in outbreak settings", *J Hosp Infect* 63(3):246-54, DOI 10.1016/j.jhin.2006.02.014, PMID 16713019 | https://pubmed.ncbi.nlm.nih.gov/16713019/ | 203 | STRONG (systematic review of outbreaks) | Construction-linked aspergillosis; <1 CFU/m³ infects high-risk; B9 |
-| <a id="eb2-80"></a>EB2-80 | Baributsa D, Bakoye ON, Ibrahim B et al. 2020, "Performance of Five Postharvest Storage Methods for Maize Preservation in Northern Benin", *Insects* 11(8):541, DOI 10.3390/insects11080541, PMID 32824419 | https://pubmed.ncbi.nlm.nih.gov/32824419/ | 203 | PARTIAL (field trial) | Hermetic storage: no loss vs 10.3 % in woven bags; B10 |
-| <a id="eb2-81"></a>EB2-81 | Kharel K, Mason LJ, Murdock LL et al. 2019, "Efficacy of Hypoxia Against Tribolium castaneum (Coleoptera: Tenebrionidae) Throughout Ontogeny", *J Econ Entomol* 112(3):1463-1468, DOI 10.1093/jee/toz019, PMID 31115471 | https://pubmed.ncbi.nlm.nih.gov/31115471/ | 203 | PARTIAL (lab, one species) | <2 % O₂ for ≥15 d kills all T. castaneum stages; B10 |
-| <a id="eb2-82"></a>EB2-82 | Bingham GV, Hagstrum DW 2023, "Importance of Sanitation for Stored-Product Pest Management", *Insects* 15(1):3, DOI 10.3390/insects15010003, PMID 38276817 | https://pubmed.ncbi.nlm.nih.gov/38276817/ | 203 | PARTIAL (review) | Sanitation in stored-product pest management; B10 |
-| <a id="eb2-83"></a>EB2-83 | Armstrong LR, Zaki SR, Goldoft MJ et al. 1995, "Hantavirus pulmonary syndrome associated with entering or cleaning rarely used, rodent-infested structures", *J Infect Dis* 172(4):1166, DOI 10.1093/infdis/172.4.1166, PMID 7561206 | https://pubmed.ncbi.nlm.nih.gov/7561206/ | 203 | Title-level only (no abstract) | Hantavirus from cleaning rodent-infested structures; B10 |
-| <a id="eb2-84"></a>EB2-84 | Afandiyev INO 2022, "Mass Occupational Phosphine Poisoning of a Dry-Cargo Ship Crew: A Case Report", *Iran J Public Health* 51(6):1428-1431, DOI 10.18502/ijph.v51i6.9700, PMID 36447969 | https://pubmed.ncbi.nlm.nih.gov/36447969/ | 203 | PARTIAL (case report) | Phosphine fumigant: 3 crew deaths, no antidote; B10 |
-| <a id="eb2-85"></a>EB2-85 | Davis CR, Trevatt A, Dixit A, Datta V 2016, "Systematic review of clinical outcomes after prophylactic surgery", *Ann R Coll Surg Engl* 98(6):353-7, DOI 10.1308/rcsann.2016.0089, PMID 27023639 | https://pubmed.ncbi.nlm.nih.gov/27023639/ | eutils | PARTIAL (systematic review, no trials) | No direct evidence; adhesion case |
-| <a id="eb2-86"></a>EB2-86 | Reyes DP, Carroll DJ, Walton ME, Antonsen EL, Kerstman EL 2021, "Probabilistic Risk Assessment of Prophylactic Surgery Before Extended-Duration Spaceflight", *Surg Innov* 28(5):573-581, DOI 10.1177/1553350620979809, PMID 33339485 | https://pubmed.ncbi.nlm.nih.gov/33339485/ | eutils | PARTIAL (model) | Does not support prophylaxis |
-| <a id="eb2-87"></a>EB2-87 | Andersson RE 2001, "Small bowel obstruction after appendicectomy", *Br J Surg* 88(10):1387-91, DOI 10.1046/j.0007-1323.2001.01869.x, PMID 11578297 | https://pubmed.ncbi.nlm.nih.gov/11578297/ | eutils | STRONG (national cohort) | 1.30 % vs 0.21 % at 30 years |
-| <a id="eb2-88"></a>EB2-88 | Blomqvist PG, Andersson RE, Granath F, Lambe MP, Ekbom AR 2001, "Mortality after appendectomy in Sweden, 1987-1996", *Ann Surg* 233(4):455-60, DOI 10.1097/00000658-200104000-00001, PMID 11303128 | https://pubmed.ncbi.nlm.nih.gov/11303128/ | eutils | STRONG (national cohort) | CFR by age and diagnosis |
-| <a id="eb2-89"></a>EB2-89 | Berry J Jr, Malt RA 1984, "Appendicitis near its centenary", *Ann Surg* 200(5):567-75, DOI 10.1097/00000658-198411000-00002, PMID 6385879 | https://pubmed.ncbi.nlm.nih.gov/6385879/ | eutils | PARTIAL (historical series) | 26 % → 0.8 % mortality |
-| <a id="eb2-90"></a>EB2-90 | Cooper MJ 1986, "Appendicitis in Bristol — 100 years ago", *Bristol Medico-Chirurgical Journal* (December 1986) | https://pdfs.semanticscholar.org/d720/03ef52a86898289ac40afacc59f74d6e7139.pdf | 200 | PARTIAL (secondary history) | Fitz cases: observation 11 % deaths |
-| <a id="eb2-91"></a>EB2-91 | Doleman B, Fonnes S, Lund JN et al. 2024, "Appendectomy versus antibiotic treatment for acute appendicitis", *Cochrane Database Syst Rev* 4(4):CD015038, DOI 10.1002/14651858.CD015038.pub2, PMID 38682788 | https://pubmed.ncbi.nlm.nih.gov/38682788/ | eutils | STRONG (Cochrane, 13 RCTs) | 30.7 % surgery by 1 year |
-| <a id="eb2-92"></a>EB2-92 | Behman R, Karanicolas PJ, Nathens A, Gomez D 2021, "Hospital-level Variation in the Management and Outcomes of Patients With Adhesive Small Bowel Obstruction: A Population-Based Analysis", *Ann Surg* 274(6):e1063-e1070, DOI 10.1097/SLA.0000000000003739, PMID 31850993 | https://pubmed.ncbi.nlm.nih.gov/31850993/ | eutils | STRONG (population cohort) | 30-day mortality 4.2 % |
-| <a id="eb2-93"></a>EB2-93 | Sakari T, Christersson M, Karlbom U 2020, "Mechanisms of adhesive small bowel obstruction and outcome of surgery; a population-based study", *BMC Surg* 20(1):62, DOI 10.1186/s12893-020-00724-9, PMID 32252752 | https://pubmed.ncbi.nlm.nih.gov/32252752/ | eutils | PARTIAL (regional series) | Early mortality 5.2 % |
-| <a id="eb2-94"></a>EB2-94 | Hornez E, Gellie G, Entine F et al. 2009, "Is there still a benefit to operate appendiceal abscess on board French nuclear submarines?", *Mil Med* 174(8):874-7, DOI 10.7205/milmed-d-00-1509, PMID 19743747 | https://pubmed.ncbi.nlm.nih.gov/19743747/ | eutils | PARTIAL (closed-vessel analog) | Nonoperative ~93 % |
-| <a id="eb2-95"></a>EB2-95 | Adams ML 1990, "The medical management of acute appendicitis in a nonsurgical environment: a retrospective case review", *Mil Med* 155(8):345-7, PMID 2119012 | https://pubmed.ncbi.nlm.nih.gov/2119012/ | eutils | PARTIAL (9 cases) | All responded |
-| <a id="eb2-96"></a>EB2-96 | Andersson RE 2007, "The natural history and traditional management of appendicitis revisited: spontaneous resolution and predominance of prehospital perforations imply that a correct diagnosis is more important than an early diagnosis", *World J Surg* 31(1):86-92, DOI 10.1007/s00268-006-0056-y, PMID 17180556 | https://pubmed.ncbi.nlm.nih.gov/17180556/ | eutils | PARTIAL (review) | Spontaneous resolution common |
-| <a id="eb2-97"></a>EB2-97 | Australian Antarctic Program, "Do you need your appendix removed before you go?" (health page) | https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/health/ | 200 | precedent | Wintering doctors only, since 1950s |
-| <a id="eb2-98"></a>EB2-98 | Australian Antarctic Program 2019, "Operation Antarctic Appendix" (news) | https://www.antarctica.gov.au/news/2019/operation-appendix-antarctica-calls/ | 200 | precedent | CMO quote |
-| <a id="eb2-99"></a>EB2-99 | Buckius MT, McGrath B, Monk J et al. 2012, "Changing epidemiology of acute appendicitis in the United States: study period 1993-2008", *J Surg Res* 175(2):185-90, DOI 10.1016/j.jss.2011.07.017, PMID 22099604 | https://pubmed.ncbi.nlm.nih.gov/22099604/ | eutils | STRONG (national sample) | 9.38 per 10,000 per year |
-
-### BD. Emergencies — framework, cascades and human / organisational emergencies (EC; 2026-10-09)
-
-*Source file:* [`emergencies-C-framework-human-2026-10-09-sources.md`](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09-sources.md). User decision 2026-10-09 ([P0-32](../04-decisions/register.md#p0-32)): emergencies research added. Duplicate sources across the three tracks merged under one canonical ID (alias rows kept so links resolve; aliases not counted).
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="ec-01"></a>EC-01 | Reason J 2000, "Human error: models and management", *BMJ* 320:768–770 | https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770/ | 200 | PARTIAL (expert synthesis) | Swiss cheese; latent conditions; HRO traits |
-| <a id="ec-02"></a>EC-02 | Shebl NA, Franklin BD, Barber N 2012, "Failure mode and effects analysis outputs: are they valid?", *BMC Health Serv Res* 12:150 | https://pubmed.ncbi.nlm.nih.gov/22682433/ | eutils | PARTIAL | FMEA missed most-reported failures; RPN flawed |
-| <a id="ec-03"></a>EC-03 | Dean Franklin B, Shebl NA, Barber N 2012, "Failure mode and effects analysis: too little for too much?", *BMJ Qual Saf* 21(7):607–611 | https://pubmed.ncbi.nlm.nih.gov/22447819/ | eutils | PARTIAL | Mapping valuable; scoring not |
-| <a id="ec-04"></a>EC-04 | Dunjó J, Fthenakis V, Vílchez JA, Arnaldos J 2010, "Hazard and operability (HAZOP) analysis. A literature review", *J Hazard Mater* 173:19–32 | https://pubmed.ncbi.nlm.nih.gov/19733970/ | eutils | SPECULATIVE (for effect) | Definition only |
-| <a id="ec-05"></a>EC-05 | de Ruijter A, Guldenmund F 2016, "The bowtie method: A review", *Safety Science* 88:211–218 | https://research.tudelft.nl/en/publications/the-bowtie-method-a-review/ | 200 | PARTIAL | Abstract page |
-| <a id="ec-06"></a>EC-06 | Stamatelatos M et al. 2002, *Fault Tree Handbook with Aerospace Applications* v1.1, NASA Office of Safety and Mission Assurance | https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Fault%20Tree%20Handbook_NASA.pdf | 200 | PARTIAL | Method; common cause |
-| <a id="ec-07"></a>EC-07 | Klein G 2007, "Performing a project premortem", *Harvard Business Review* 85(9):18–19 (reports Mitchell, Russo & Pennington 1989) | https://comprobo25.github.io/assignments/performing_a_project_premortem.pdf (mirror; HBR page https://hbr.org/2007/09/performing-a-project-premortem = 200, paywalled) | 200 | PARTIAL | **Mirror host** (course copy); 30% figure is secondary |
-| <a id="ec-08"></a>EC-08 | Perrow C 1999, *Normal Accidents: Living with High-Risk Technologies* (updated ed.), Princeton UP — publisher description | https://press.princeton.edu/books/paperback/9780691004129/normal-accidents | WebFetch 200 (box 403) | PARTIAL | Publisher summary quotes only |
-| <a id="ec-09"></a>EC-09 | Veazie S, Peterson K, Bourne D 2019, *Evidence Brief: Implementation of High Reliability Organization Principles*, VA ESP | https://www.hsrd.research.va.gov/publications/esp/high-reliability-org.pdf | 200 | PARTIAL | "overall strength of evidence is low" |
-| <a id="ec-10"></a>EC-10 | US House Committee on Science 2003, hearing CHRG-108hhrg90160 (Columbia / SUBSAFE; testimony of RAdm Paul E. Sullivan, USN) | https://www.govinfo.gov/content/pkg/CHRG-108hhrg90160/html/CHRG-108hhrg90160.htm | 200 | PARTIAL–STRONG | Thresher findings; SUBSAFE record |
-| <a id="ec-11"></a>EC-11 | Cullen, The Hon Lord 1990, *The Public Inquiry into the Piper Alpha Disaster*, Vol 1, HMSO (Cm 1310) | https://www.tomminogue.com/tom/wp-content/uploads/2018/10/piper-alpha-public-inquiry-volume1.pdf (OCR mirror); official https://www.hse.gov.uk/offshore/assets/docs/piper-alpha-public-inquiry-volume1.pdf (200, image-only) | 200 | STRONG | **Mirror OCR**; typos marked [sic] |
-| <a id="ec-12"></a>EC-12 | NASA 1970, *Report of Apollo 13 Review Board* (Cortright Board) | https://ntrs.nasa.gov/api/citations/19700076776/downloads/19700076776.pdf | 200 | STRONG | **Alias → [EA-51](#ea-51)** (P0-32 merge 2026-10-09: same source; canonical row carries the count; this row kept so existing links resolve; not counted separately). |
-| <a id="ec-13"></a>EC-13 | NASA History Office 2020, "50 Years Ago: Apollo 13 Review Board Report" | https://www.nasa.gov/history/50-years-ago-apollo-13-review-board-report/ | 200 | PARTIAL (agency history) | Fix: third tank in a different bay |
-| <a id="ec-14"></a>EC-14 | NASA 1967, *Report of Apollo 204 Review Board* (findings, determinations, recommendations; web edition) | https://www.nasa.gov/missions/apollo/apollo-1/report-of-the-apollo-204-review-board/ | 200 | STRONG | **Alias → [EA-01](#ea-01)** (P0-32 merge 2026-10-09: same source; canonical row carries the count; this row kept so existing links resolve; not counted separately). |
-| <a id="ec-15"></a>EC-15 | US Chemical Safety Board 2007, *Investigation Report: Refinery Explosion and Fire, BP Texas City*, Report 2005-04-I-TX | https://www.csb.gov/assets/1/20/csbfinalreportbp.pdf | 200 | STRONG | |
-| <a id="ec-16"></a>EC-16 | National Commission on the BP Deepwater Horizon Oil Spill and Offshore Drilling 2011, *Deep Water: Report to the President* | https://www.govinfo.gov/content/pkg/GPO-OILCOMMISSION/pdf/GPO-OILCOMMISSION.pdf | 200 | STRONG | |
-| <a id="ec-17"></a>EC-17 | NASA History Office 2022, "25 Years Ago: Fire Aboard Space Station Mir" | https://www.nasa.gov/history/25-years-ago-fire-aboard-space-station-mir/ | 200 | PARTIAL | |
-| <a id="ec-18"></a>EC-18 | Morgan C 2001, *Shuttle-Mir: The United States and Russia Share History's Highest Stage*, NASA SP-2001-4225, "NASA-4" chapter | https://www.nasa.gov/history/SP-4225/nasa4/nasa4.htm | 200 | PARTIAL | Linenger accounts |
-| <a id="ec-19"></a>EC-19 | Morgan C 2001, NASA SP-2001-4225, "NASA-5" chapter | https://www.nasa.gov/history/SP-4225/nasa5/nasa5.htm | 200 | PARTIAL | Foale; collision |
-| <a id="ec-20"></a>EC-20 | Skinner K, Emery M 2002, "Fire In Space- What Do You Do?", NASA (NTRS 20030068062) | https://ntrs.nasa.gov/api/citations/20030068062/downloads/20030068062.pdf | 200 | PARTIAL | |
-| <a id="ec-21"></a>EC-21 | NASA History Office 2021, "50 Years Ago: Remembering the Crew of Soyuz 11" | https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/ | 200 | PARTIAL–STRONG | Soviet primary report not reached |
-| <a id="ec-22"></a>EC-22 | NASA OCHMO 2023, *Decompression Mishaps*, Technical Brief OCHMO-TB-038 | https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-038-decompression-mishaps.pdf | 200 | STRONG | |
-| <a id="ec-23"></a>EC-23 | Hutt JT 2012, "NASA Training Techniques for Safety Critical Operations" (NTRS 20120002562) | https://ntrs.nasa.gov/api/citations/20120002562/downloads/20120002562.pdf | 200 | PARTIAL | ISS common response strategy |
-| <a id="ec-24"></a>EC-24 | Tobias B, McMillan C 2023, "Evolution of Hardware and Philosophy of Emergency Response Actions on the International Space Station and Future Spacecrafts", SpaceOps-2023 ID #187 | https://publications.spaceops.org/2023/download_by_id.php?id=0187 | 200 | PARTIAL | **Alias → [EA-06](#ea-06)** (P0-32 merge 2026-10-09: same source; canonical row carries the count; this row kept so existing links resolve; not counted separately). TRes; hatch rule |
-| <a id="ec-25"></a>EC-25 | Health and Safety Executive 2000, *Better alarm handling*, Chemicals Sheet No 6 (CHIS6) | https://www.hse.gov.uk/PUBNS/chis6.pdf | 200 | STRONG (Milford Haven data) | EEMUA figure = precedent |
-| <a id="ec-26"></a>EC-26 | Sendelbach S, Funk M 2013, "Alarm fatigue: a patient safety concern", *AACN Adv Crit Care* 24(4):378–386 | https://pubmed.ncbi.nlm.nih.gov/24153215/ | eutils | PARTIAL | |
-| <a id="ec-27"></a>EC-27 | Cvach M 2012, "Monitor alarm fatigue: an integrative review", *Biomed Instrum Technol* 46(4):268–277 | https://pubmed.ncbi.nlm.nih.gov/22839984/ | eutils | PARTIAL | |
-| <a id="ec-28"></a>EC-28 | Drew BJ et al. 2014, "Insights into the problem of alarm fatigue with physiologic monitor devices…", *PLoS One* 9(10):e110274 | https://pubmed.ncbi.nlm.nih.gov/25338067/ | eutils | STRONG (large observational) | |
-| <a id="ec-29"></a>EC-29 | Burian BK, Barshi I, Dismukes K 2005, *The Challenge of Aviation Emergency and Abnormal Situations*, NASA/TM-2005-213462 | https://ntrs.nasa.gov/api/citations/20060023295/downloads/20060023295.pdf | 200 | PARTIAL | |
-| <a id="ec-30"></a>EC-30 | FAA, Lessons Learned: US Airways Flight 1549, N106US (summarising NTSB AAR-10/03) | https://www.faa.gov/lessonslearned/transportairplane/accidents/N160US | 200 | STRONG | NTSB PDF mirror timed out |
-| <a id="ec-31"></a>EC-31 | Arnsten AFT 2009, "Stress signalling pathways that impair prefrontal cortex structure and function", *Nat Rev Neurosci* 10(6):410–422 | https://pubmed.ncbi.nlm.nih.gov/19455173/ | eutils | STRONG | |
-| <a id="ec-32"></a>EC-32 | Saunders T, Driskell JE, Johnston JH, Salas E 1996, "The effect of stress inoculation training on anxiety and performance", *J Occup Health Psychol* 1(2):170–186 | https://pubmed.ncbi.nlm.nih.gov/9547044/ | eutils | STRONG (meta-analysis) | |
-| <a id="ec-33"></a>EC-33 | Leach J 2004, "Why people 'freeze' in an emergency…", *Aviat Space Environ Med* 75(6):539–542 | https://pubmed.ncbi.nlm.nih.gov/15198281/ | eutils | PARTIAL | |
-| <a id="ec-34"></a>EC-34 | Salas E, Wilson KA, Burke CS, Wightman DC 2006, "Does crew resource management training work? An update…", *Hum Factors* 48(2):392–412 | https://pubmed.ncbi.nlm.nih.gov/16884057/ | eutils | PARTIAL | |
-| <a id="ec-35"></a>EC-35 | Predmore SC 1991, "Microcoding of communications in accident investigation - Crew coordination in United 811 and United 232", International Symposium on Aviation Psychology, Columbus OH (NTRS 19920062326) | https://ntrs.nasa.gov/citations/19920062326 | 200 | PARTIAL | Record page/abstract |
-| <a id="ec-36"></a>EC-36 | Klein G, Calderwood R, Clinton-Cirocco A 2010, "Rapid Decision Making on the Fire Ground: The Original Study Plus a Postscript", *J Cogn Eng Decis Mak* 4(3):186–209 | https://www.thevespiary.org/rhodium/Rhodium/Vespiary/talk/files/6309-Journal-of-Cognitive-Engineering-and-Decision-Making-2010-Klein-186-2092a74.pdf | 200 | PARTIAL | **Mirror host** |
-| <a id="ec-37"></a>EC-37 | UL FSRI, "The Close Before You Doze Series: Before & After" (program update, test data table) | https://fsri.org/program-update/close-you-doze-series-after | 200 | STRONG | **Alias → [EA-12](#ea-12)** (P0-32 merge 2026-10-09: same source; canonical row carries the count; this row kept so existing links resolve; not counted separately). |
-| <a id="ec-38"></a>EC-38 | UL FSRI, "Close Before You Doze" programme page | https://fsri.org/programs/close-before-you-doze | 200 | STRONG | **Alias → [EA-12](#ea-12)** (P0-32 merge 2026-10-09: same source; canonical row carries the count; this row kept so existing links resolve; not counted separately). |
-| <a id="ec-39"></a>EC-39 | Quarantelli EL 2001, "The sociology of panic", DRC Preliminary Paper #283, University of Delaware | https://udspace.udel.edu/server/api/core/bitstreams/1964609b-02c3-42ff-80a7-73b277789505/content | 200 | STRONG (review of field studies) | |
-| <a id="ec-40"></a>EC-40 | Drury J, Cocking C, Reicher S 2009, "Everyone for themselves? A comparative study of crowd solidarity among emergency survivors", *Br J Soc Psychol* 48(3):487–506 | https://pubmed.ncbi.nlm.nih.gov/18789185/ | eutils | PARTIAL | |
-| <a id="ec-41"></a>EC-41 | NIST 2005, NCSTAR 1-7, *Occupant Behavior, Egress, and Emergency Communications* (WTC investigation) | https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-7.pdf | 200 | STRONG | |
-| <a id="ec-42"></a>EC-42 | Keeney M, Kowalski E, Cappelli D, Moore A, Shimeall T, Rogers S 2005, *Insider Threat Study: Computer System Sabotage in Critical Infrastructure Sectors*, US Secret Service & CERT/SEI | https://nsarchive.gwu.edu/media/22499/ocr | 200 | PARTIAL | **OCR copy** (DTIC copy 200 HTML stub) |
-| <a id="ec-43"></a>EC-43 | BEA 2016, *Final Report: Accident … Germanwings flight GWI18G, A320 D-AIPX, 24 March 2015* | https://bea.aero/uploads/tx_elydbrapports/BEA2015-0125.en-LR.pdf | 200 | STRONG | |
-| <a id="ec-44"></a>EC-44 | Mohandie K, Meloy JR 2010, "Hostage and barricade incidents within an officer-involved shooting sample…", *J Police Crisis Negot* 10:101–115 | https://drreidmeloy.com/wp-content/uploads/2015/12/2010_HostageAndBarri.pdf | 200 | PARTIAL | **Author host**; HOBAS figures secondary |
-| <a id="ec-45"></a>EC-45 | Noesner G 2024, "Fifty Years of FBI Crisis (Hostage) Negotiation", *FBI Law Enforcement Bulletin* | https://leb.fbi.gov/articles/featured-articles/fifty-years-of-fbi-crisis-hostage-negotiation | 200 | PARTIAL (self-report) | |
-| <a id="ec-46"></a>EC-46 | Wang D, Waldman DA, Zhang Z 2014, "A meta-analysis of shared leadership and team effectiveness", *J Appl Psychol* 99(2):181–198 | https://pubmed.ncbi.nlm.nih.gov/24188392/ | eutils | STRONG (meta-analysis) | |
-| <a id="ec-47"></a>EC-47 | de Wit FRC, Greer LL, Jehn KA 2012, "The paradox of intragroup conflict: a meta-analysis", *J Appl Psychol* 97(2):360–390 | https://pubmed.ncbi.nlm.nih.gov/21842974/ | eutils | STRONG | |
-| <a id="ec-48"></a>EC-48 | De Dreu CKW, Weingart LR 2003, "Task versus relationship conflict, team performance, and team member satisfaction: a meta-analysis", *J Appl Psychol* 88(4):741–749 | https://pubmed.ncbi.nlm.nih.gov/12940412/ | eutils | STRONG | |
-| <a id="ec-49"></a>EC-49 | NASA History Office, "The Real Story of the Skylab 4 'Strike' in Space" | https://www.nasa.gov/history/the-real-story-of-the-skylab-4-strike-in-space/ | 200 | PARTIAL | |
-| <a id="ec-50"></a>EC-50 | Larsen EP, Rao AH, Sasangohar F 2020, "Understanding the scope of downtime threats…", *Health Informatics J* 26(4):2660–2672 | https://pubmed.ncbi.nlm.nih.gov/32403967/ | eutils | PARTIAL | |
-| <a id="ec-51"></a>EC-51 | Larsen E, Hoffman D, Rivera C, Kleiner BM, Wernz C, Ratwani RM 2019, "Continuing patient care during electronic health record downtime", *Appl Clin Inform* 10(3):495–504 | https://pubmed.ncbi.nlm.nih.gov/31291677/ | eutils | PARTIAL | |
-| <a id="ec-52"></a>EC-52 | NNSA, "FAQ on Fogbank" (reproduced by Center for Arms Control and Non-Proliferation; quotes GAO-09-385) | https://armscontrolcenter.org/nnsa-faq-on-fogbank/ | 200 | PARTIAL | GAO original 403 |
-| <a id="ec-53"></a>EC-53 | Fox JH, Burkle FM Jr, Bass J et al. 2012, "The effectiveness of psychological first aid as a disaster intervention tool…", *Disaster Med Public Health Prep* 6(3):247–252 | https://pubmed.ncbi.nlm.nih.gov/23077267/ | eutils | PARTIAL | |
-| <a id="ec-54"></a>EC-54 | Hermosilla S et al. 2023, "We need to build the evidence: A systematic review of psychological first aid on mental health and well-being", *J Trauma Stress* 36(1):5–16 | https://pubmed.ncbi.nlm.nih.gov/36300605/ | eutils | PARTIAL | |
-| <a id="ec-55"></a>EC-55 | Hobfoll SE et al. 2007, "Five essential elements of immediate and mid-term mass trauma intervention: empirical evidence", *Psychiatry* 70(4):283–315 | https://pubmed.ncbi.nlm.nih.gov/18181708/ | eutils | PARTIAL (consensus) | |
-| <a id="ec-56"></a>EC-56 | FAA 2015/2016, Advisory Circular AC 61-107B CHG 1, *Aircraft Operations at Altitudes Above 25,000 Feet MSL…* (Fig. 2-3, time of useful consciousness) | https://www.faasafety.gov/files/events/GL/GL25/2023/GL25124042/AC_61-107B_CHG_1_FAA.pdf | 200 | STRONG (data) | Rules = precedent |
-| <a id="ec-57"></a>EC-57 | FAA, "Hypoxia" (airman education topic page) | https://www.faa.gov/pilots/training/airman_education/topics_of_interest/hypoxia | 200 | PARTIAL | Cached; supports EC-56 (rapid-decompression TUC cut by 1/3–1/2); not quoted in Parts 1–2 |
-| <a id="ec-58"></a>EC-58 | Ramiro JI, Kumar A 2015, "Updates on management of anoxic brain injury after cardiac arrest", *Mo Med* 112(2):136–141 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6170057/ | 200 | STRONG (physiology) | |
-| <a id="ec-59"></a>EC-59 | Popkin BM, D'Anci KE, Rosenberg IH 2010, "Water, hydration and health", *Nutr Rev* 68(8):439–458 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2908954/ | 200 | PARTIAL | |
-| <a id="ec-60"></a>EC-60 | CAIN Archive (Ulster University), "The Hunger Strike of 1981 — List of Dead and Other Hunger Strikers" | https://cain.ulster.ac.uk/events/hstrike/dead.htm | 200 | PARTIAL | 46–73 days |
-| <a id="ec-61"></a>EC-61 | Kerndt PR, Naughton JL, Driscoll CE, Loxterkamp DA 1982, "Fasting: the history, pathophysiology and complications", *West J Med* 137(5):379–399 | https://pubmed.ncbi.nlm.nih.gov/6758355/ | eutils | PARTIAL | |
-| <a id="ec-62"></a>EC-62 | NATA 2015, press release "NATA Publishes New Exertional Heat Illnesses Position Statement" | https://www.nata.org/press-release/092115/nata-publishes-new-exertional-heat-illnesses-position-statement | 200 | PARTIAL | Full statement (Casa et al. 2015 *J Athl Train*) not fetched |
-| <a id="ec-63"></a>EC-63 | NIOSH, *Pocket Guide to Chemical Hazards*: Carbon dioxide | https://www.cdc.gov/niosh/npg/npgd0103.html | WebFetch 200 | STRONG (data) | Limits = precedent |
-| <a id="ec-64"></a>EC-64 | BBC News 2012, "Two die in fire at Brazil's Antarctic research station" (26 Feb 2012) | https://www.bbc.com/news/world-latin-america-17168526 | 200 | PARTIAL (news) | |
-| <a id="ec-65"></a>EC-65 | Kauvar DS, Dubick MA, Walters TJ, Kragh JF Jr 2018, "Systematic review of prehospital tourniquet use in civilian limb trauma", *J Trauma Acute Care Surg* 84(5):819–825 | https://pubmed.ncbi.nlm.nih.gov/29432381/ | eutils | PARTIAL | |
-
-### BE. Envelope regimes — heat, exits, outside work, particles (EV; 2026-10-29)
-
-*Source file:* [`envelope-regimes-2026-10-29.md`](../06-project-log/research-log/envelope-regimes-2026-10-29.md). Decision [P0-33](../04-decisions/register.md#p0-33). Regime branches inside existing chapters (Lock L2). No habitat-class chapter.
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="ev-01"></a>EV-01 | NASA 2021, "Space Station Stable After Earlier Unplanned MLM Thruster Firing" (station blog, 29 July 2021) | https://www.nasa.gov/blogs/spacestation/2021/07/29/space-station-stable-after-earlier-unplanned-mlm-thruster-firing/ | 200 | PARTIAL (one event) | Attitude lost and restored from the ground; crew not in danger. No power or thermal loss on this page |
-| <a id="ev-02"></a>EV-02 | NASA 2015, "ISS Daily Summary Report – 01/14/15" | https://www.nasa.gov/blogs/stationreport/2015/01/14/iss-daily-summary-report-01-14-15/ | 200 | PARTIAL (false alarm) | Isolate, masks, test, then re-enter. No ammonia detected. Not a toxicity measurement |
-| <a id="ev-03"></a>EV-03 | NIST, "The Station Nightclub Fire 2003" (disaster-failure study page) | https://www.nist.gov/disaster-failure-studies/station-nightclub-fire-2003 | 200 | STRONG (casualty finding) | 95 of 100 deaths on the egress path; crush before 90 s. Model-code recommendations = precedent |
-| <a id="ev-04"></a>EV-04 | NASA 2022, "NASA Provides Update on International Space Station Operations" (15 December 2022) | https://www.nasa.gov/blogs/spacestation/2022/12/15/nasa-provides-update-on-international-space-station-operations/ | 200 | PARTIAL (one event) | Soyuz MS-22 external radiator loop; crew did not exit; temperatures within limits |
-| <a id="ev-05"></a>EV-05 | Yan L, Yantek D 2018, "Portable refuge alternatives temperature and humidity tests", *Min Eng* 70(10):43–49, DOI 10.19150/me.8546, PMID 30686842 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6345178/ | 200 | STRONG (in-mine tests) | Quotes from the opened article text. Live PMC recaptcha on a later fetch; 35 °C / 96 h = precedent |
-| <a id="ev-06"></a>EV-06 | Glasstone S, Dolan PJ, *The Effects of Nuclear Weapons*, Chapter IX, §§9.15 and 9.29 (early fallout) | https://atomicarchive.com/resources/documents/effects/glasstone-dolan/chapter9.html | 200 | STRONG (planning physics, with the authors' limits) | Dose rate, not total dose; measurements govern. Not space radiation. No shield thickness |
-| <a id="ev-07"></a>EV-07 | NASA Hypervelocity Impact Technology, "Impact Images: Space Shuttle" | https://hvit.jsc.nasa.gov/impact-images/space-shuttle.cfm | 200 | PARTIAL (shuttle surfaces) | Radiator, window, wing edge. STS-118 1.6 mm at ~9 km/s; STS-128 doubler plus isolation valves |
-| <a id="ev-08"></a>EV-08 | Law J, Van Baalen M, Foy M, Mason SS, Mendez C, Wear ML et al. 2014, "Relationship between carbon dioxide levels and reported headaches on the international space station", *J Occup Environ Med* 56(5):477–83, DOI 10.1097/JOM.0000000000000158, PMID 24806559 | https://pubmed.ncbi.nlm.nih.gov/24806559/ | eutils | PARTIAL (flight association) | Abstract only. Erratum: *J Occup Environ Med* 2014 Sep;56(9):e82 — discussion not quoted. Does not move P0-31d |
-| <a id="ev-09"></a>EV-09 | Johnston SL, Campbell MR, Billica RD, Gilmore SM 2004, "Cardiopulmonary resuscitation in microgravity: efficacy in the swine during parabolic flight", *Aviat Space Environ Med* 75(6):546–50, PMID 15198283 | https://pubmed.ncbi.nlm.nih.gov/15198283/ | 200 | PARTIAL (animal, parabolic, n=11) | Not partial gravity. Not people |
-| <a id="ev-10"></a>EV-10 | Kumar KV, Waligora JM, Powell MR 1993, "Epidemiology of decompression sickness under simulated space extravehicular activities", *Aviat Space Environ Med* 64(11):1032–9, PMID 8280036 | https://pubmed.ncbi.nlm.nih.gov/8280036/ | 200 | STRONG (426 exposures, 164 subjects) | 17 % symptoms. No prebreathe duration taken |
-| <a id="ev-11"></a>EV-11 | Stauffer DA, Autenrieth DA, Hart JF, Capoccia S 2020, "Control of wildfire-sourced PM2.5 in an office setting using a commercially available portable air cleaner", *J Occup Environ Hyg* 17(4):109–120, DOI 10.1080/15459624.2020.1722314, PMID 32160140 | https://pubmed.ncbi.nlm.nih.gov/32160140/ | 200 | PARTIAL (one office pair) | ρ = 0.91; cleaner −73 % / −92 %. Not a sealed habitat |
-| <a id="ev-12"></a>EV-12 | Mine Safety and Health Administration 2003, *Quecreek #1 Mine Inundation Investigation Report* (nonfatal entrapment, 24 July 2002) | https://www.msha.gov/sites/default/files/Data_Reports/QuecreekInvestigationReport.pdf | 200 | STRONG (investigation; one mine) | Nine trapped 76–78 h; water ~17 ft above the section; voice via a 6.5-inch hole. PARTIAL transfer to a sealed habitat |
-| <a id="ev-13"></a>EV-13 | NIOSH 1994, *Worker Deaths in Confined Spaces*, DHHS (NIOSH) Publication No. 94-103 | https://stacks.cdc.gov/view/cdc/209650 | 200 | PARTIAL (surveillance summary) | Stacks description read: 70 incidents, 109 deaths, multiple deaths in 25, some were rescuers. PDF body not opened. No rescuer percentage used |
-
-### BF. Governance stability — term, emergency, age, sanctions, communes (GS; 2026-10-29)
-
-*Source file:* [`wave7-governance-stability-2026-10-29.md`](../06-project-log/research-log/wave7-governance-stability-2026-10-29.md). Decision [P0-34](../04-decisions/register.md#p0-34). SG-08, SG-13, and SG-14 were quoted in wave 5a and were absent from this bibliography; they are filed here so later rows can point at them. They are not new studies.
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="gs-01"></a>GS-01 | Leviatan U 1978, "Organizational Effects of Managerial Turnover in Kibbutz Production Branches", *Human Relations* 31(11):1001–1018, DOI 10.1177/001872677803101105 | https://cris.haifa.ac.il/en/publications/organizational-effects-of-managerial-turnover-in-kibbutz-producti/ | 200 (CRIS abstract). Publisher DOI 403 | PARTIAL (abstract only) | About 60 branches (33 farm, 27 industrial). Median time in office about 2–3 years. Rotation not less effective. Full text not opened |
-| <a id="gs-02"></a>GS-02 | Lührmann A, Rooney B, April 2020, "Autocratization by Decree: States of Emergency and Democratic Decline", V-Dem Working Paper SERIES 2020:85, 2nd edition | https://v-dem.net/media/publications/wp_85.pdf | 200 | PARTIAL (60 democracies, 1974–2016) | 75 percent more likely to erode under a state of emergency. Does not state a renewal count. The 2019 draft of the same paper (also HTTP 200) said 59 percent and is not a second study |
-| <a id="gs-03"></a>GS-03 | Icenogle G et al. 2019, *Law and Human Behavior* 43(1):69–85, DOI 10.1037/lhb0000315, PMID 30762417, PMC6551607 | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6551607/ | 200 (PMC abstract) | PARTIAL (cross-sectional, n=5,227, ages 10–30, 11 countries) | Cognitive capacity around age 16; psychosocial maturity beyond age 18. Full PDF not downloaded. Authors' boundary argument is not a rule |
-| <a id="gs-04"></a>GS-04 | van Klingeren F, Buskens V 2024, "Graduated sanctioning, endogenous institutions and sustainable cooperation in common-pool resources", *Rationality and Society* 36(2):183–229, DOI 10.1177/10434631231219608 | https://pure.eur.nl/en/publications/graduated-sanctioning-endogenous-institutions-and-sustainable-coo/ | 200 (Pure abstract). Publisher DOI 403 | PARTIAL (laboratory; abstract only) | Graduated sanctioning over strict sanctioning in the long term. No effect size on the opened abstract |
-| <a id="gs-05"></a>GS-05 | Gächter S, Herrmann B 2010, "The limits of self-governance when cooperators get punished: experimental evidence from urban and rural Russia", CeDEx discussion paper 2010-05 (19 April 2010; forthcoming in *European Economic Review* at that date) | https://www.nottingham.ac.uk/cedex/documents/papers/2010-05.pdf | 200 | PARTIAL (lab, n=566) | No cooperation-enhancing effect of punishment. Contributors were punished. Urban mature cooperation was lower with punishment |
-| <a id="gs-06"></a>GS-06 | Sosis R, Bressler ER 2003, "Cooperation and commune longevity: a test of the costly signaling theory of religion", *Cross-Cultural Research* 37(2):211–239 | https://www.cognitionandculture.net/wp-content/uploads/Sosis_2003_CommuneLongevity.pdf | 200 | PARTIAL (historical) | Secular communes 3 times more likely to dissolve in a given year (odds ratio .315). No rule. Not a faith test |
-| <a id="gs-07"></a>GS-07 | Kitts JA 2009, "Paradise Lost: Age-Dependent Mortality of American Communes, 1609–1965", *Social Forces* 87(3) | https://people.umass.edu/jkitts/pubs/SocialForces_2009.pdf | 200 | PARTIAL (historical demography) | Maturation, senescence, template legitimation. Running header shows 87(3). 732 cases including 118 incomplete life histories excluded from the survival analysis. No mission-drift score. End page not copied. Kitts 2000 PDF was HTTP 403 and is not used |
-| <a id="sg-08"></a>SG-08 | Mazerolle L, Bennett S, Davis J, Sargeant E, Manning M 2013, "Legitimacy in Policing: A Systematic Review", *Campbell Systematic Reviews* | quoted in [`wave5a-security-governance-2026-10-29.md`](../06-project-log/research-log/wave5a-security-governance-2026-10-29.md) (Wiley abstract) | wave 5a abstract | PARTIAL (police dialogue) | Voice, neutrality, dignity, trustworthy motives. Satisfaction OR 1.75; compliance OR 1.62; procedural justice OR 1.47. Reasons were not a separate component. Filed 2026-10-29 because the row was missing |
-| <a id="sg-13"></a>SG-13 | Strang H, Sherman LW, Mayo-Wilson E, Woods DJ, Ariel B 2013, restorative justice conferencing, *Campbell Systematic Reviews* | quoted in [`wave5a-security-governance-2026-10-29.md`](../06-project-log/research-log/wave5a-security-governance-2026-10-29.md) (Wiley abstract) | wave 5a abstract | PARTIAL | Ten experiments. Cohen's d = −.155 recidivism; victim satisfaction d = .327. Consent required. Filed 2026-10-29 because the row was missing |
-| <a id="sg-14"></a>SG-14 | Fulham L, Blais J, Rugge T, Schultheis EA 2025, restorative justice meta-analysis | quoted in [`wave5a-security-governance-2026-10-29.md`](../06-project-log/research-log/wave5a-security-governance-2026-10-29.md) (page text) | wave 5a page text | PARTIAL | Small general-recidivism reduction; not violent recidivism; higher-quality studies less likely to show a reduction. Filed 2026-10-29 because the row was missing |
-
-### BG. Sole-source cards — body acts with the procedure in the book (SS; 2026-10-30)
-
-*Source file:* [`sole-source-phase-a-2026-10-30.md`](../06-project-log/research-log/sole-source-phase-a-2026-10-30.md). Quotes live there. Cards paraphrase. AHA text is not pasted. IRIS HTML shells are not counted as reads of the PDF.
-
-| ID | Citation | URL | HTTP | Strength | Notes |
-|---|---|---|---|---|---|
-| <a id="ss-01"></a>SS-01 | 2025 AHA Guidelines for CPR and ECC, Part 7: Adult Basic Life Support (page text, 2026-10-30) | https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support | 200 (page) | PARTIAL (guideline; depth and rate associations from the ILCOR scoping review named on the page) | Hand position, depth ≥5 cm and not >6 cm, rate 100–120/min, recoil, adult choking 5 back blows then 5 abdominal thrusts. © AHA. Do not paste algorithms |
-| <a id="ss-02"></a>SS-02 | 2025 AHA adult cardiac-arrest circular algorithm, High-Quality CPR box | https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-Circular-250620.pdf | 200 (PDF text) | PARTIAL | 30:2 with no advanced airway; 1 breath every 6 s with an advanced airway; change compressor every 2 min. © AHA |
-| <a id="ss-03"></a>SS-03 | 2025 AHA/AAP Pediatric Basic Life Support, Circulation 2025;152(suppl 2):S424–S447, DOI 10.1161/CIR.0000000000001370 | https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support | 200 (page) | PARTIAL | Infant < about 1 year, excluding newborns. Child until puberty. Depth about 4 cm infant and 5 cm child (one-third of the chest). Rate 100–120. One rescuer 30:2; two rescuers 15:2. Infant choking: 5 back blows and 5 chest thrusts, no abdominal thrusts. No two-finger compressions. No blind finger sweep |
-| <a id="ss-04"></a>SS-04 | WHO Drug Information Vol. 16, No. 2, 2002, "New formula oral rehydration salts" | https://web.archive.org/web/20140714200822/http://apps.who.int/medicinedocs/en/d/Js4950e/2.4.html | 200 (Wayback) | PARTIAL (WHO summary of trials; Hahn 2001 BMJ not opened) | NaCl 2.6 g, anhydrous glucose 13.5 g, KCl 1.5 g, trisodium citrate dihydrate 2.9 g per litre. 245 mOsm/L. Unscheduled IV reduced by 33% in the studies WHO reviewed. WHO/FCH/CAH/06.1 PDF returned HTML |
-| <a id="ss-05"></a>SS-05 | Howard G, Bartram J 2003, *Domestic water quantity, service level and health*, WHO/SDE/WSH/03.02 | https://web.archive.org/web/20031213160652/http://www.who.int/water_sanitation_health/diseases/wsh0302/en/ | 200 (Wayback of the WHO page) | PARTIAL (requirements review) | 7.5 L/person/day drinking and food under most conditions. Basic access about 20 L. Intermediate about 50 L. IRIS PDF returned HTML |
-| <a id="ss-06"></a>SS-06 | WHO 2014, *Guideline: Delayed umbilical cord clamping for improved maternal and infant health and nutrition outcomes*, ISBN 978-92-4-150820-9 | https://web.archive.org/web/20160315120000/http://apps.who.int/iris/bitstream/10665/148793/1/9789241508209_eng.pdf | 200 (Wayback PDF, text extracted) | PARTIAL until McDonald and Rabe Cochrane texts are quoted | Do not clamp before 1 min if the baby does not need ventilation. About 1–3 min. If not breathing after drying, rub the back 2–3 times, then clamp and start ventilation. Ventilation rate is not in this PDF. Current IRIS returned HTML |
-| <a id="ss-07"></a>SS-07 | Hahn S, Kim Y, Garner P 2001, "Reduced osmolarity oral rehydration solution for treating dehydration due to diarrhoea in children: systematic review", *BMJ* 323:81–85 | https://www.bmj.com/content/323/7304/81 | 200 (deep-research open, 2026-10-30) | STRONG (meta-analysis of trials) | Nine trials: unscheduled IV infusions OR 0.61 (95% CI 0.47 to 0.81). Not the same figure as WHO's 33% summary |
-| <a id="ss-08"></a>SS-08 | WHO 2018, *WHO recommendations: intrapartum care for a positive childbirth experience*, ISBN 978-92-4-155021-5. Licence CC BY-NC-SA 3.0 IGO | https://iris.who.int/bitstreams/ba043cf7-cba4-484d-bf7e-ec79c4102d54/download ; NCBI excerpts checked the same day | 200 (deep-research open of excerpts and bitstream, 2026-10-30) | PARTIAL (strong recommendations; uterotonic evidence moderate, early breastfeeding evidence low) | Oxytocin 10 IU IM/IV at every birth. If oxytocin is absent: other injectable uterotonic or oral misoprostol 600 μg. Avoid ergometrine if blood pressure is high or unknown. Delayed cord clamping not earlier than 1 min. Breastfeed as soon as the baby is stable and the mother is ready. Paraphrase only. Full PDF effect sizes were not in the excerpts |
-
-<!-- src: phase3-research-appendix-starter.md L1118 | applies: Crisis 12 | skip: 1 -->
+<a id="at-phase-6b--outcome-sources-for-the-new-chapters-nx-2026-10-09"></a>
+<a id="nx-01"></a>
+<a id="nx-02"></a>
+<a id="nx-03"></a>
+<a id="nx-04"></a>
+<a id="nx-05"></a>
+<a id="nx-06"></a>
+<a id="nx-07"></a>
+<a id="nx-08"></a>
+<a id="nx-09"></a>
+<a id="nx-10"></a>
+<a id="nx-11"></a>
+<a id="nx-12"></a>
+<a id="nx-13"></a>
+<a id="nx-14"></a>
+<a id="nx-15"></a>
+<a id="nx-16"></a>
+<a id="nx-17"></a>
+<a id="nx-18"></a>
+<a id="nx-19"></a>
+<a id="nx-20"></a>
+<a id="nx-21"></a>
+<a id="nx-22"></a>
+<a id="nx-23"></a>
+<a id="nx-24"></a>
+<a id="nx-25"></a>
+<a id="au-cleanup-pass--origin-disclosure-timing-ds-2026-10-09"></a>
+<a id="ds-01"></a>
+<a id="ds-02"></a>
+<a id="ds-03"></a>
+<a id="ds-04"></a>
+<a id="av-daily-life-coverage-gap-analysis-dl-2026-10-09"></a>
+<a id="dl-01"></a>
+<a id="dl-02"></a>
+<a id="dl-03"></a>
+<a id="dl-04"></a>
+<a id="dl-05"></a>
+<a id="dl-06"></a>
+<a id="dl-07"></a>
+<a id="dl-08"></a>
+<a id="dl-09"></a>
+<a id="dl-10"></a>
+<a id="dl-11"></a>
+<a id="dl-12"></a>
+<a id="dl-13"></a>
+<a id="aw-daily-living-sections--outcome-sources-dl-14dl-83-2026-10-09"></a>
+<a id="dl-14"></a>
+<a id="dl-15"></a>
+<a id="dl-16"></a>
+<a id="dl-17"></a>
+<a id="dl-18"></a>
+<a id="dl-19"></a>
+<a id="dl-20"></a>
+<a id="dl-21"></a>
+<a id="dl-22"></a>
+<a id="dl-23"></a>
+<a id="dl-24"></a>
+<a id="dl-25"></a>
+<a id="dl-26"></a>
+<a id="dl-27"></a>
+<a id="dl-28"></a>
+<a id="dl-29"></a>
+<a id="dl-30"></a>
+<a id="dl-31"></a>
+<a id="dl-32"></a>
+<a id="dl-33"></a>
+<a id="dl-34"></a>
+<a id="dl-35"></a>
+<a id="dl-36"></a>
+<a id="dl-37"></a>
+<a id="dl-38"></a>
+<a id="dl-39"></a>
+<a id="dl-40"></a>
+<a id="dl-41"></a>
+<a id="dl-42"></a>
+<a id="dl-43"></a>
+<a id="dl-44"></a>
+<a id="dl-45"></a>
+<a id="dl-46"></a>
+<a id="dl-47"></a>
+<a id="dl-48"></a>
+<a id="dl-49"></a>
+<a id="dl-50"></a>
+<a id="dl-51"></a>
+<a id="dl-52"></a>
+<a id="dl-53"></a>
+<a id="dl-54"></a>
+<a id="dl-55"></a>
+<a id="dl-56"></a>
+<a id="dl-57"></a>
+<a id="dl-58"></a>
+<a id="dl-59"></a>
+<a id="dl-60"></a>
+<a id="dl-61"></a>
+<a id="dl-62"></a>
+<a id="dl-63"></a>
+<a id="dl-64"></a>
+<a id="dl-65"></a>
+<a id="dl-66"></a>
+<a id="dl-67"></a>
+<a id="dl-68"></a>
+<a id="dl-69"></a>
+<a id="dl-70"></a>
+<a id="dl-71"></a>
+<a id="dl-72"></a>
+<a id="dl-73"></a>
+<a id="dl-74"></a>
+<a id="dl-75"></a>
+<a id="dl-76"></a>
+<a id="dl-77"></a>
+<a id="dl-78"></a>
+<a id="dl-79"></a>
+<a id="dl-80"></a>
+<a id="dl-81"></a>
+<a id="dl-82"></a>
+<a id="dl-83"></a>
+<a id="ax-life-support--power-lp-2026-10-09"></a>
+<a id="lp-01"></a>
+<a id="lp-02"></a>
+<a id="lp-03"></a>
+<a id="lp-04"></a>
+<a id="lp-05"></a>
+<a id="lp-06"></a>
+<a id="lp-07"></a>
+<a id="lp-08"></a>
+<a id="lp-09"></a>
+<a id="lp-10"></a>
+<a id="lp-11"></a>
+<a id="lp-12"></a>
+<a id="lp-13"></a>
+<a id="lp-14"></a>
+<a id="lp-15"></a>
+<a id="lp-16"></a>
+<a id="lp-17"></a>
+<a id="lp-18"></a>
+<a id="lp-19"></a>
+<a id="lp-20"></a>
+<a id="lp-21"></a>
+<a id="lp-22"></a>
+<a id="lp-23"></a>
+<a id="lp-24"></a>
+<a id="lp-25"></a>
+<a id="lp-26"></a>
+<a id="lp-27"></a>
+<a id="lp-28"></a>
+<a id="lp-29"></a>
+<a id="lp-30"></a>
+<a id="lp-31"></a>
+<a id="lp-32"></a>
+<a id="lp-33"></a>
+<a id="lp-34"></a>
+<a id="lp-35"></a>
+<a id="lp-36"></a>
+<a id="lp-37"></a>
+<a id="lp-38"></a>
+<a id="lp-39"></a>
+<a id="lp-40"></a>
+<a id="lp-41"></a>
+<a id="lp-42"></a>
+<a id="lp-43"></a>
+<a id="lp-44"></a>
+<a id="lp-45"></a>
+<a id="lp-46"></a>
+<a id="lp-47"></a>
+<a id="lp-48"></a>
+<a id="lp-49"></a>
+<a id="lp-50"></a>
+<a id="lp-51"></a>
+<a id="lp-52"></a>
+<a id="lp-53"></a>
+<a id="lp-54"></a>
+<a id="ay-life-support--water-air-and-body-waste-lw-la-lx-2026-10-09"></a>
+<a id="lw-01"></a>
+<a id="lw-02"></a>
+<a id="lw-03"></a>
+<a id="lw-04"></a>
+<a id="lw-05"></a>
+<a id="lw-06"></a>
+<a id="lw-07"></a>
+<a id="lw-08"></a>
+<a id="lw-09"></a>
+<a id="lw-10"></a>
+<a id="lw-11"></a>
+<a id="lw-12"></a>
+<a id="lw-13"></a>
+<a id="lw-14"></a>
+<a id="lw-15"></a>
+<a id="lw-16"></a>
+<a id="lw-17"></a>
+<a id="lw-18"></a>
+<a id="lw-19"></a>
+<a id="lw-20"></a>
+<a id="lw-21"></a>
+<a id="lw-22"></a>
+<a id="lw-23"></a>
+<a id="lw-24"></a>
+<a id="lw-25"></a>
+<a id="la-01"></a>
+<a id="la-02"></a>
+<a id="la-03"></a>
+<a id="la-04"></a>
+<a id="la-05"></a>
+<a id="la-06"></a>
+<a id="la-07"></a>
+<a id="la-08"></a>
+<a id="la-09"></a>
+<a id="la-10"></a>
+<a id="la-11"></a>
+<a id="la-12"></a>
+<a id="la-13"></a>
+<a id="la-14"></a>
+<a id="la-15"></a>
+<a id="la-16"></a>
+<a id="la-17"></a>
+<a id="la-18"></a>
+<a id="la-19"></a>
+<a id="la-20"></a>
+<a id="la-21"></a>
+<a id="la-22"></a>
+<a id="la-23"></a>
+<a id="la-24"></a>
+<a id="la-25"></a>
+<a id="la-26"></a>
+<a id="la-27"></a>
+<a id="la-28"></a>
+<a id="lx-01"></a>
+<a id="lx-02"></a>
+<a id="lx-03"></a>
+<a id="lx-04"></a>
+<a id="lx-05"></a>
+<a id="lx-06"></a>
+<a id="lx-07"></a>
+<a id="lx-08"></a>
+<a id="lx-09"></a>
+<a id="lx-10"></a>
+<a id="lx-11"></a>
+<a id="lx-12"></a>
+<a id="lx-13"></a>
+<a id="lx-14"></a>
+<a id="lx-15"></a>
+<a id="lx-16"></a>
+<a id="lx-17"></a>
+<a id="lx-18"></a>
+<a id="lx-19"></a>
+<a id="az-life-support--food-production-lf-2026-10-09"></a>
+<a id="lf-01"></a>
+<a id="lf-02"></a>
+<a id="lf-03"></a>
+<a id="lf-04"></a>
+<a id="lf-05"></a>
+<a id="lf-06"></a>
+<a id="lf-07"></a>
+<a id="lf-08"></a>
+<a id="lf-09"></a>
+<a id="lf-10"></a>
+<a id="lf-11"></a>
+<a id="lf-12"></a>
+<a id="lf-13"></a>
+<a id="lf-14"></a>
+<a id="lf-15"></a>
+<a id="lf-16"></a>
+<a id="lf-17"></a>
+<a id="lf-18"></a>
+<a id="lf-19"></a>
+<a id="lf-20"></a>
+<a id="lf-21"></a>
+<a id="lf-22"></a>
+<a id="lf-23"></a>
+<a id="lf-24"></a>
+<a id="lf-25"></a>
+<a id="lf-26"></a>
+<a id="lf-27"></a>
+<a id="lf-28"></a>
+<a id="lf-29"></a>
+<a id="lf-30"></a>
+<a id="lf-31"></a>
+<a id="lf-32"></a>
+<a id="lf-33"></a>
+<a id="lf-34"></a>
+<a id="lf-35"></a>
+<a id="lf-36"></a>
+<a id="lf-37"></a>
+<a id="lf-38"></a>
+<a id="lf-39"></a>
+<a id="ba-life-support--basic-medicine-production-lm-2026-10-09"></a>
+<a id="lm-01"></a>
+<a id="lm-02"></a>
+<a id="lm-03"></a>
+<a id="lm-04"></a>
+<a id="lm-05"></a>
+<a id="lm-06"></a>
+<a id="lm-07"></a>
+<a id="lm-08"></a>
+<a id="lm-09"></a>
+<a id="lm-10"></a>
+<a id="lm-10a"></a>
+<a id="lm-10b"></a>
+<a id="lm-11"></a>
+<a id="lm-12"></a>
+<a id="lm-13"></a>
+<a id="lm-14"></a>
+<a id="lm-15"></a>
+<a id="lm-16"></a>
+<a id="lm-18"></a>
+<a id="lm-19"></a>
+<a id="lm-20"></a>
+<a id="lm-21"></a>
+<a id="lm-22"></a>
+<a id="lm-23"></a>
+<a id="lm-24"></a>
+<a id="lm-25"></a>
+<a id="lm-26"></a>
+<a id="lm-27"></a>
+<a id="lm-28"></a>
+<a id="lm-29"></a>
+<a id="lm-30"></a>
+<a id="lm-31"></a>
+<a id="lm-32"></a>
+<a id="lm-33"></a>
+<a id="bb-emergencies--physical-breach-fire-toxic-atmosphere-water--thermal--power-ea-2026-10-09"></a>
+<a id="ea-01"></a>
+<a id="ea-02"></a>
+<a id="ea-03"></a>
+<a id="ea-04"></a>
+<a id="ea-05"></a>
+<a id="ea-06"></a>
+<a id="ea-07"></a>
+<a id="ea-08"></a>
+<a id="ea-09"></a>
+<a id="ea-10"></a>
+<a id="ea-11"></a>
+<a id="ea-12"></a>
+<a id="ea-13"></a>
+<a id="ea-14"></a>
+<a id="ea-15"></a>
+<a id="ea-16"></a>
+<a id="ea-17"></a>
+<a id="ea-18"></a>
+<a id="ea-19"></a>
+<a id="ea-20"></a>
+<a id="ea-21"></a>
+<a id="ea-22"></a>
+<a id="ea-23"></a>
+<a id="ea-24"></a>
+<a id="ea-25"></a>
+<a id="ea-26"></a>
+<a id="ea-27"></a>
+<a id="ea-28"></a>
+<a id="ea-29"></a>
+<a id="ea-30"></a>
+<a id="ea-31"></a>
+<a id="ea-32"></a>
+<a id="ea-33"></a>
+<a id="ea-34"></a>
+<a id="ea-35"></a>
+<a id="ea-36"></a>
+<a id="ea-37"></a>
+<a id="ea-38"></a>
+<a id="ea-39"></a>
+<a id="ea-40"></a>
+<a id="ea-41"></a>
+<a id="ea-42"></a>
+<a id="ea-43"></a>
+<a id="ea-44"></a>
+<a id="ea-45"></a>
+<a id="ea-46"></a>
+<a id="ea-47"></a>
+<a id="ea-48"></a>
+<a id="ea-49"></a>
+<a id="ea-50"></a>
+<a id="ea-51"></a>
+<a id="ea-52"></a>
+<a id="ea-53"></a>
+<a id="ea-54"></a>
+<a id="ea-55"></a>
+<a id="ea-56"></a>
+<a id="ea-57"></a>
+<a id="ea-58"></a>
+<a id="ea-59"></a>
+<a id="ea-60"></a>
+<a id="ea-61"></a>
+<a id="ea-62"></a>
+<a id="ea-63"></a>
+<a id="ea-64"></a>
+<a id="bc-emergencies--biomedical-outbreak-mass-casualty-no-doctor-medicine-poisoning-psychiatric-loss-of-medic-mould-pests-prophylactic-appendectomy-eb2-2026-10-09"></a>
+<a id="eb2-01"></a>
+<a id="eb2-02"></a>
+<a id="eb2-03"></a>
+<a id="eb2-04"></a>
+<a id="eb2-05"></a>
+<a id="eb2-06"></a>
+<a id="eb2-07"></a>
+<a id="eb2-08"></a>
+<a id="eb2-09"></a>
+<a id="eb2-10"></a>
+<a id="eb2-11"></a>
+<a id="eb2-12"></a>
+<a id="eb2-13"></a>
+<a id="eb2-14"></a>
+<a id="eb2-15"></a>
+<a id="eb2-16"></a>
+<a id="eb2-17"></a>
+<a id="eb2-18"></a>
+<a id="eb2-19"></a>
+<a id="eb2-20"></a>
+<a id="eb2-21"></a>
+<a id="eb2-22"></a>
+<a id="eb2-23"></a>
+<a id="eb2-24"></a>
+<a id="eb2-25"></a>
+<a id="eb2-26"></a>
+<a id="eb2-27"></a>
+<a id="eb2-28"></a>
+<a id="eb2-29"></a>
+<a id="eb2-30"></a>
+<a id="eb2-31"></a>
+<a id="eb2-32"></a>
+<a id="eb2-33"></a>
+<a id="eb2-34"></a>
+<a id="eb2-35"></a>
+<a id="eb2-36"></a>
+<a id="eb2-37"></a>
+<a id="eb2-38"></a>
+<a id="eb2-39"></a>
+<a id="eb2-40"></a>
+<a id="eb2-41"></a>
+<a id="eb2-42"></a>
+<a id="eb2-43"></a>
+<a id="eb2-44"></a>
+<a id="eb2-45"></a>
+<a id="eb2-46"></a>
+<a id="eb2-47"></a>
+<a id="eb2-48"></a>
+<a id="eb2-49"></a>
+<a id="eb2-50"></a>
+<a id="eb2-51"></a>
+<a id="eb2-52"></a>
+<a id="eb2-53"></a>
+<a id="eb2-54"></a>
+<a id="eb2-55"></a>
+<a id="eb2-56"></a>
+<a id="eb2-57"></a>
+<a id="eb2-58"></a>
+<a id="eb2-59"></a>
+<a id="eb2-60"></a>
+<a id="eb2-61"></a>
+<a id="eb2-62"></a>
+<a id="eb2-63"></a>
+<a id="eb2-64"></a>
+<a id="eb2-65"></a>
+<a id="eb2-66"></a>
+<a id="eb2-67"></a>
+<a id="eb2-68"></a>
+<a id="eb2-69"></a>
+<a id="eb2-70"></a>
+<a id="eb2-71"></a>
+<a id="eb2-72"></a>
+<a id="eb2-73"></a>
+<a id="eb2-74"></a>
+<a id="eb2-75"></a>
+<a id="eb2-76"></a>
+<a id="eb2-77"></a>
+<a id="eb2-78"></a>
+<a id="eb2-79"></a>
+<a id="eb2-80"></a>
+<a id="eb2-81"></a>
+<a id="eb2-82"></a>
+<a id="eb2-83"></a>
+<a id="eb2-84"></a>
+<a id="eb2-85"></a>
+<a id="eb2-86"></a>
+<a id="eb2-87"></a>
+<a id="eb2-88"></a>
+<a id="eb2-89"></a>
+<a id="eb2-90"></a>
+<a id="eb2-91"></a>
+<a id="eb2-92"></a>
+<a id="eb2-93"></a>
+<a id="eb2-94"></a>
+<a id="eb2-95"></a>
+<a id="eb2-96"></a>
+<a id="eb2-97"></a>
+<a id="eb2-98"></a>
+<a id="eb2-99"></a>
+<a id="bd-emergencies--framework-cascades-and-human--organisational-emergencies-ec-2026-10-09"></a>
+<a id="ec-01"></a>
+<a id="ec-02"></a>
+<a id="ec-03"></a>
+<a id="ec-04"></a>
+<a id="ec-05"></a>
+<a id="ec-06"></a>
+<a id="ec-07"></a>
+<a id="ec-08"></a>
+<a id="ec-09"></a>
+<a id="ec-10"></a>
+<a id="ec-11"></a>
+<a id="ec-12"></a>
+<a id="ec-13"></a>
+<a id="ec-14"></a>
+<a id="ec-15"></a>
+<a id="ec-16"></a>
+<a id="ec-17"></a>
+<a id="ec-18"></a>
+<a id="ec-19"></a>
+<a id="ec-20"></a>
+<a id="ec-21"></a>
+<a id="ec-22"></a>
+<a id="ec-23"></a>
+<a id="ec-24"></a>
+<a id="ec-25"></a>
+<a id="ec-26"></a>
+<a id="ec-27"></a>
+<a id="ec-28"></a>
+<a id="ec-29"></a>
+<a id="ec-30"></a>
+<a id="ec-31"></a>
+<a id="ec-32"></a>
+<a id="ec-33"></a>
+<a id="ec-34"></a>
+<a id="ec-35"></a>
+<a id="ec-36"></a>
+<a id="ec-37"></a>
+<a id="ec-38"></a>
+<a id="ec-39"></a>
+<a id="ec-40"></a>
+<a id="ec-41"></a>
+<a id="ec-42"></a>
+<a id="ec-43"></a>
+<a id="ec-44"></a>
+<a id="ec-45"></a>
+<a id="ec-46"></a>
+<a id="ec-47"></a>
+<a id="ec-48"></a>
+<a id="ec-49"></a>
+<a id="ec-50"></a>
+<a id="ec-51"></a>
+<a id="ec-52"></a>
+<a id="ec-53"></a>
+<a id="ec-54"></a>
+<a id="ec-55"></a>
+<a id="ec-56"></a>
+<a id="ec-57"></a>
+<a id="ec-58"></a>
+<a id="ec-59"></a>
+<a id="ec-60"></a>
+<a id="ec-61"></a>
+<a id="ec-62"></a>
+<a id="ec-63"></a>
+<a id="ec-64"></a>
+<a id="ec-65"></a>
+<a id="be-envelope-regimes--heat-exits-outside-work-particles-ev-2026-10-29"></a>
+<a id="ev-01"></a>
+<a id="ev-02"></a>
+<a id="ev-03"></a>
+<a id="ev-04"></a>
+<a id="ev-05"></a>
+<a id="ev-06"></a>
+<a id="ev-07"></a>
+<a id="ev-08"></a>
+<a id="ev-09"></a>
+<a id="ev-10"></a>
+<a id="ev-11"></a>
+<a id="ev-12"></a>
+<a id="ev-13"></a>
+<a id="bf-governance-stability--term-emergency-age-sanctions-communes-gs-2026-10-29"></a>
+<a id="gs-01"></a>
+<a id="gs-02"></a>
+<a id="gs-03"></a>
+<a id="gs-04"></a>
+<a id="gs-05"></a>
+<a id="gs-06"></a>
+<a id="gs-07"></a>
+<a id="sg-08"></a>
+<a id="sg-13"></a>
+<a id="sg-14"></a>
+<a id="bg-sole-source-cards--body-acts-with-the-procedure-in-the-book-ss-2026-10-30"></a>
+<a id="ss-01"></a>
+<a id="ss-02"></a>
+<a id="ss-03"></a>
+<a id="ss-04"></a>
+<a id="ss-05"></a>
+<a id="ss-06"></a>
+<a id="ss-07"></a>
+<a id="ss-08"></a>
 <a id="src-phase3-research-appendix-starter-l1118"></a>
-
-### Bibliography counts (Phase 3 starter)
-
+<a id="bibliography-counts-phase-3-starter"></a>
 <a id="bibliography-counts"></a>
-
-**What “verified” means.** In the **1,225** running verified-reachable figure (A–BG; **1,260** rows and **35** still not counted — those three figures are unchanged), “verified” means a locator answered (HTTP, PubMed, abstract, or similar). It does not mean the sentence a chapter MUST uses was quote-checked. This table’s “not counted” rows, and source notes marked **NOT quote-verified**, are outside that figure. Do not read 1,225 as a quote-check total.
-
-| Metric | Count |
-|---|---|
-| Phase 0 §28 seed entries carried forward | 44 |
-| Closely related primaries added (+) | 5 (CE-07, CE-08, NS-08, WH-06, IL-03) |
-| **Total bibliography rows (A–M, 2026-10-06)** | **49** |
-| HTTP **200** verified (A–M) | **46** |
-| HTTP **403** / blocked (A–M, durable ID kept) | **3** (CDC ST-02; Severinghaus DOI CE-07; AGU landing) |
-| New rows families N–S (2026-10-07) | **59** (QE 16, PP 5, PG 10, GE 9, SB 3, DI 16) |
-| N–S reachable 2xx | **55** (51 × 200 incl. multi-locator rows; 4 × PubMed 203) |
-| N–S HTTP 403 (DOI kept, not read) | **2** (QE-09, DI-12) |
-| N–S secondary-cited (not retrieved) | **2** (PG-01, PG-10) |
-| **Total bibliography rows (A–S)** | **108** |
-| New rows families T–Y (2026-10-07, batch 3) | **74** (IX 16, ML 14, RP 10, GV 9, RN 10, GF 15) |
-| T–Y reachable 2xx | **70** (64 × 200; 5 × 203 PubMed; 1 × 202 DOI) |
-| T–Y blocked / 403 (locator kept, not read) | **3** (IX-05 MDPI 403; ML-08 CCI blocked; RN-07 AAAS 403) |
-| T–Y secondary-cited (not retrieved) | **1** (GF-04) |
-| T–Y vendor/trade-hosted (flagged) | **5** (IX-01 trade-body mirror; ML-13; ML-14; RN-06; RN-10 trade-body list) |
-| **Total bibliography rows (A–Y)** | **182** |
-| **Running verified-reachable (A–Y)** | **171** (46 + 55 + 70) |
-| New rows families Z–AD (2026-10-07, batch 4) | **74** (MR 15, CP 15, RI 11, FP 18, SR 15) |
-| Z–AD reachable / read | **65** (MR 13, CP 13, RI 9, FP 16, SR 14 — incl. 4 × PubMed 203; SR-04/06/07/13 read via fetch tool where curl gave 403/202) |
-| Z–AD blocked / not read (locator kept) | **9** at b4 (MR-04, MR-09, CP-03, CP-14, RI-10, FP-06, SR-15 = 403; RI-11, FP-12 = 000) → **6** after b5 retry (MR-04 metadata only; MR-09; CP-03; FP-06; FP-12; RI-11) |
-| Z–AD reachable but content via search/catalogue only (flagged) | **4** (MR-03, MR-10, MR-11, MR-14) |
-| Z–AD vendor / secondary-hosted (flagged) | **7** (MR-12 secondary host; MR-13 vendor; MR-14 contractor; CP-15 consultancy; FP-08 community guide; FP-17 gurdwara host; SR-14 NWCG copy) |
-| Reused, not re-added | RN-09, GV-04/07/09, CE-02, PM-03, ML-02/06/10, RP-01/07/10 |
-| **Total bibliography rows (A–AD)** | **256** |
-| **Running verified-reachable (A–AD)** | **236** (46 + 55 + 70 + 65) |
-| New rows families AE–AH (2026-10-07, batch 5) | **96** (RG 36, SI 26, CO 21, FA 13) |
-| AE–AH reachable / read | **88** (RG 34, SI 26, CO 15, FA 13 — incl. 4 read via fetch tool where curl gave 403/000: RG-19, RG-31, CO-04, FA-02) |
-| AE–AH blocked / search only (locator kept, not counted) | **8** (RG-07, RG-30, CO-07, CO-08, CO-11, CO-13, CO-15, CO-21) |
-| AE–AH reachable but content via headline/metadata/search only (flagged) | **7** (RG-08, RG-13, RG-28, SI-05, CO-06, CO-12, CO-18) |
-| AE–AH secondary / vendor / reseller / news hosts (flagged) | **10** (RG-33 Aeternitas; RG-34 industry submission; RG-35 commercial blog; SI-04 everyspec; SI-07, SI-12, SI-14 reseller previews; FA-01 secondary host of official compilation; FA-08 republished; FA-11 news) |
-| Batch-4 blocked rows retried (9) | **3 now read** (CP-14 fetch; SR-15 Crossref abstract; RI-10 Wayback) → added to verified. MR-04 citation confirmed (metadata only, not counted); MR-09 corroborated via SI-25/26 (not counted); **still blocked 4** (CP-03, FP-06 = 403; FP-12, RI-11 = 000) |
-| **Total bibliography rows (A–AH)** | **352** |
-| **Running verified-reachable (A–AH)** | **327** (236 + 88 + 3 retried) |
-| New rows family AI (2026-10-07, flag resolutions) | **36** (FR genetics 21, FR governance 15) |
-| AI reachable / read | **35** (30 × 200 direct; 5 × PubMed 203 with abstract via E-utilities: FR-08, FR-09, FR-12, FR-13, FR-14) |
-| AI blocked / metadata only (locator kept, not counted, not used) | **1** (FR-35 SSRN 403) |
-| AI secondary / news / abstract-only / mirror hosts (flagged) | **7** (FR-14 full text on secondary host; FR-17, FR-21 news; FR-19 abstract only; FR-20 news page reporting a 403 paper; FR-26, FR-27 CRS mirror) |
-| **Total bibliography rows (A–AI)** | **388** |
-| **Running verified-reachable (A–AI)** | **362** (327 + 35) |
-| New rows families AJ–AL (2026-10-07, deepen + III.3 scenarios) | **68** (TD 30, CC 8, ES 30) |
-| AJ–AL reachable / read | **62** (TD 29, CC 7, ES 26 — incl. 6 × PubMed 203; TD-09, TD-10, CC-05 read via fetch tool where curl gave 401/403) |
-| AJ–AL blocked / no text (locator kept, not counted, not used for content) | **6** (TD-30 FEMA 403; CC-08 ontario.ca JS-only; ES-26 BAILII short page; ES-28 SCC Lexum 403/title only; ES-29 CanLII 403; ES-30 IASC GBV PDF returns HTML) |
-| AJ–AL secondary / news / mirror hosts (flagged) | **5** (TD-01 gwern mirror of journal PDF; TD-15 mi.train.org HSEEP copy; CC-06 CBC news; ES-12 ReliefWeb copy; ES-17 UNHCR-hosted Sphere) |
-| **Total bibliography rows (A–AL)** | **456** |
-| **Running verified-reachable (A–AL)** | **424** (362 + 62) |
-| New rows families AM–AN (2026-10-07, custody/training/margins + remains/faith pass 3) | **65** (CU 35, RF 30) |
-| AM–AN reachable / read | **48** (CU 26, RF 22 — CU-08 and CU-26 text via fetch tool) |
-| AM–AN blocked / no text / locator (kept, not counted) | **17** (CU-02, -03, -04, -13, -30, -31, -33, -34, -35; RF-07, -09, -13, -16, -18, -27, -29, -30) |
-| AM–AN secondary / news / mirror hosts (flagged) | **6** (CU-15 trust policy copy of MHA Code; CU-16 NNSA FAQ on CACNP; RF-22 Dawn; RF-25 Indian embassy; RF-26 LITT mirror of UAE law; RF-06 headline only) |
-| **Total bibliography rows (A–AN)** | **521** |
-| **Running verified-reachable (A–AN)** | **472** (424 + 48) |
-| Browser pass A/B (2026-10-07): blocked rows now read | **15** (ES-28, ES-30, TD-30, CC-08, MR-09, ST-02, RG-07, RG-30, CU-13, CU-30, CU-31, CU-35, RF-09, RF-16, RF-30) — RG-31, FA-02 confirmed (already counted) |
-| Browser pass A/B: new rows (all read) | **4** (RG-37 Opinion 79 PDF; RF-31 GVOBl 2026/73; RF-32 juris; CU-36 Sky archive copy) |
-| Browser pass C (2026-10-07): blocked rows now read / abstract-only | **12** (CE-07 abs; QE-09 abs; DI-12; IX-05 abs; RN-07; ML-08; CO-07; CO-11 via Wayback; CO-15 abs; CO-21 abs; FR-35 abs; RF-07) |
-| Still not counted (blocked / secondary-cited / locator only) | **21** (2026-10-09: drop the A–M AGU entry — not a row) = A–M 0 + N–S 2 (PG-01, PG-10 secondary-cited) + T–Y 1 (GF-04 secondary-cited) + Z–AD 5 (MR-04, CP-03, FP-06, FP-12, RI-11) + AE–AH 2 (CO-08, CO-13) + AJ–AL 2 (ES-26 short page, ES-29) + AM–AN 9 (CU-02, CU-03 live URL, CU-04, CU-33, CU-34 short page, RF-13, RF-18, RF-27, RF-29) |
-| **Total bibliography rows (A–AN, after browser pass)** | **525** (521 + 4) |
-| **Running verified-reachable (after browser pass)** | **504** (525 rows − 21 not counted) *(2026-10-09 recount, phase4 audit O1: "AGU landing" is the read-at locator inside row CE-07, not a separate row; CE-07 was read (abstract) in batch C and is already counted in the 12. Verified = 525 − 21 = 504.)* |
-| New rows family AO (TH, 2026-10-09 gap-fill) | **25** |
-| AO reachable / read | **22** (TH-01, TH-02, TH-20 via mirrors; official host blocked or JS-only) |
-| AO blocked (kept, not counted; [`browser-pass-worklist.tsv`](../04-decisions/open-gaps.md)) | **3** (TH-12, TH-18, TH-19) |
-| **Total bibliography rows (A–AO)** | **550** (525 + 25) |
-| **Running verified-reachable (A–AO)** | **526** (504 + 22) |
-| Still not counted (A–AO) | **24** (21 + 3) |
-| New rows family AP (EB, 2026-10-09 evidence re-base) | **36** |
-| AP reachable / read | **35** (EB-20 via mirror; EB-07 via National Policing Institute report; PubMed rows via E-utilities) |
-| AP blocked (kept, not counted; [`browser-pass-worklist.tsv`](../04-decisions/open-gaps.md)) | **1** (EB-21) |
-| **Total bibliography rows (A–AP)** | **586** (550 + 36) |
-| **Running verified-reachable (A–AP)** | **561** (526 + 35) |
-| Still not counted (A–AP) | **25** (24 + 1) |
-| New rows family AQ (GO, 2026-10-09 GAP-chapter outcome pass) | **52** |
-| AQ reachable / read | **52** (GO-19 via PMC; GO-44 via IEA EBC PDF; rest E-utilities) |
-| AQ blocked (kept, not counted) | **0** (blocked candidates not given rows; see [`phase5-gap-outcomes.md`](../06-project-log/research-log/phase5-gap-outcomes.md) §5) |
-| **Total bibliography rows (A–AQ)** | **638** (586 + 52) |
-| **Running verified-reachable (A–AQ)** | **613** (561 + 52) |
-| Still not counted (A–AQ) | **25** (unchanged) |
-| New rows family AR (NR, 2026-10-09 near-READY push) | **29** |
-| AR reachable / read | **29** (PubMed E-utilities 21; NBER pages 4; Crossref abstracts 2; NR-28 / NR-29 via publisher abstract text + RePEc / OpenAlex — direct page read queued in worklist) |
-| AR blocked (kept, not counted) | **0** |
-| **Total bibliography rows (A–AR)** | **667** (638 + 29) |
-| **Running verified-reachable (A–AR)** | **642** (613 + 29) |
-| Still not counted (A–AR) | **25** (unchanged) |
-| New rows family AS (LG, 2026-10-09 long-term coverage gaps) | **23** |
-| AS reachable / read | **23** (PubMed E-utilities 18; UNT PDF, NASA OIG PDF, arXiv, WHO page, author PDF of Smith 2014) |
-| AS blocked (kept, not counted) | **0** |
-| **Total bibliography rows (A–AS)** | **690** (667 + 23) |
-| **Running verified-reachable (A–AS)** | **665** (642 + 23) |
-| Still not counted (A–AS) | **25** (unchanged) |
-| New rows family AT (NX, 2026-10-09 new-chapter outcomes) | **25** |
-| AT reachable / read | **25** (PubMed E-utilities 18; OpenAlex abstracts 6 — NX-12..15, NX-20, NX-25; Crossref abstract 1 — NX-19; DOI pages: NX-20 403, NX-19 302, rest 200) |
-| AT blocked (kept, not counted) | **0** |
-| **Total bibliography rows (A–AT)** | **715** (690 + 25) |
-| **Running verified-reachable (A–AT)** | **690** (665 + 25) |
-| Still not counted (A–AT) | **25** (unchanged) |
-| New rows AU–AW (DS, DL; 2026-10-09 cleanup + daily-life passes) | **87** (AU 4, AV 13, AW 70) — all read |
-| **Total bibliography rows (A–AW)** | **802** (715 + 87) |
-| **Running verified-reachable (A–AW)** | **777** (690 + 87) |
-| New rows families AX–BA (LP, LW/LA/LX, LF, LM; 2026-10-09 life-support build/fix, P0-31) | **199** (LP 54, LW 25, LA 28, LX 19, LF 39, LM 34 incl. LM-10a/10b) |
-| AX–BA reachable / read | **197** (LP-38 and LP-54 re-checked against the corrected / live file 2026-10-09; LP-09, LP-37, LP-53 read from same-day cache after recheck failures; PubMed rows via E-utilities) |
-| AX–BA not quote-verified (kept, not counted) | **2** (LA-19 LLIS page script-rendered; LA-27 Apollo 13 scan title-level only) |
-| AX–BA duplicate-source pairs (rows kept, IDs stable) | **3** (LP-01 = LW-01 BVAD Rev2; LP-02 = LF-08 Righini 2024; LW-24 = LF-07 Fu 2016) → 196 distinct sources |
-| **Total bibliography rows (A–BA)** | **1,001** (802 + 199) |
-| **Running verified-reachable (A–BA)** | **974** (777 + 197) |
-| Still not counted (A–BA) | **27** (25 + LA-19, LA-27) |
-| New rows families BB–BD (EA, EB2, EC; 2026-10-09 emergencies, P0-32) | **228** (EA 64, EB2 99 incl. EB2-85..99 appendectomy add-on, EC 65) |
-| BB–BD alias rows (merged duplicates; kept so links resolve; not counted) | **6** (EC-14 → EA-01; EC-24 → EA-06; EC-37, EC-38 → EA-12; EC-12 → EA-51; EB2-68 → EA-45) → 222 distinct sources |
-| BB–BD reachable / read | **220** (box curl, PubMed E-utilities or WebFetch; EA-10..13 unquoted numbers spot-checked against cache 2026-10-09: all match) |
-| BB–BD not quote-verified (kept, not counted) | **2** (EB2-54 Rogozov, EB2-83 Armstrong: title-level, no abstract) |
-| **Total bibliography rows (A–BD)** | **1,229** (1,001 + 228) |
-| **Running verified-reachable (A–BD)** | **1,194** (974 + 220) |
-| Still not counted (A–BD) | **35** (27 + 6 aliases + EB2-54, EB2-83) |
-| New rows family BE (EV, 2026-10-29 envelope regimes) | **13** (EV-01…EV-13) |
-| BE reachable / read | **13** (NASA and NIST pages, HVIT page, Glasstone ch. IX, PubMed abstracts EV-08…EV-11, Quecreek PDF, NIOSH 94-103 Stacks description). EV-05 quotes are from the opened article text; a later live PMC fetch hit a recaptcha. EV-13 PDF body was not opened; the Stacks description was quoted |
-| BE blocked (kept, not counted) | **0** |
-| **Total bibliography rows (A–BE)** | **1,242** (1,229 + 13) |
-| **Running verified-reachable (A–BE)** | **1,207** (1,194 + 13) |
-| Still not counted (A–BE) | **35** (unchanged) |
-| New rows family BF (GS, 2026-10-29 governance stability) | **7** (GS-01…GS-07) plus **3** back-filed wave 5a rows (SG-08, SG-13, SG-14) |
-| BF reachable / read | **7** GS pages (GS-01 and GS-04 abstract only; GS-03 PMC abstract; GS-02, GS-05, GS-06, GS-07 PDF text). SG rows were already quoted in wave 5a and are counted as read there, not as new fetches |
-| BF blocked (kept, not counted) | **0** (blocked hosts are named in the wave log and were not given rows: Leviatan DOI, van Klingeren DOI, Kitts 2000, PNAS Concordia) |
-| **Total bibliography rows (A–BF)** | **1,252** (1,242 + 7 GS + 3 SG) |
-| **Running verified-reachable (A–BF)** | **1,217** (1,207 + 7 GS + 3 SG) |
-| Still not counted (A–BF) | **35** (unchanged) |
-| New rows family BG (SS, 2026-10-30 sole-source quote capture) | **8** (SS-01…SS-08) |
-| BG reachable / read | **8** (AHA pages and algorithm PDF text; WHO Drug Information and Howard–Bartram via Wayback; WHO 2014 cord guideline via Wayback PDF; Hahn 2001 BMJ; WHO 2018 intrapartum excerpts). IRIS HTML shells were not counted as reads |
-| BG blocked (kept, not counted) | **0** |
-| **Total bibliography rows (A–BG)** | **1,260** (1,252 + 8) |
-| **Running verified-reachable (A–BG)** | **1,225** (1,217 + 8) |
-| Still not counted (A–BG) | **35** (unchanged) |
-| Precedent-only rows (2026-10-09 rule; still verified, not a basis) | see III.7 |
-| Invented citations | **0** |
-
----
-<!-- /src -->
