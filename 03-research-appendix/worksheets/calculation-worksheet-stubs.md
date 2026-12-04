@@ -1,14 +1,20 @@
 # Calculation worksheet stubs (Vol III §III.4)
 
-**Warning.** These are titles only, with no formula. A chapter MUST must not tell a crew to “do the worksheet” until a formula exists.
+**Warning.** Worksheets that still have no formula are titles only. A chapter MUST not tell a crew to “do the worksheet” until a formula exists. That ban does not cover worksheet 2, which has a fill-in below.
 
 <!-- src: phase3-research-appendix-starter.md L1301 | applies:  | skip: 0 -->
 <a id="src-phase3-research-appendix-starter-l1301"></a>
 
-## III.4 Calculation worksheet stubs (titles only)
+## III.4 Calculation worksheet stubs (titles only, except worksheet 2)
 
 1. **Carrying capacity** — gas / crop / water buffer worksheet (Bio2 caution; measured not assumed)
-2. **Stockpile bridge BOM × MTBF** — spare depth vs repair-time model (≥90-day / ≥12-month floors)
+2. **Stockpile bridge BOM × MTBF** — spare depth vs repair-time model. Fill-in (do not invent an MTBF number):
+
+   **stockpile (kg) = people × kilograms per person-day × repair days**
+
+   The repair-day values a crew may enter are the existing floors. Both stay labelled as engineering judgment:
+   - at least 90 days
+   - at least 12 months
 3. **Skill redundancy fill-in** — Primary / Secondary / Trainee + last drill date (MVP 8/16; Stable 50/100) — starter already in [`phase1-skill-redundancy-matrices.md`](../../05-tools-templates/skill-redundancy-matrices.md)
 4. **Quarantine window (local SOP)** — agent incubation distribution → chosen percentile → accepted leak rate → window + test schedule + release review (stub fields in [`phase3-gapfill-pathogen-quarantine-ethics.md`](../../06-project-log/research-log/phase3-gapfill-pathogen-quarantine-ethics.md) §3)
 5. **Pedigree / Ne tracker** — census N, breeders by sex, family-size variance → Ne estimate and inbreeding trend (privacy-gated; literacy only) ([`phase3-gapfill-genetics-policy.md`](../../06-project-log/research-log/phase3-gapfill-genetics-policy.md) §5)
