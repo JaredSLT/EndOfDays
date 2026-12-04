@@ -59,7 +59,7 @@ READ-DO (one person reads aloud, others answer "done")
 | C-UC-2 | **MUST** keep the card to one side of one sheet; any hazard-specific card starts with the same three memory items | EC-30, EC-29 | PARTIAL |
 | C-UC-3 | **MUST** time the card in the monthly drill; target: memory items 1–3 complete for the whole population within the posted refuge time | EC-30 | MISSION TIEBREAK |
 
-*(Defaults roll-up, placement, bibliography, gaps and quote check: [Part 3](emergencies-C-framework-human-2026-10-09-sources.md).)*
+*(Defaults roll-up, placement, bibliography, gaps and quote check: [Part 3](../06-project-log/research-log/emergencies-C-framework-human-2026-10-09-sources.md).)*
 <!-- /src -->
 
 Back to [Tools & templates](_index.md) · [Home](../Home.md).
